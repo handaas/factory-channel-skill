@@ -156,6 +156,20 @@ python scripts/compose_report.py \
 
 HTML 打开时先显示生成期内嵌的静态 SVG 图表，无需 JavaScript；允许 JavaScript 时再以 ECharts 增强 tooltip、图例等交互，交互失败仍保留静态图表。静态优先渲染不保证会剥离 SVG / 图片或只展示 HTML 源码的平台能显示图表。
 
+<!-- DOMAIN_DELIVERABLES_README_DOC -->
+### 领域原生交付物（Multi-Format Deliverables）
+
+除标准 `report.html` / `report.md` / `report.json` 外，默认还在同一输出目录自动生成贴合本领域工作流的高价值交付件：
+
+| 文件 | 说明 |
+| --- | --- |
+| `渠道生态与上下游网络台账_<主体>.xlsx` | 4-Sheet 渠道台账（渠道同行位置总览 / 下游客户生态名录 / 上游供应商生态名录 / 渠道搜索候选池） |
+| `供应链上下游关系交互图谱_<主体>.html` | 纯离线双翼星型 `<svg>` 上下游关系交互图谱与客商名录筛选看板，零外部 CDN |
+
+- 依赖扩展：`openpyxl`；可在命令行附加 `--no-deliverables` 仅输出基础 HTML/MD/JSON。
+- 兼容性参数：附加 `--basic-only` 可跳过本 Skill 兼容新增的扩展 MCP 工具调用（`channel_insight_business_relation_graph`、`channel_insight_enterprise_customers`、`channel_insight_enterprise_suppliers`），仅保留基础工具调用。
+- **核验与边界**：下游客户与上游供应商严格分表，标注账期/金额字段缺口，不将公开往来名录推断为独家供货关系。
+
 ### 重渲染已有 JSON
 
 不重新调用 MCP，直接从已有 JSON 重渲染：

@@ -38,8 +38,12 @@ from common import (
     print_json,
 )
 import mcp_client
+from channel_conclusions import synthesize_channel_conclusions
 from semantic_review import prepare_draft
 from render_report import render_html, render_markdown, html_to_pdf
+from channel_network_model import build_channel_network_model
+from deliver_channel_workbook import build_channel_workbook
+from deliver_channel_graph import render_channel_graph_html
 
 SAMPLE_PATH = pathlib.Path(__file__).resolve().parent.parent / "assets" / "report.example.json"
 
@@ -47,6 +51,45 @@ SAMPLE_PATH = pathlib.Path(__file__).resolve().parent.parent / "assets" / "repor
 T_FUZZY = "channel_insight_fuzzy_search"
 T_ANALYSIS = "channel_insight_channel_analysis"
 T_SEARCH = "channel_insight_channel_search"
+T_CUSTOMERS = "channel_insight_enterprise_customers"
+T_SUPPLIERS = "channel_insight_enterprise_suppliers"
+T_GRAPH = "channel_insight_business_relation_graph"
+
+
+def _available_tool_names() -> set[str]:
+    try:
+        if not mcp_client.get_connection_config():
+            return set()
+        return set(mcp_client.tool_names())
+    except Exception:
+        return set()
+
+
+def _safe_filename(name: str) -> str:
+    cleaned = _re.sub(r'[\\/:*?"<>|\s]+', "_", str(name or "").strip()).strip("_")
+    return (cleaned or "渠道分析")[:40]
+
+
+def generate_deliverables(payload: Dict[str, Any], out_dir: pathlib.Path) -> List[Dict[str, str]]:
+    """Produce 4-Sheet Channel Network Excel & Offline Interactive Supply-Chain Graph HTML."""
+    out_dir.mkdir(parents=True, exist_ok=True)
+    subject = payload.get("subject") or {}
+    core = payload.setdefault("core_analysis", {})
+    if "channel_network" not in core:
+        core["channel_network"] = build_channel_network_model(
+            payload, dry_run=bool((payload.get("data_source") or {}).get("dry_run"))
+        )
+    safe_name = _safe_filename(str(subject.get("enterprise") or subject.get("match_raw") or "渠道分析"))
+    xlsx_path = out_dir / f"渠道生态与上下游网络台账_{safe_name}.xlsx"
+    html_path = out_dir / f"供应链上下游关系交互图谱_{safe_name}.html"
+    build_channel_workbook(payload, xlsx_path)
+    html_path.write_text(render_channel_graph_html(payload), encoding="utf-8")
+    deliverables = [
+        {"kind": "xlsx", "title": "渠道生态与上下游网络台账（4-Sheet Excel）", "path": str(xlsx_path)},
+        {"kind": "graph_html", "title": "供应链上下游关系交互图谱（HTML）", "path": str(html_path)},
+    ]
+    payload["deliverables"] = deliverables
+    return deliverables
 
 
 # --------------------------------------------------------------------------- #
@@ -314,8 +357,10 @@ def build_caliber(subject: Mapping[str, Any], search_mode: bool, core: Optional[
         match_target = subject.get("match_raw") or "渠道检索（无指定企业）"
         match_type = "渠道检索模式：按渠道关键词 / 地址检索渠道与供应商，与特定企业主体无关"
     else:
+        kw_labels = {"name": "企业名称", "socialCreditCode": "统一社会信用代码", "regNumber": "注册号", "nameId": "企业ID"}
+        kw_cn = kw_labels.get(str(subject.get("keywordType") or "name"), str(subject.get("keywordType") or "企业名称"))
         match_target = subject.get("enterprise") or subject.get("match_raw")
-        match_type = f"渠道分析按企业主体匹配（keywordType={subject.get('keywordType', 'name')}），并与同行对比；支持企业名称/注册号/统一社会信用代码/企业 id"
+        match_type = f"渠道分析按企业主体匹配（匹配依据：{kw_cn}），并与同行对比；支持企业名称/注册号/统一社会信用代码/企业 id"
     if product_names == ["企业模糊查询"]:
         match_type = "仅执行企业模糊查询；主体未唯一确认，未调用渠道分析"
     sections = core.get("sections") if isinstance(core, Mapping) else None
@@ -698,7 +743,16 @@ def build_abstract(subject: Mapping[str, Any], core: Mapping[str, Any], metrics:
 # Dry-run sample
 # --------------------------------------------------------------------------- #
 
-def build_dry_run_payload(raw: str, keyword_type: str) -> Dict[str, Any]:
+def build_dry_run_payload(
+    raw: str,
+    keyword_type: str,
+    *,
+    include_extended: bool = True,
+    deep_probe: bool = True,
+) -> Dict[str, Any]:
+    from channel_hygiene import clean_records_payload, summarize_hygiene
+    from channel_forensics import build_channel_forensics
+
     try:
         sample = load_json_file(SAMPLE_PATH)
     except Exception:
@@ -706,9 +760,33 @@ def build_dry_run_payload(raw: str, keyword_type: str) -> Dict[str, Any]:
     sample = sample if isinstance(sample, dict) else {}
     subject = sample.get("subject") or {"enterprise": raw, "matchKeyword": raw, "keywordType": keyword_type, "match_raw": raw}
     subject = {**subject, "match_raw": raw, "keywordType": keyword_type}
-    core = sample.get("core_analysis") or {}
+    core = dict(sample.get("core_analysis") or {})
+    if not include_extended:
+        core.pop("enterprise_customers", None)
+        core.pop("enterprise_suppliers", None)
+        core.pop("relation_graph", None)
     metrics = sample.get("metrics") or []
-    return apply_content_review(_assemble(subject, core, metrics, dry_run=True, search_mode=bool(subject.get("search_mode"))))
+    _, aud_sr = clean_records_payload(
+        core.get("channel_search") or [],
+        dataset="渠道检索候选(样例)",
+        name_fields=("渠道/供应商名称", "企业名称", "name"),
+    )
+    data_hygiene = summarize_hygiene([aud_sr])
+    report = apply_content_review(_assemble(subject, core, metrics, dry_run=True, search_mode=bool(subject.get("search_mode"))))
+    net_model = build_channel_network_model(report, dry_run=True)
+    report["core_analysis"]["channel_network"] = net_model
+    report["core_analysis"]["channel_forensics"] = build_channel_forensics(
+        net_model,
+        extended_enabled=bool(include_extended),
+        deep_probe_enabled=bool(deep_probe),
+        dry_run=True,
+    )
+    report.setdefault("data_source", {})["data_hygiene"] = data_hygiene
+    report["data_source"]["enabled_modules"] = {
+        "deep_probe_enabled": bool(deep_probe),
+        "extended_enabled": bool(include_extended),
+    }
+    return synthesize_channel_conclusions(report)
 
 
 # --------------------------------------------------------------------------- #
@@ -943,7 +1021,21 @@ def apply_content_review(report: Mapping[str, Any], *, source_sha256: Optional[s
 
 
 @paid_call_scope
-def build_payload(raw: str, keyword_type: str, search_keyword: Optional[str], address: Optional[str], page_size: int, max_pages: int = 1) -> Dict[str, Any]:
+def build_payload(
+    raw: str,
+    keyword_type: str,
+    search_keyword: Optional[str],
+    address: Optional[str],
+    page_size: int,
+    max_pages: int = 1,
+    *,
+    include_extended: bool = False,
+    deep_probe: bool = False,
+    probe_top: int = 10,
+) -> Dict[str, Any]:
+    from channel_hygiene import clean_records_payload, summarize_hygiene
+    from channel_forensics import build_channel_forensics
+
     if isinstance(max_pages, bool) or not isinstance(max_pages, int) or max_pages < 1:
         raise ValueError("max_pages 必须为正整数")
     search_mode = bool(search_keyword)
@@ -956,6 +1048,21 @@ def build_payload(raw: str, keyword_type: str, search_keyword: Optional[str], ad
         analysis = {"_error": "requires_confirmation"}
     else:
         analysis = _safe_call(T_ANALYSIS, {"matchKeyword": enterprise, "keywordType": keyword_type})
+
+    customers_raw = suppliers_raw = graph_raw = None
+    ext_products: List[Dict[str, str]] = []
+    if include_extended and raw and enterprise and not resolved.get("requires_confirmation"):
+        avail = _available_tool_names()
+        mk_ext = {"matchKeyword": enterprise, "keywordType": keyword_type}
+        if T_CUSTOMERS in avail:
+            customers_raw = collect_detail_pages(_safe_call, T_CUSTOMERS, {**mk_ext, "pageSize": min(max(page_size, 1), 50)}, get_rows=_first_list, get_total=_safe_total, is_error=_is_api_error, max_pages=max_pages)
+            ext_products.append({"name": "企业下游客户", "product_id": "66bf124bf134a4c21b4fc2da"})
+        if T_SUPPLIERS in avail:
+            suppliers_raw = collect_detail_pages(_safe_call, T_SUPPLIERS, {**mk_ext, "pageSize": min(max(page_size, 1), 50)}, get_rows=_first_list, get_total=_safe_total, is_error=_is_api_error, max_pages=max_pages)
+            ext_products.append({"name": "企业上游供应商", "product_id": "66bf124bf134a4c21b4fc2b8"})
+        if T_GRAPH in avail:
+            graph_raw = _safe_call(T_GRAPH, mk_ext)
+            ext_products.append({"name": "经营关系图谱", "product_id": "66bf124bf134a4c21b4fc30b"})
 
     # 渠道搜索：keywordType 在该接口是"搜索类型"枚举（综合搜索/主营产品），与企业主体
     # keywordType 不同；搜索模式默认"综合搜索"，address 为空时不传（接口不允许 None）。
@@ -972,6 +1079,33 @@ def build_payload(raw: str, keyword_type: str, search_keyword: Optional[str], ad
                                       get_rows=_first_list, get_total=_safe_total, is_error=_is_api_error,
                                       max_pages=max_pages)
 
+    # First-step MCP data hygiene BEFORE aggregation/forensics/deliverables
+    hygiene_audits: List[Dict[str, Any]] = []
+    if search_keyword and not _is_api_error(search):
+        search, s_aud = clean_records_payload(
+            search,
+            dataset="渠道/供应商搜索明细",
+            name_fields=("name", "enterpriseName", "渠道/供应商名称", "企业名称"),
+        )
+        hygiene_audits.append(s_aud)
+    if customers_raw is not None and not _is_api_error(customers_raw):
+        customers_raw, c_aud = clean_records_payload(
+            customers_raw,
+            dataset="企业下游客户明细",
+            name_fields=("customName", "customerName", "name", "enterpriseName"),
+            extra_key_fields=("tradeDate", "goodsName", "mainProducts"),
+        )
+        hygiene_audits.append(c_aud)
+    if suppliers_raw is not None and not _is_api_error(suppliers_raw):
+        suppliers_raw, sp_aud = clean_records_payload(
+            suppliers_raw,
+            dataset="企业上游供应商明细",
+            name_fields=("supplierName", "name", "enterpriseName"),
+            extra_key_fields=("tradeDate", "goodsName", "mainProducts"),
+        )
+        hygiene_audits.append(sp_aud)
+    data_hygiene = summarize_hygiene(hygiene_audits)
+
     subject = build_subject(
         raw or (search_keyword or "渠道检索"),
         resolved,
@@ -984,6 +1118,16 @@ def build_payload(raw: str, keyword_type: str, search_keyword: Optional[str], ad
         # review can re-check name/tag hits in combined mode.
         subject["search_keyword"] = search_keyword
     core = build_core_analysis(analysis, search, search_keyword or "")
+    clean_customers: List[Dict[str, Any]] = []
+    clean_suppliers: List[Dict[str, Any]] = []
+    if customers_raw is not None and not _is_api_error(customers_raw):
+        clean_customers = [r for r in _first_list(customers_raw) if isinstance(r, dict)]
+        core["enterprise_customers"] = clean_customers
+    if suppliers_raw is not None and not _is_api_error(suppliers_raw):
+        clean_suppliers = [r for r in _first_list(suppliers_raw) if isinstance(r, dict)]
+        core["enterprise_suppliers"] = clean_suppliers
+    if graph_raw is not None and not _is_api_error(graph_raw) and isinstance(graph_raw, dict):
+        core["relation_graph"] = graph_raw
     core["source_status"] = {
         "channel_analysis": "requires_confirmation" if resolved.get("requires_confirmation") else _payload_status(analysis) if raw else "not_requested",
         "channel_search": _payload_status(search) if search_keyword else "not_requested",
@@ -994,7 +1138,44 @@ def build_payload(raw: str, keyword_type: str, search_keyword: Optional[str], ad
     if not resolved.get("requires_confirmation"):
         _enrich_metrics_with_profile(metrics, resolved.get("record") if isinstance(resolved, dict) else None)
     report = apply_content_review(_assemble(subject, core, metrics, dry_run=False, search_mode=search_mode))
-    return attach_pagination(report, {"渠道/供应商搜索": search})
+    if ext_products:
+        report.setdefault("data_source", {}).setdefault("products", []).extend(ext_products)
+    paginated_map = {"渠道/供应商搜索": search}
+    if customers_raw is not None:
+        paginated_map["企业下游客户"] = customers_raw
+    if suppliers_raw is not None:
+        paginated_map["企业上游供应商"] = suppliers_raw
+    report = attach_pagination(report, paginated_map)
+
+    net_model = build_channel_network_model(report, dry_run=False)
+    report["core_analysis"]["channel_network"] = net_model
+
+    probe_result: Optional[Dict[str, Any]] = None
+    if deep_probe and probe_top > 0 and not resolved.get("requires_confirmation"):
+        from channel_cross_probe import probe_channel_counterparties
+        probe_result = probe_channel_counterparties(
+            enterprise,
+            net_model.get("customers") or [],
+            net_model.get("suppliers") or [],
+            net_model.get("search_rows") or [],
+            max_entities=probe_top,
+        )
+    forensics = build_channel_forensics(
+        net_model,
+        raw_customers=clean_customers,
+        raw_suppliers=clean_suppliers,
+        probe_result=probe_result,
+        extended_enabled=bool(include_extended),
+        deep_probe_enabled=bool(deep_probe),
+        dry_run=False,
+    )
+    report["core_analysis"]["channel_forensics"] = forensics
+    report.setdefault("data_source", {})["data_hygiene"] = data_hygiene
+    report["data_source"]["enabled_modules"] = {
+        "deep_probe_enabled": bool(deep_probe),
+        "extended_enabled": bool(include_extended),
+    }
+    return synthesize_channel_conclusions(report)
 
 
 # --------------------------------------------------------------------------- #
@@ -1013,6 +1194,10 @@ def main() -> None:
     parser.add_argument("--output", help="输出 JSON 路径；省略则打印到 stdout")
     parser.add_argument("--report-output", help="同时输出 HTML 报告（.html）与 Markdown 报告（.md）")
     parser.add_argument("--pdf-output", help="额外输出 PDF 报告（.pdf）；需要 Playwright + Chromium")
+    parser.add_argument("--basic-only", action="store_true", help="仅调用基础渠道接口，不探测客户/供应商/图谱扩展接口，交付物彻底隐藏扩展板块")
+    parser.add_argument("--probe-top", type=int, default=10, help="L4 跨工商/风险 MCP 穿透重点客户与供应商上限（默认 10）")
+    parser.add_argument("--no-deep-probe", action="store_true", help="关闭 L4 跨 MCP 客商隐性关联与风控传导穿透，交付物彻底隐藏 L4 板块")
+    parser.add_argument("--no-deliverables", action="store_true", help="跳过生成渠道生态台账 Excel 与关系图谱 HTML")
     args = parser.parse_args()
 
     if not args.enterprise and not args.dry_run and not args.search_keyword:
@@ -1021,18 +1206,45 @@ def main() -> None:
     if args.max_pages is not None and args.max_pages < 1:
         parser.error("--max-pages 必须为正整数")
 
+    ext_on = not args.basic_only
+    deep_on = not args.no_deep_probe
+
     if args.dry_run:
-        payload = build_dry_run_payload(args.enterprise or "示例科技有限公司", args.keyword_type)
+        payload = build_dry_run_payload(
+            args.enterprise or "示例科技有限公司",
+            args.keyword_type,
+            include_extended=ext_on,
+            deep_probe=deep_on,
+        )
     else:
-        payload = build_payload(args.enterprise or "", args.keyword_type, args.search_keyword, args.address, args.page_size, args.max_pages)
+        payload = build_payload(
+            args.enterprise or "",
+            args.keyword_type,
+            args.search_keyword,
+            args.address,
+            args.page_size,
+            args.max_pages,
+            include_extended=ext_on,
+            deep_probe=deep_on,
+            probe_top=max(0, int(args.probe_top)),
+        )
 
     payload = prepare_draft(payload)
+
+    if not args.no_deliverables:
+        deliv_dir = None
+        if args.report_output:
+            deliv_dir = pathlib.Path(args.report_output).expanduser().parent
+        elif args.output:
+            deliv_dir = pathlib.Path(args.output).expanduser().parent
+        if deliv_dir is not None:
+            generate_deliverables(payload, deliv_dir)
 
     if args.output:
         out = pathlib.Path(args.output).expanduser()
         out.parent.mkdir(parents=True, exist_ok=True)
         out.write_text(json_dumps(payload, pretty=True), encoding="utf-8")
-        print_json({"ok": True, "json": str(out), "dry_run": args.dry_run})
+        print_json({"ok": True, "json": str(out), "dry_run": args.dry_run, "deliverables": payload.get("deliverables", [])})
     else:
         print_json(payload)
 

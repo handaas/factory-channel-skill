@@ -21,7 +21,23 @@ description: Use for generating a professional factory channel analysis report (
 8. 报告正文必须是专业研究报告风格：只见渠道事实与结构化数据，绝不出现工具名、入参、product_id、内部字段或空表。
 9. 绝不打印 `secret_id`、`secret_key`、签名、token 或原始签名请求。
 10. 默认 dry-run；真实付费 / 凭证调用需用户明确要求且 MCP 连接配置完整。
-11. 数据为空时明确说明数据范围 / 口径，不渲染空表、不臆造事实。
+11. 数据为空时明确说明数据范围 / 口径，不渲染空表、不臆造事实；**按需关闭的可选模块（如 `--basic-only` / `--no-deep-probe`）必须在 Excel 与 HTML 关系图谱中彻底隐藏对应 Sheet、筛选与板块，严禁展示“未启用/未开启”空壳**。
+
+## 分析前需求澄清（表单点选，内置猜想）
+
+若用户仅给出企业名或宽泛的渠道/供应商调查意图，**在发起任何计费 MCP 调用前先执行一轮轻量表单澄清**（优先调用 `ask_question` 交互表单，每题首项预填基于上下文推导的 `(推荐)` 猜想，用户直接点选；若用户已明确全部参数或指示“按默认全量直接跑”，则直接采纳 `(推荐)` 跳过）：
+
+1. **渠道分析模式（单选）**：`企业渠道分析 + 上下游客商生态与隐性关联穿透 (推荐)` / `仅看基础同行渠道规模对比（--basic-only）` / `按品类关键词检索渠道/供应商（需 --search）`
+2. **可选扩展与跨 MCP 穿透模块（多选，未选模块交付物直接隐藏）**：
+   - `上下游客户/供应商明细与经营图谱扩展（含客商同体/循环贸易预警）(推荐)` → 未选传 `--basic-only`
+   - `L4 跨工商/风险 MCP 穿透核心客商隐性关联交易与司法风险传导 (推荐)` → 未选传 `--no-deep-probe`
+3. **穿透与分页预算（单选）**：`核心客商 Top 10 + 单页明细预算 (推荐)` / `核心客商 Top 20 + 3 页明细（--probe-top 20 --max-pages 3）` / `仅 L3 客商同体与频次核查（关闭 L4，传 --no-deep-probe）`
+
+- **采样分页预算（单选，按需控制计费与统计置信度）**：`快速 1 页（默认初筛，--max-pages 1）` / `标准 5 页（推荐，兼顾复购/分布规律与成本，--max-pages 5）` / `深度 20 页（全量深挖，--max-pages 20）`。若单页截断样本 `< 30` 条，结论引擎自动将明细级发现标注为「样本观察」并在摘要提示扩页建议。
+
+## MCP 回数第一步：数据质检与清洗加工（强制）
+
+获取渠道搜索、下游客户（兼容上游 `customName` 字段）与上游供应商明细后，**第一步必须执行 `channel_hygiene.py` 清洗加工**：按归一化主体名与交易日期/产品键去重，规范 Unix 时间戳与日期格式，拦截负金额与比例越界异常（保留上游原始比例精度不擅改），输出审计到 `data_source.data_hygiene` 后再进入 L3 客商同体循环贸易预警、高频往来分析与交付物渲染。
 
 
 - MCP 返回的嵌套 JSON 字符串（如金额 `{"coinType":"人民币","value":430000000.0}`、地址 `{"city":"杭州市",...}`）必须解析为可读文本（如"4.30 亿 人民币"、"浙江省杭州市"），绝不在报告正文、表格或指标中输出原始 JSON 字符串。
@@ -170,5 +186,16 @@ python scripts/render_report.py --input output/channel.json --output output/chan
 - `representative_records`：代表性渠道/供应商记录。
 - `insights`：结构化解读（渠道规模 / 同行排名 / 渠道结构 / 渠道检索规模）。
 - `data_source`：MCP server、数据产品、生成时间、是否 dry-run、模式（enterprise / channel_search）、渠道搜索分页披露（`pagination`）与调用复用统计（`call_usage`）。
+
+<!-- DOMAIN_DELIVERABLES_SKILL_DOC -->
+### 领域原生高价值交付物（Deliverables）
+
+当传入 `--output` 或 `--report-output` 时，采集草稿与 `review_report.py` 终稿会在同目录自动生成下列领域原生交付物（写入 `payload["deliverables"]`）：
+
+- `渠道生态与上下游网络台账_<主体>.xlsx`（``xlsx``）：4-Sheet 渠道台账（渠道同行位置总览 / 下游客户生态名录 / 上游供应商生态名录 / 渠道搜索候选池）
+- `供应链上下游关系交互图谱_<主体>.html`（``graph_html``）：纯离线双翼星型 `<svg>` 上下游关系交互图谱与客商名录筛选看板，零外部 CDN
+
+- **控制参数**：`--no-deliverables` 可跳过上述扩展交付物生成；`--basic-only` 可关闭扩展 MCP 探测调用（当前已兼容新增工具：`channel_insight_business_relation_graph`、`channel_insight_enterprise_customers`、`channel_insight_enterprise_suppliers`）。
+- **反幻觉边界**：下游客户与上游供应商严格分表，标注账期/金额字段缺口，不将公开往来名录推断为独家供货关系。
 
 若 API 调用失败，明确报出缺失的配置 / 缺失的工具 / MCP 错误 / 参数校验错误 / 上游网络错误，给出 dry-run 命令或配置步骤，绝不暴露密钥。
