@@ -133,7 +133,7 @@ def _build_dry_run_forensics(
         ],
         "counterparty_probes": cp_probes,
         "probe_errors": [],
-        "methodology": "【样例演练】L3 执行客商频次/集中度统计、客商同体循环交易预警（Dual-Role Round-Tripping）与显式区域聚类；L4 跨工商与风险 MCP 穿透核心客商的隐性关联交易与司法风险传导。",
+        "methodology": "【样例演练】L3 执行客商频次/集中度统计、客商同体循环交易预警（Dual-Role Round-Tripping）与显式区域聚类；L4 深度穿透核心客商的隐性关联交易与司法风险传导。",
     }
 
 
@@ -260,5 +260,5 @@ def build_channel_forensics(
         "regional_clusters": regional_clusters,
         "counterparty_probes": cp_probes,
         "probe_errors": probe_errors,
-        "methodology": "L3 基于清洗后客商明细核查 Top5 集中度、重复合作频次、客商同体循环交易预警（Dual-Role）与显式区域聚集；L4 开启时跨工商/风险 MCP 穿透核心客商的隐性关联交易与司法风险传导。",
+        "methodology": "L3 基于清洗后客商明细核查 Top5 集中度、重复合作频次、客商同体循环交易预警（Dual-Role）与显式区域聚集；L4 开启时深度穿透核心客商的隐性关联交易与司法风险传导。",
     }

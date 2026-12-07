@@ -121,7 +121,7 @@ def render_channel_graph_html(payload: Mapping[str, Any]) -> str:
     )
 
     hygiene_bar = (
-        f'<div class="hygiene-bar"><strong>MCP 首步数据质检：</strong>{_esc(hygiene.get("summary_text"))}</div>'
+        f'<div class="hygiene-bar"><strong>首步数据核查：</strong>{_esc(hygiene.get("summary_text"))}</div>'
         if hygiene.get("summary_text") else ""
     )
 
@@ -179,7 +179,7 @@ def render_channel_graph_html(payload: Mapping[str, Any]) -> str:
         else:
             l4_panel = (
                 '<section class="card"><div class="panel-title">L4 核心客商隐性关联交易与司法风险传导穿透</div>'
-                f'<p style="font-size:12.5px;color:var(--muted);margin:0;">已跨工商/风险 MCP 穿透 {_esc(fkpis.get("probed_counterparties", 0))} 家主体，暂未检出隐性关联交易或司法红线传导。</p></section>'
+                f'<p style="font-size:12.5px;color:var(--muted);margin:0;">已深度穿透工商与风控记录 {_esc(fkpis.get("probed_counterparties", 0))} 家主体，暂未检出隐性关联交易或司法红线传导。</p></section>'
             )
 
     sub_parts: List[str] = []

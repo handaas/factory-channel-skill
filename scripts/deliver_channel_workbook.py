@@ -135,7 +135,7 @@ def build_channel_workbook(payload: Mapping[str, Any], output_path: str | pathli
         kv_rows.append([
             "L4 客商隐性关联与风控传导",
             f"穿透 {fkpis.get('probed_counterparties', 0)} 家（隐性关联 {fkpis.get('related_party_hits', 0)} / 风险传导 {fkpis.get('risk_contagion_hits', 0)}）",
-            "跨工商四层图谱、主要人员与企业风险 MCP 穿透结果",
+            "基于工商四层图谱、主要人员与司法风险穿透结果",
         ])
     r = _table(ws1, r, ["渠道分析指标", "上游返回值 / 取证摘要", "口径注释"], kv_rows, [28, 42, 42], wrap_cols={2, 3})
 
@@ -198,7 +198,7 @@ def build_channel_workbook(payload: Mapping[str, Any], output_path: str | pathli
         r = _banner(
             ws5, 7,
             f"{model['subject_name']} · 核心客商隐性关联交易与司法风险传导穿透（L4）",
-            "跨工商四层股权图谱/主要人员与企业风险评分/诉讼画像 MCP 穿透，用于排查隐性关联方与回款/断供风险。",
+            "基于工商四层股权图谱/主要人员与司法风险画像穿透，用于排查隐性关联方与回款/断供风险。",
         )
         cp_probes = list(forensics.get("counterparty_probes") or [])
         if cp_probes:
@@ -220,7 +220,7 @@ def build_channel_workbook(payload: Mapping[str, Any], output_path: str | pathli
                 center_cols={2, 3, 5, 7},
             )
         else:
-            ws5.cell(r, 1, f"已执行 L4 跨 MCP 客商穿透（探测 {fkpis.get('probed_counterparties', 0)} 家主体），暂未检出隐性股权/高管关联或司法风险传导线索。").font = _MUTED_FONT
+            ws5.cell(r, 1, f"已执行 L4 客商深度穿透（探测 {fkpis.get('probed_counterparties', 0)} 家主体），暂未检出隐性股权/高管关联或司法风险传导线索。").font = _MUTED_FONT
         ws5.freeze_panes = "A5"
 
     out = pathlib.Path(output_path)
