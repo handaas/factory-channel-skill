@@ -122,34 +122,34 @@ def build_channel_workbook(payload: Mapping[str, Any], output_path: str | pathli
     kv_rows = [[k, v, "保留上游序位口径，不推导高低优劣"] for k, v in (model.get("analysis_kv") or {}).items()]
     if extended_enabled and forensics:
         kv_rows.append([
-            "L3 客商同体/循环贸易预警",
+            "客商同体/循环贸易预警",
             f"命中 {fkpis.get('dual_role_count', 0)} 家（客户 {fkpis.get('customer_count', 0)} / 供应商 {fkpis.get('supplier_count', 0)}）",
             "同时出现在上下游名录的客商须核验贸易实质",
         ])
         kv_rows.append([
-            "L3 高频复购/重复往来客商",
+            "高频复购/重复往来客商",
             f"{fkpis.get('repeat_partner_count', 0)} 家",
             "基于清洗后客商明细频次统计",
         ])
     if deep_probe_enabled and forensics:
         kv_rows.append([
-            "L4 客商隐性关联与风控传导",
+            "客商隐性关联与风控传导",
             f"穿透 {fkpis.get('probed_counterparties', 0)} 家（隐性关联 {fkpis.get('related_party_hits', 0)} / 风险传导 {fkpis.get('risk_contagion_hits', 0)}）",
             "基于工商四层图谱、主要人员与司法风险穿透结果",
         ])
-    r = _table(ws1, r, ["渠道分析指标", "上游返回值 / 取证摘要", "口径注释"], kv_rows, [28, 42, 42], wrap_cols={2, 3})
+    r = _table(ws1, r, ["渠道分析指标", "公开记录值 / 核查摘要", "口径注释"], kv_rows, [28, 42, 42], wrap_cols={2, 3})
 
     # L3 Dual-Role Round-Tripping & Repeat Cooperation subtables in Sheet 1 when extended_enabled
     if extended_enabled and forensics:
         dual_alerts = list(forensics.get("dual_role_alerts") or [])
         if dual_alerts:
-            ws1.cell(r, 1, "L3 客商同体循环贸易预警（同时为客户且为供应商）").font = _BOLD_FONT
+            ws1.cell(r, 1, "客商同体循环贸易预警（同时为客户且为供应商）").font = _BOLD_FONT
             r += 1
             da_rows = [[x["partner"], f"{x['customer_detail']} / {x['supplier_detail']}", f"[{x['alert_level']}] {x['note']}"] for x in dual_alerts]
             r = _table(ws1, r, ["双角色主体", "上下游交叉明细", "预警与核查建议"], da_rows, [32, 42, 44], wrap_cols={1, 2, 3})
         rep_rows = list(forensics.get("repeat_partners") or [])
         if rep_rows:
-            ws1.cell(r, 1, "L3 高频重复往来客商清单").font = _BOLD_FONT
+            ws1.cell(r, 1, "高频重复往来客商清单").font = _BOLD_FONT
             r += 1
             _table(ws1, r, ["客商名称", "角色与频次", "说明"], [[x["partner"], f"{x['side']}（{x['occurrences']}次）", x["note"]] for x in rep_rows], [34, 24, 48], wrap_cols={1, 3})
     ws1.freeze_panes = "A5"
@@ -183,21 +183,22 @@ def build_channel_workbook(payload: Mapping[str, Any], output_path: str | pathli
         _table(ws3, r, sh, sr, sw, wrap_cols=swrap, center_cols=sctr)
         ws3.freeze_panes = "A5"
 
-    ws4 = wb.create_sheet("渠道搜索候选池")
-    r = _banner(ws4, 5, f"{model['subject_name']} · 渠道/供应商关键词候选池", "注：仅关键词搜索候选，未与目标主体进行股权或合同归属校验。")
     sr_rows = [
         [x.get("渠道/供应商名称") or x.get("企业名称"), x.get("名称含关键词"), x.get("主营产品") or x.get("主营产品原文"), x.get("成立时间"), x.get("注册资本")]
         for x in (model.get("search_rows") or [])
     ]
-    _table(ws4, r, ["候选企业名称", "名称命中", "主营产品(标签摘要)", "成立时间", "注册资本"], sr_rows, [34, 14, 42, 16, 20], wrap_cols={1, 3}, center_cols={2, 4})
-    ws4.freeze_panes = "A5"
+    if sr_rows:
+        ws4 = wb.create_sheet("渠道搜索候选池")
+        r = _banner(ws4, 5, f"{model['subject_name']} · 渠道/供应商关键词候选池", "注：仅关键词搜索候选，未与目标主体进行股权或合同归属校验。")
+        _table(ws4, r, ["候选企业名称", "名称命中", "主营产品(标签摘要)", "成立时间", "注册资本"], sr_rows, [34, 14, 42, 16, 20], wrap_cols={1, 3}, center_cols={2, 4})
+        ws4.freeze_panes = "A5"
 
     # L4 Sheet STRICTLY omitted when deep_probe_enabled=False (--no-deep-probe)
     if deep_probe_enabled and forensics:
-        ws5 = wb.create_sheet("客商关联交易与风险穿透(L4)")
+        ws5 = wb.create_sheet("客商关联关系与风险核查")
         r = _banner(
             ws5, 7,
-            f"{model['subject_name']} · 核心客商隐性关联交易与司法风险传导穿透（L4）",
+            f"{model['subject_name']} · 核心客商隐性关联关系与司法风险传导核查",
             "基于工商四层股权图谱/主要人员与司法风险画像穿透，用于排查隐性关联方与回款/断供风险。",
         )
         cp_probes = list(forensics.get("counterparty_probes") or [])
@@ -220,7 +221,7 @@ def build_channel_workbook(payload: Mapping[str, Any], output_path: str | pathli
                 center_cols={2, 3, 5, 7},
             )
         else:
-            ws5.cell(r, 1, f"已执行 L4 客商深度穿透（探测 {fkpis.get('probed_counterparties', 0)} 家主体），暂未检出隐性股权/高管关联或司法风险传导线索。").font = _MUTED_FONT
+            ws5.cell(r, 1, f"已执行客商关联关系与风险核查（核查 {fkpis.get('probed_counterparties', 0)} 家主体），暂未检出隐性股权/高管关联或司法风险传导线索。").font = _MUTED_FONT
         ws5.freeze_panes = "A5"
 
     out = pathlib.Path(output_path)

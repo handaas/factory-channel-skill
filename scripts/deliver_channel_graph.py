@@ -137,7 +137,7 @@ def render_channel_graph_html(payload: Mapping[str, Any]) -> str:
                 for x in dual_alerts
             )
             l3_panels.append(
-                f'<section class="card"><div class="panel-title">L3 客商同体/循环贸易预警（Dual-Role Round-Tripping · 命中 {len(dual_alerts)} 家）</div>'
+                f'<section class="card"><div class="panel-title">客商同体/循环贸易预警（Dual-Role Round-Tripping · 命中 {len(dual_alerts)} 家）</div>'
                 '<div style="overflow-x:auto;"><table><thead><tr><th>双角色主体</th><th>下游客户侧线索</th><th>上游供应商侧线索</th><th>预警等级</th><th>核查建议</th></tr></thead>'
                 f'<tbody>{da_tr}</tbody></table></div></section>'
             )
@@ -149,7 +149,7 @@ def render_channel_graph_html(payload: Mapping[str, Any]) -> str:
                 for x in rep_rows
             )
             l3_panels.append(
-                f'<section class="card"><div class="panel-title">L3 高频复购与重复往来客商（{len(rep_rows)} 家）</div>'
+                f'<section class="card"><div class="panel-title">高频复购与重复往来客商（{len(rep_rows)} 家）</div>'
                 '<div style="overflow-x:auto;"><table><thead><tr><th>客商主体</th><th>方向</th><th>出现频次</th><th>取证解读</th></tr></thead>'
                 f'<tbody>{rp_tr}</tbody></table></div></section>'
             )
@@ -157,7 +157,7 @@ def render_channel_graph_html(payload: Mapping[str, Any]) -> str:
         if reg_rows:
             rg_tags = " ".join(f'<span class="badge">{_esc(x["region"])} ({_esc(x["count"])})</span>' for x in reg_rows)
             l3_panels.append(
-                f'<section class="card"><div class="panel-title">L3 客商显式区域聚集</div><div style="display:flex;flex-wrap:wrap;gap:8px;">{rg_tags}</div></section>'
+                f'<section class="card"><div class="panel-title">客商显式区域聚集</div><div style="display:flex;flex-wrap:wrap;gap:8px;">{rg_tags}</div></section>'
             )
 
     # L4 Cross-MCP Counterparty Related-Party & Risk Contagion panel (STRICTLY hidden when deep_probe_enabled=False)
@@ -172,13 +172,13 @@ def render_channel_graph_html(payload: Mapping[str, Any]) -> str:
                 for x in cp_probes
             )
             l4_panel = (
-                f'<section class="card"><div class="panel-title">L4 核心客商隐性关联交易与司法风险传导穿透（已探测 {len(cp_probes)} 家）</div>'
+                f'<section class="card"><div class="panel-title">核心客商隐性关联关系与司法风险传导核查（已探测 {len(cp_probes)} 家）</div>'
                 '<div style="overflow-x:auto;"><table><thead><tr><th>客商主体</th><th>上下游角色</th><th>法定代表人</th><th>隐性股权/高管关联排查</th><th>风险评分/等级</th><th>司法风险提示</th><th>关注等级</th></tr></thead>'
                 f'<tbody>{cp_tr}</tbody></table></div></section>'
             )
         else:
             l4_panel = (
-                '<section class="card"><div class="panel-title">L4 核心客商隐性关联交易与司法风险传导穿透</div>'
+                '<section class="card"><div class="panel-title">核心客商隐性关联关系与司法风险传导核查</div>'
                 f'<p style="font-size:12.5px;color:var(--muted);margin:0;">已深度穿透工商与风控记录 {_esc(fkpis.get("probed_counterparties", 0))} 家主体，暂未检出隐性关联交易或司法红线传导。</p></section>'
             )
 
@@ -190,7 +190,7 @@ def render_channel_graph_html(payload: Mapping[str, Any]) -> str:
             sub_parts.append(f"客商同体预警 {fkpis.get('dual_role_count', 0)} 家")
     sub_parts.append(f"渠道搜索候选 {len(search_rows)} 家")
     if deep_probe_enabled and forensics:
-        sub_parts.append(f"L4 客商穿透 {fkpis.get('probed_counterparties', 0)} 家")
+        sub_parts.append(f"客商关联核查 {fkpis.get('probed_counterparties', 0)} 家")
 
     side_options = ['<option value="">全部节点</option>']
     if extended_enabled:

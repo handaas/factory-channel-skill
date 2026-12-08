@@ -622,7 +622,7 @@ def build_insights(subject: Mapping[str, Any], core: Mapping[str, Any], metrics:
             insights.append({
                 "feature": "名称与主营标签命中",
                 "evidence": f"本次展示 {len(search_rows)} 条中，名称含关键词 {name_hits} 条；主营标签含关键词 {tag_hits} 条，其中仅靠标签命中的 {tag_only} 条。",
-                "interpretation": "名称或标签命中只说明关键词按字面出现在上游字段中；同义词（如 KUKA/库卡）与拆分词未合并，标签集合也常含跨行业词，不代表渠道商主营该产品，也不证明代理/授权关系。",
+                "interpretation": "名称或标签命中只说明关键词按字面出现在披露字段中；同义词（如 KUKA/库卡）与拆分词未合并，标签集合也常含跨行业词，不代表渠道商主营该产品，也不证明代理/授权关系。",
             })
     else:
         # 真实分析维度：上游只给序位排名，未给方向。
@@ -1205,8 +1205,8 @@ def main() -> None:
     parser.add_argument("--report-output", help="同时输出 HTML 报告（.html）与 Markdown 报告（.md）")
     parser.add_argument("--pdf-output", help="额外输出 PDF 报告（.pdf）；需要 Playwright + Chromium")
     parser.add_argument("--basic-only", action="store_true", help="仅调用基础渠道接口，不探测客户/供应商/图谱扩展接口，交付物彻底隐藏扩展板块")
-    parser.add_argument("--probe-top", type=int, default=10, help="L4 跨工商/风险 MCP 穿透重点客户与供应商上限（默认 10）")
-    parser.add_argument("--no-deep-probe", action="store_true", help="关闭 L4 跨 MCP 客商隐性关联与风控传导穿透，交付物彻底隐藏 L4 板块")
+    parser.add_argument("--probe-top", type=int, default=10, help="重点客户与供应商关联关系及风险核查上限（默认 10）")
+    parser.add_argument("--no-deep-probe", action="store_true", help="关闭客商隐性关联与风险传导核查，交付物自动省略对应板块")
     parser.add_argument("--no-deliverables", action="store_true", help="跳过生成渠道生态台账 Excel 与关系图谱 HTML")
     args = parser.parse_args()
 

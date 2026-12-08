@@ -105,7 +105,7 @@ def _pagination_gate(report: Mapping[str, Any]) -> Dict[str, Any]:
 
 def _detail_conf(sample_n: int, gate: Mapping[str, Any], *, is_stats: bool = False, is_l4: bool = False) -> Tuple[str, float]:
     if is_l4:
-        return "高置信(跨源核验)", 1.0
+        return "高置信(多维交叉核对)", 1.0
     if is_stats:
         return "高置信(全量统计)", 0.95
     trunc = gate.get("truncated") or []
@@ -113,7 +113,7 @@ def _detail_conf(sample_n: int, gate: Mapping[str, Any], *, is_stats: bool = Fal
         return f"中置信(样本{sample_n}条)", 0.85
     if trunc and sample_n > 0:
         lbl, f, t = trunc[0]
-        return f"样本观察({f}/{t}条，建议--max-pages 5)", 0.68
+        return f"样本观察({f}/{t}条，可扩样复核)", 0.68
     if sample_n > 0:
         return f"样本观察(样本{sample_n}条)", 0.72
     return "线索观察(待补采)", 0.60
@@ -216,7 +216,7 @@ def _apply_conclusions(
             extra_bits.append(consolidated_limit_note)
         if gate["small_truncated"]:
             lbl, f, t = gate["truncated"][0]
-            gate_txt = f"采样边界提示：{lbl}当前仅采集 {f}/{t} 条，明细级规律标注为「样本观察」，如需全量统计请使用 --max-pages 5 或更高预算。"
+            gate_txt = f"采样边界提示：{lbl}当前仅采集 {f}/{t} 条，明细级规律标注为「样本观察」，如需全量统计可扩大分页采样范围复核。"
             if "采样边界提示" not in str(caliber.get("limit") or ""):
                 extra_bits.append(gate_txt)
         if extra_bits:
@@ -236,7 +236,7 @@ def _extract_findings(report: Mapping[str, Any]) -> List[Dict[str, Any]]:
     if duals:
         conf, cs = _detail_conf(len(duals), gate, is_stats=True)
         out.append(_mk(
-            "高关注", conf, cs, "L3客商同体循环交易预警",
+            "高关注", conf, cs, "客商同体循环交易预警",
             f"检出 {len(duals)} 家主体同时出现在上下游名录（首家：{duals[0].get('partner')}）",
             f"{duals[0].get('customer_detail', '-')} ｜ {duals[0].get('supplier_detail', '-')}",
             "重点核查委托加工抵消、贸易走账或关联对倒交易实质",
@@ -246,7 +246,7 @@ def _extract_findings(report: Mapping[str, Any]) -> List[Dict[str, Any]]:
     if c_cnt or s_cnt:
         conf, cs = _detail_conf(c_cnt + s_cnt, gate)
         out.append(_mk(
-            "核心发现", conf, cs, "L3上下游客商集中度与高频合作",
+            "核心发现", conf, cs, "上下游客商集中度与高频合作",
             f"清洗后识别下游客户 {c_cnt} 家（Top5 占比 {fk.get('customer_top5_share', '-')}）、上游供应商 {s_cnt} 家（Top5 占比 {fk.get('supplier_top5_share', '-')}），高频合作方 {fk.get('repeat_partner_count', 0)} 家",
             f"显式地域聚集 Top 省：{'、'.join(r['region'] for r in (f.get('regional_clusters') or [])[:3]) or '-'}",
             "围绕高频复购客商核查供应链议价权与单一客商依赖风险",
@@ -258,7 +258,7 @@ def _extract_findings(report: Mapping[str, Any]) -> List[Dict[str, Any]]:
         risk_n = int(fk.get("risk_contagion_hits") or 0)
         conf, cs = _detail_conf(len(cps), gate, is_l4=True)
         out.append(_mk(
-            "高关注" if (rel_n > 0 or risk_n > 0) else "核心发现", conf, cs, "L4客商隐性关联与司法传导",
+            "高关注" if (rel_n > 0 or risk_n > 0) else "核心发现", conf, cs, "客商隐性关联与司法传导",
             f"穿透 {len(cps)} 家核心客商：发现隐性股权/高管关联 {rel_n} 家、司法风险暴露 {risk_n} 家",
             f"首要穿透客商：{cps[0].get('name', '-')}（{cps[0].get('risk_flags', '-')}）",
             "对高风险上游供应商建立备选替代名录，对关联客商核查交易公允性",
