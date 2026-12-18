@@ -26,7 +26,9 @@ def _svg_network_diagram(model: Mapping[str, Any]) -> str:
     cus = list(model.get("customers") or [])[:8]
     # Also surface top search rows as unconfirmed channel candidates when suppliers/customers are sparse
     cand = list(model.get("search_rows") or [])[:6]
-    if not sup and not cus and cand:
+    candidates_only = bool(not sup and not cus and cand)
+    right_title = "待核验渠道" if candidates_only else "下游客户 / 渠道节点"
+    if candidates_only:
         cus = [{"name": str(x.get("渠道/供应商名称") or x.get("企业名称") or "-"), "relation": "检索候选"} for x in cand]
 
     rows_n = max(len(sup), len(cus), 1)
@@ -39,7 +41,7 @@ def _svg_network_diagram(model: Mapping[str, Any]) -> str:
         '<marker id="arrCus" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M 0 1 L 10 5 L 0 9 z" fill="#059669"/></marker></defs>',
         f'<text x="140" y="28" text-anchor="middle" font-size="12" font-weight="700" fill="#0b3768">上游供应商 / 供给节点（{len(sup)}）</text>',
         f'<text x="{w/2}" y="28" text-anchor="middle" font-size="12" font-weight="700" fill="#0b3768">核心企业</text>',
-        f'<text x="{w-140}" y="28" text-anchor="middle" font-size="12" font-weight="700" fill="#0b3768">下游客户 / 渠道节点（{len(cus)}）</text>',
+        f'<text x="{w-140}" y="28" text-anchor="middle" font-size="12" font-weight="700" fill="#0b3768">{right_title}（{len(cus)}）</text>',
     ]
     # Draw edges first
     for i, _ in enumerate(sup):
@@ -68,7 +70,12 @@ def _svg_network_diagram(model: Mapping[str, Any]) -> str:
         parts.append(f'<text x="822" y="{ny+13:.1f}" text-anchor="middle" font-size="9.5" fill="#475569">{_esc(_short(str(c.get("relation") or "-"), 18))}</text>')
 
     parts.append("</svg>")
-    return "\n".join(parts)
+    from chart_evidence import describe_reading
+    if candidates_only:
+        reading = f"图中列出 {len(cus)} 个检索候选，合作关系待核验。"
+    else:
+        reading = f"图中列出上游供应节点 {len(sup)} 个、下游客户或渠道节点 {len(cus)} 个。每侧最多展示 8 个节点。"
+    return describe_reading("\n".join(parts), reading)
 
 
 def render_channel_graph_html(payload: Mapping[str, Any]) -> str:
@@ -93,6 +100,9 @@ def render_channel_graph_html(payload: Mapping[str, Any]) -> str:
     model = core.get("channel_network") or build_channel_network_model(
         payload, dry_run=bool(ds.get("dry_run"))
     )
+    subject = payload.get("subject") or {}
+    caliber = payload.get("caliber") or {}
+    combined_query_note = caliber.get("limit") if subject.get("mode") == "combined" else None
     fkpis = forensics.get("summary_kpis") if isinstance(forensics.get("summary_kpis"), Mapping) else {}
     suppliers = list(model.get("suppliers") or []) if extended_enabled else []
     customers = list(model.get("customers") or []) if extended_enabled else []
@@ -137,8 +147,8 @@ def render_channel_graph_html(payload: Mapping[str, Any]) -> str:
                 for x in dual_alerts
             )
             l3_panels.append(
-                f'<section class="card"><div class="panel-title">客商同体/循环贸易预警（Dual-Role Round-Tripping · 命中 {len(dual_alerts)} 家）</div>'
-                '<div style="overflow-x:auto;"><table><thead><tr><th>双角色主体</th><th>下游客户侧线索</th><th>上游供应商侧线索</th><th>预警等级</th><th>核查建议</th></tr></thead>'
+                f'<section class="card"><div class="panel-title">同时为客户和供应商的企业（{len(dual_alerts)} 家）</div>'
+                '<div style="overflow-x:auto;"><table><thead><tr><th>企业</th><th>下游客户侧线索</th><th>上游供应商侧线索</th><th>预警等级</th><th>核查建议</th></tr></thead>'
                 f'<tbody>{da_tr}</tbody></table></div></section>'
             )
         rep_rows = list(forensics.get("repeat_partners") or [])
@@ -157,29 +167,76 @@ def render_channel_graph_html(payload: Mapping[str, Any]) -> str:
         if reg_rows:
             rg_tags = " ".join(f'<span class="badge">{_esc(x["region"])} ({_esc(x["count"])})</span>' for x in reg_rows)
             l3_panels.append(
-                f'<section class="card"><div class="panel-title">客商显式区域聚集</div><div style="display:flex;flex-wrap:wrap;gap:8px;">{rg_tags}</div></section>'
+                f'<section class="card"><div class="panel-title">客户与供应商的地区分布</div><div style="display:flex;flex-wrap:wrap;gap:8px;">{rg_tags}</div></section>'
             )
 
-    # L4 Cross-MCP Counterparty Related-Party & Risk Contagion panel (STRICTLY hidden when deep_probe_enabled=False)
+    # Build offline ECharts specs for enterprise overview (Top partners by cooperation & Regional distribution)
+    chart_cards: List[str] = []
+    top_partners_for_chart = sorted(
+        [{"name": c.get("name") or "-", "freq": int(c.get("cooperation_times") or 1), "side": "客户"} for c in customers]
+        + [{"name": s.get("name") or "-", "freq": int(s.get("cooperation_times") or 1), "side": "供应商"} for s in suppliers],
+        key=lambda x: (-x["freq"], x["name"]),
+    )[:10]
+    if top_partners_for_chart:
+        top_partners_rev = list(reversed(top_partners_for_chart))
+        spec_freq = {
+            "type": "bar",
+            "orient": "h",
+            "names": [_short(str(x["name"]), 16) for x in top_partners_rev],
+            "values": [int(x["freq"]) for x in top_partners_rev],
+        }
+        chart_cards.append(
+            '<div class="chart-card">'
+            '<div class="panel-title">核心合作客商公开合作频次排行（Top 10）</div>'
+            f'<div class="chart-canvas" data-chart="bar" data-spec="{_esc(json.dumps(spec_freq, ensure_ascii=False))}"></div>'
+            '</div>'
+        )
+    reg_rows_chart = list(forensics.get("regional_clusters") or [])[:10]
+    if reg_rows_chart:
+        spec_reg = {
+            "type": "bar",
+            "orient": "v",
+            "names": [str(x["region"]) for x in reg_rows_chart],
+            "values": [int(x["count"]) for x in reg_rows_chart],
+        }
+        chart_cards.append(
+            '<div class="chart-card">'
+            '<div class="panel-title">已识别客商显式区域分布（按省/直辖市）</div>'
+            f'<div class="chart-canvas" data-chart="bar" data-spec="{_esc(json.dumps(spec_reg, ensure_ascii=False))}"></div>'
+            '</div>'
+        )
+    charts_grid_html = f'<div class="chart-grid">{"".join(chart_cards)}</div>' if chart_cards else ""
+
+    # Counterparty Related-Party & Dual-Track Risk Contagion panel (STRICTLY hidden when deep_probe_enabled=False)
     l4_panel = ""
     if deep_probe_enabled and forensics:
         cp_probes = list(forensics.get("counterparty_probes") or [])
         if cp_probes:
+            def _sev_cls(sev: str) -> str:
+                if sev == "高关注":
+                    return "badge-warn"
+                if sev == "中关注":
+                    return "badge-mid"
+                if sev == "仅存历史记录":
+                    return "badge-hist"
+                return "badge-ok"
             cp_tr = "".join(
                 f'<tr><td><strong>{_esc(x.get("name"))}</strong></td><td>{_esc(x.get("role"))}</td><td>{_esc(x.get("legal_rep"))}</td>'
-                f'<td>{_esc(x.get("related_party_clues"))}</td><td>{_esc(x.get("risk_score"))} / {_esc(x.get("risk_level"))}</td>'
-                f'<td>{_esc(x.get("risk_flags"))}</td><td><span class="badge {"badge-warn" if x.get("severity")=="高关注" else ""}">{_esc(x.get("severity"))}</span></td></tr>'
+                f'<td>{_esc(x.get("related_party_clues"))}</td>'
+                f'<td>{_esc(x.get("current_risk_flags") or x.get("risk_flags"))}</td>'
+                f'<td style="color:var(--muted);">{_esc(x.get("historical_risk_flags") or "无历史记录")}</td>'
+                f'<td><span class="badge {_sev_cls(str(x.get("severity") or ""))}">{_esc(x.get("severity"))}</span></td></tr>'
                 for x in cp_probes
             )
             l4_panel = (
-                f'<section class="card"><div class="panel-title">核心客商隐性关联关系与司法风险传导核查（已探测 {len(cp_probes)} 家）</div>'
-                '<div style="overflow-x:auto;"><table><thead><tr><th>客商主体</th><th>上下游角色</th><th>法定代表人</th><th>隐性股权/高管关联排查</th><th>风险评分/等级</th><th>司法风险提示</th><th>关注等级</th></tr></thead>'
+                f'<section class="card"><div class="panel-title">核心客商隐性关联关系与当前/历史司法风险传导核查（已核查 {len(cp_probes)} 家）</div>'
+                '<div style="overflow-x:auto;"><table><thead><tr><th>客商主体</th><th>上下游角色</th><th>法定代表人</th><th>隐性股权/高管关联排查</th><th>当前存续/近12月风险</th><th>历史已结(12月前)</th><th>关注等级</th></tr></thead>'
                 f'<tbody>{cp_tr}</tbody></table></div></section>'
             )
         else:
             l4_panel = (
                 '<section class="card"><div class="panel-title">核心客商隐性关联关系与司法风险传导核查</div>'
-                f'<p style="font-size:12.5px;color:var(--muted);margin:0;">已深度穿透工商与风控记录 {_esc(fkpis.get("probed_counterparties", 0))} 家主体，暂未检出隐性关联交易或司法红线传导。</p></section>'
+                f'<p style="font-size:12.5px;color:var(--muted);margin:0;">已核查工商及司法记录 {_esc(fkpis.get("probed_counterparties", 0))} 家主体，在已查记录中未发现股权、高管关联或当前高风险司法事项。</p></section>'
             )
 
     sub_parts: List[str] = []
@@ -229,7 +286,12 @@ table{{width:100%;border-collapse:collapse;font-size:12px;}} th{{background:var(
 td{{padding:8px 10px;border-bottom:1px solid var(--border);vertical-align:top;}}
 .badge{{display:inline-block;padding:2px 8px;border-radius:999px;background:var(--badge);color:var(--badge-fg);font-size:11px;font-weight:600;}}
 .badge-warn{{background:#fee2e2;color:#991b1b;}}
-@media print{{.actions,.filter-bar{{display:none !important;}}}}
+.badge-mid{{background:#fef3c7;color:#92400e;}}
+.badge-hist{{background:#e2e8f0;color:#334155;}}
+.badge-ok{{background:#dcfce7;color:#166534;}}
+.chart-grid{{display:grid;grid-template-columns:repeat(auto-fit,minmax(420px,1fr));gap:16px;}}
+.chart-card{{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:16px;}}
+@media print{{.actions,.filter-bar{{display:none !important;}}.chart-grid{{grid-template-columns:1fr !important;}}}}
 </style>
 </head>
 <body>
@@ -239,15 +301,17 @@ td{{padding:8px 10px;border-bottom:1px solid var(--border);vertical-align:top;}}
     <div class="sub">{_esc(" ｜ ".join(sub_parts))}</div>
   </div>
   <div class="actions">
-    <button class="btn" id="btnTheme" type="button">切换暗夜/晴空</button>
+    <button class="btn" id="btnTheme" type="button">切换显示主题</button>
     <button class="btn" id="btnCsv" type="button">导出节点台账 CSV</button>
     <button class="btn" onclick="window.print()" type="button">打印 / 存PDF</button>
   </div>
 </header>
 <main class="wrap">
   <div class="notice"><strong>口径边界：</strong>{_esc(model.get('methodology_note'))}</div>
+  {f'<div class="notice">{_esc(combined_query_note)}</div>' if combined_query_note else ''}
   {hygiene_bar}
   <section class="card"><div class="panel-title">上下游生态有向拓扑图（离线静态矢量图）</div>{svg_html}</section>
+  {charts_grid_html}
   {f'<section class="card"><div class="panel-title">渠道规模同行参考位置</div><div class="kv-grid">{kv_cards}</div></section>' if kv_cards else ''}
   {"".join(l3_panels)}
   {l4_panel}
@@ -288,8 +352,25 @@ const CH_DATA = {ch_json};
     const blob=new Blob(['\\uFEFF'+lines.join('\\n')],{{type:'text/csv;charset=utf-8;'}});
     const a=document.createElement('a'); a.href=URL.createObjectURL(blob); a.download=(CH_DATA.subject||'企业')+'_供应链生态节点.csv'; a.click();
   }};
+  if(typeof echarts!=='undefined' && typeof handaasChartOption==='function'){{
+    document.querySelectorAll('.chart-frame').forEach(frame=>{{
+      const c=frame.querySelector('.chart-canvas'); if(!c) return;
+      try{{
+        const spec=JSON.parse(c.getAttribute('data-spec')||'null');
+        const opt=handaasChartOption(spec); if(!opt) return;
+        const inst=echarts.init(c); inst.setOption(opt);
+        frame.setAttribute('data-chart-state','ready');
+      }}catch(e){{}}
+    }});
+  }}
 }})();
 </script>
 </body>
 </html>"""
+    vendor_path = pathlib.Path(__file__).resolve().parents[1] / "assets" / "vendor" / "echarts.min.js"
+    if '<div class="chart-canvas"' in html_doc:
+        if vendor_path.is_file():
+            vendor_js = vendor_path.read_text(encoding="utf-8")
+            html_doc = html_doc.replace("<script>\nconst CH_DATA =", f"<script>{vendor_js}</script>\n<script>\nconst CH_DATA =", 1)
+        html_doc = embed_static_charts(html_doc, vendor_path)
     return html_doc

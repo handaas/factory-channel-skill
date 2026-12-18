@@ -36,12 +36,14 @@ def html_to_pdf(h, p): return None
 
 
 
+from common import billing_unconfirmed
 from common import (
     REPORT_BANNER,
     REPORT_TYPE,
     attach_pagination,
     call_tool_once,
     collect_detail_pages,
+    large_page_plan,
     json_dumps,
     load_json_file,
     paid_call_scope,
@@ -54,8 +56,15 @@ from channel_forensics import build_channel_forensics
 def prepare_draft(payload): return payload
 
 from channel_network_model import build_channel_network_model
+from channel_scenarios import (
+    collect_compare_scenario,
+    collect_search_scenario,
+    collect_supply_audit_scenario,
+    normalize_channel_search_address,
+)
 from deliver_channel_workbook import build_channel_workbook
 from deliver_channel_graph import render_channel_graph_html
+from risk_time_split import analyze_risk_bundle_dual
 
 SAMPLE_PATH = pathlib.Path(__file__).resolve().parent.parent / "assets" / "report.example.json"
 
@@ -66,6 +75,7 @@ T_SEARCH = "channel_insight_channel_search"
 T_CUSTOMERS = "channel_insight_enterprise_customers"
 T_SUPPLIERS = "channel_insight_enterprise_suppliers"
 T_GRAPH = "channel_insight_business_relation_graph"
+T_LITIGATION = "channel_insight_litigation_risk_profile"
 
 
 def _available_tool_names() -> set[str]:
@@ -83,7 +93,7 @@ def _safe_filename(name: str) -> str:
 
 
 def generate_deliverables(payload: Dict[str, Any], out_dir: pathlib.Path) -> List[Dict[str, str]]:
-    """Produce 4-Sheet Channel Network Excel & Offline Interactive Supply-Chain Graph HTML."""
+    """Produce V3 enterprise HTML board (Word is compiled via build_deliverables.py; no Excel in enterprise mode)."""
     out_dir.mkdir(parents=True, exist_ok=True)
     subject = payload.get("subject") or {}
     core = payload.setdefault("core_analysis", {})
@@ -92,13 +102,10 @@ def generate_deliverables(payload: Dict[str, Any], out_dir: pathlib.Path) -> Lis
             payload, dry_run=bool((payload.get("data_source") or {}).get("dry_run"))
         )
     safe_name = _safe_filename(str(subject.get("enterprise") or subject.get("match_raw") or "渠道分析"))
-    xlsx_path = out_dir / f"渠道生态与上下游网络台账_{safe_name}.xlsx"
     html_path = out_dir / f"供应链上下游关系交互图谱_{safe_name}.html"
-    build_channel_workbook(payload, xlsx_path)
     html_path.write_text(render_channel_graph_html(payload), encoding="utf-8")
     deliverables = [
-        {"kind": "xlsx", "title": "渠道生态与上下游网络台账（4-Sheet Excel）", "path": str(xlsx_path)},
-        {"kind": "graph_html", "title": "供应链上下游关系交互图谱（HTML）", "path": str(html_path)},
+        {"kind": "graph_html", "title": "供应链上下游关系交互图谱（HTML看板）", "path": str(html_path)},
     ]
     payload["deliverables"] = deliverables
     return deliverables
@@ -176,6 +183,9 @@ def _int(value: Any) -> Optional[int]:
 def _safe_call(tool: str, arguments: Dict[str, Any]) -> Any:
     try:
         result = call_tool_once(mcp_client.call_tool, tool, arguments)
+        pending = billing_unconfirmed(result)
+        if pending:
+            return pending
         if _payload_status(result) == "error":
             return {"_error": "API错误"}
         return result
@@ -306,7 +316,7 @@ def _derive_core_metrics(metrics: List[Dict[str, Any]], core: Mapping[str, Any])
     if isinstance(analysis, dict) and analysis:
         peer_total = analysis.get("注册资本同行总数") or analysis.get("营收同行总数")
         if "同行企业总数" not in existing_labels and peer_total and str(peer_total) not in ("-", "", "0", "None"):
-            metrics.append({"label": "同行企业总数", "value": str(peer_total), "hint": "行业同赛道企业总量"})
+            metrics.append({"label": "同行企业总数", "value": str(peer_total), "hint": "同行业企业数量"})
             existing_labels.add("同行企业总数")
         reg_range = analysis.get("注册资本区间")
         if "注册资本区间" not in existing_labels and reg_range and str(reg_range) not in ("-", "", "None"):
@@ -798,6 +808,15 @@ def build_dry_run_payload(
         "deep_probe_enabled": bool(deep_probe),
         "extended_enabled": bool(include_extended),
     }
+    report["risk_dual_track"] = {
+        "cutoff_date": (dt.date.today() - dt.timedelta(days=365)).isoformat(),
+        "months": 12,
+        "verdict": "中度关注（【样例演练】近12月存在一般涉诉动态，历史案件已结）",
+        "current_count": 1,
+        "historical_count": 1,
+        "current_items": [{"category": "开庭公告（近12月/当年）", "count": 2, "latest_date": "2026-08-12", "label": "【样例演练】近12月新增开庭公告 2 条", "severity": "medium"}],
+        "historical_items": [{"category": "历史被执行人", "count": 3, "latest_date": "2019-05-20", "label": "【样例演练】12个月前历史被执行 3 条"}],
+    }
     return synthesize_channel_conclusions(report)
 
 
@@ -1040,7 +1059,7 @@ def build_payload(
     search_keyword: Optional[str],
     address: Optional[str],
     page_size: int,
-    max_pages: int = 1,
+    max_pages: int = 6,
     *,
     include_extended: bool = False,
     deep_probe: bool = False,
@@ -1059,35 +1078,40 @@ def build_payload(
     else:
         analysis = _safe_call(T_ANALYSIS, {"matchKeyword": enterprise, "keywordType": keyword_type})
 
-    customers_raw = suppliers_raw = graph_raw = None
+    customers_raw = suppliers_raw = graph_raw = target_lit_raw = None
     ext_products: List[Dict[str, str]] = []
     if include_extended and raw and enterprise and not resolved.get("requires_confirmation"):
         avail = _available_tool_names()
         mk_ext = {"matchKeyword": enterprise, "keywordType": keyword_type}
+        cs_ps = min(max(page_size, 20), 50)
         if T_CUSTOMERS in avail:
-            customers_raw = collect_detail_pages(_safe_call, T_CUSTOMERS, {**mk_ext, "pageSize": min(max(page_size, 1), 50)}, get_rows=_first_list, get_total=_safe_total, is_error=_is_api_error, max_pages=max_pages)
+            customers_raw = collect_detail_pages(_safe_call, T_CUSTOMERS, {**mk_ext, "pageSize": cs_ps}, get_rows=_first_list, get_total=_safe_total, is_error=_is_api_error, max_pages=max_pages)
             ext_products.append({"name": "企业下游客户", "product_id": "66bf124bf134a4c21b4fc2da"})
         if T_SUPPLIERS in avail:
-            suppliers_raw = collect_detail_pages(_safe_call, T_SUPPLIERS, {**mk_ext, "pageSize": min(max(page_size, 1), 50)}, get_rows=_first_list, get_total=_safe_total, is_error=_is_api_error, max_pages=max_pages)
+            suppliers_raw = collect_detail_pages(_safe_call, T_SUPPLIERS, {**mk_ext, "pageSize": cs_ps}, get_rows=_first_list, get_total=_safe_total, is_error=_is_api_error, max_pages=max_pages)
             ext_products.append({"name": "企业上游供应商", "product_id": "66bf124bf134a4c21b4fc2b8"})
         if T_GRAPH in avail:
             graph_raw = _safe_call(T_GRAPH, mk_ext)
             ext_products.append({"name": "经营关系图谱", "product_id": "66bf124bf134a4c21b4fc30b"})
+        if T_LITIGATION in avail:
+            target_lit_raw = _safe_call(T_LITIGATION, mk_ext)
+            ext_products.append({"name": "司法诉讼风险画像", "product_id": "66bb1aa834d3cd3e43928163"})
 
     # 渠道搜索：keywordType 在该接口是"搜索类型"枚举（综合搜索/主营产品），与企业主体
-    # keywordType 不同；搜索模式默认"综合搜索"，address 为空时不传（接口不允许 None）。
+    # keywordType 不同；搜索模式默认"综合搜索"，address 须转换为二维数组字符串（为空时不传）。
     # 分页按 total 驱动、在 max_pages 预算内翻页（pageIndex 由 collect_detail_pages 管理）。
     search: Any = {"_error": "未指定检索关键词，跳过渠道搜索"}
     if search_keyword:
+        norm_addr = normalize_channel_search_address(address)
         search_args = {k: v for k, v in {
             "matchKeyword": search_keyword,
-            "address": address,
+            "address": norm_addr,
             "keywordType": "综合搜索",
-            "pageSize": page_size,
+            "pageSize": min(max(page_size, 1), 50),
         }.items() if v is not None}
         search = collect_detail_pages(_safe_call, T_SEARCH, search_args,
                                       get_rows=_first_list, get_total=_safe_total, is_error=_is_api_error,
-                                      max_pages=max_pages)
+                                      max_pages=max_pages, page_plan=large_page_plan)
 
     # First-step MCP data hygiene BEFORE aggregation/forensics/deliverables
     hygiene_audits: List[Dict[str, Any]] = []
@@ -1180,6 +1204,9 @@ def build_payload(
         dry_run=False,
     )
     report["core_analysis"]["channel_forensics"] = forensics
+    if target_lit_raw is not None and not _is_api_error(target_lit_raw):
+        lp_in = {} if (isinstance(target_lit_raw, dict) and str(target_lit_raw.get("text") or "").strip() == "查询数据为空") else (target_lit_raw if isinstance(target_lit_raw, Mapping) else {})
+        report["risk_dual_track"] = analyze_risk_bundle_dual(litigation_profile=lp_in)
     report.setdefault("data_source", {})["data_hygiene"] = data_hygiene
     report["data_source"]["enabled_modules"] = {
         "deep_probe_enabled": bool(deep_probe),
@@ -1194,32 +1221,69 @@ def build_payload(
 
 def main() -> None:
     parser = argparse.ArgumentParser(description="Compose a factory channel analysis report via the channel MCP.")
-    parser.add_argument("--enterprise", help="企业全称或关键词（企业渠道分析模式，关键词将自动模糊补全）")
+    parser.add_argument("--mode", choices=["enterprise", "search", "supply_audit"], help="专项场景模式：enterprise(默认)/search(渠道寻源与Top尽调)/supply_audit(供应链深度审计)")
+    parser.add_argument("--compare", help="多企业供应链与渠道横向对标（以逗号分隔 2–5 家企业全称）")
+    parser.add_argument("--enterprise", help="企业全称或关键词（企业渠道分析或供应链深度审计模式）")
     parser.add_argument("--keyword-type", default="name", help="主体类型：name/nameId/regNumber/socialCreditCode")
-    parser.add_argument("--search", dest="search_keyword", help="渠道/供应商检索关键词（渠道检索模式）")
-    parser.add_argument("--address", help="渠道检索地址过滤（配合 --search 使用）")
-    parser.add_argument("--page-size", type=int, default=10, help="渠道搜索分页大小（最多 50）")
-    parser.add_argument("--max-pages", type=int, default=1, help="渠道搜索明细付费调用页数上限，默认1；先按 total 估算，只有必要且已授权时提高")
-    parser.add_argument("--dry-run", action="store_true", help="不调用真实 MCP，使用样例数据组装报告骨架")
+    parser.add_argument("--search", dest="search_keyword", help="渠道/供应商检索关键词（渠道寻源模式）")
+    parser.add_argument("--address", help="渠道检索地址过滤（可选，自动转为标准地区数组格式）")
+    parser.add_argument("--channel-trade-type", choices=("全部", "内贸", "外贸"), help="渠道寻源提交的销售模式条件")
+    parser.add_argument("--page-size", type=int, default=20, help="分页大小（默认 20，最多 50）")
+    parser.add_argument("--max-pages", type=int, default=6, help="明细分页调用页数上限（默认 6）")
+    parser.add_argument("--audit-top", type=int, default=8, help="渠道寻源模式下深度尽调评分的 Top 候选商数量（默认 8）")
+    parser.add_argument("--dry-run", action="store_true", help="不调用真实接口，使用样例数据组装报告骨架")
     parser.add_argument("--output", help="输出 JSON 路径；省略则打印到 stdout")
     parser.add_argument("--report-output", help="同时输出 HTML 报告（.html）与 Markdown 报告（.md）")
     parser.add_argument("--pdf-output", help="额外输出 PDF 报告（.pdf）；需要 Playwright + Chromium")
     parser.add_argument("--basic-only", action="store_true", help="仅调用基础渠道接口，不探测客户/供应商/图谱扩展接口，交付物彻底隐藏扩展板块")
-    parser.add_argument("--probe-top", type=int, default=10, help="重点客户与供应商关联关系及风险核查上限（默认 10）")
+    parser.add_argument("--probe-top", type=int, default=10, help="重点客户与供应商关联关系及风险核查上限（默认 10；supply_audit 模式默认 8）")
     parser.add_argument("--no-deep-probe", action="store_true", help="关闭客商隐性关联与风险传导核查，交付物自动省略对应板块")
     parser.add_argument("--no-deliverables", action="store_true", help="跳过生成渠道生态台账 Excel 与关系图谱 HTML")
     args = parser.parse_args()
 
-    if not args.enterprise and not args.dry_run and not args.search_keyword:
-        parser.error("至少需要 --enterprise（企业渠道分析模式）或 --search（渠道检索模式）；或使用 --dry-run。")
+    if not args.enterprise and not args.dry_run and not args.search_keyword and not args.compare:
+        parser.error("至少需要 --enterprise、--search、--compare 之一，或使用 --dry-run。")
 
     if args.max_pages is not None and args.max_pages < 1:
         parser.error("--max-pages 必须为正整数")
 
     ext_on = not args.basic_only
     deep_on = not args.no_deep_probe
+    if args.channel_trade_type and (args.mode != "search" or args.compare):
+        parser.error("--channel-trade-type 仅支持 --mode search")
 
-    if args.dry_run:
+    if args.compare:
+        ents = [e.strip() for e in _re.split(r"[,，;；]+", args.compare) if e.strip()]
+        payload = collect_compare_scenario(
+            ents,
+            keyword_type=args.keyword_type,
+            page_size=max(args.page_size, 50),
+            max_pages=args.max_pages,
+            dry_run=args.dry_run,
+        )
+    elif args.mode == "search":
+        kw = args.search_keyword or args.enterprise or "光伏逆变器"
+        payload = collect_search_scenario(
+            kw,
+            address=args.address,
+            trade_type=args.channel_trade_type,
+            page_size=args.page_size,
+            max_pages=args.max_pages,
+            audit_top=0 if args.no_deep_probe else max(1, int(args.audit_top)),
+            dry_run=args.dry_run,
+        )
+    elif args.mode == "supply_audit":
+        ent = args.enterprise or "示例科技有限公司"
+        probe_n = 0 if args.no_deep_probe else (8 if args.probe_top == 10 else max(0, int(args.probe_top)))
+        payload = collect_supply_audit_scenario(
+            ent,
+            keyword_type=args.keyword_type,
+            page_size=max(args.page_size, 50),
+            max_pages=args.max_pages,
+            probe_top=probe_n,
+            dry_run=args.dry_run,
+        )
+    elif args.dry_run:
         payload = build_dry_run_payload(
             args.enterprise or "示例科技有限公司",
             args.keyword_type,

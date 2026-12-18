@@ -48,13 +48,60 @@ def _fmt_products(row: Mapping[str, Any]) -> str:
     return _s(row.get("mainProducts") or row.get("goodsName") or row.get("biddingTitle") or row.get("biddingProjectType"))
 
 
+def _norm_province_name(raw: str) -> str:
+    s = _s(raw, "")
+    if not s or s == "-":
+        return ""
+    for suf in ("维吾尔自治区", "壮族自治区", "回族自治区", "自治区", "特别行政区", "省", "市"):
+        if s.endswith(suf) and len(s) > len(suf):
+            return s[: -len(suf)]
+    return s
+
+
 def _fmt_region(row: Mapping[str, Any]) -> str:
-    br = row.get("biddingRegion")
-    if isinstance(br, Mapping):
-        reg = "".join(_s(br.get(k), "") for k in ("province", "city", "district"))
-        if reg:
-            return reg
+    for key in ("customAddress", "address", "biddingRegion"):
+        br = row.get(key)
+        if isinstance(br, Mapping):
+            reg = "".join(_s(br.get(k), "") for k in ("province", "city", "district"))
+            if reg:
+                return reg
     return _s(row.get("region") or row.get("province") or row.get("city"))
+
+
+def _extract_province(row: Mapping[str, Any]) -> str:
+    for key in ("customAddress", "address", "biddingRegion"):
+        br = row.get(key)
+        if isinstance(br, Mapping):
+            p = _norm_province_name(str(br.get("province") or ""))
+            if p:
+                return p
+    return _norm_province_name(str(row.get("province") or ""))
+
+
+def _make_partner_row(item: Mapping[str, Any], default_role: str) -> Dict[str, Any]:
+    coop_raw = item.get("cooperationTimes")
+    try:
+        coop_int = max(1, int(coop_raw)) if coop_raw not in (None, "", "-") else 1
+    except (TypeError, ValueError):
+        coop_int = 1
+    amt_raw = item.get("totalAmount")
+    try:
+        amt_num = float(amt_raw) if amt_raw not in (None, "", "-") else None
+    except (TypeError, ValueError):
+        amt_num = None
+    return {
+        "name": _extract_partner_name(item),
+        "relation": _s(item.get("relation") or item.get("cooperateType") or item.get("biddingProjectType"), default_role),
+        "amount_or_share": _fmt_amount_or_coop(item),
+        "date": _s(item.get("anncPubTime") or item.get("tradeDate") or item.get("foundTime")),
+        "products": _fmt_products(item),
+        "region": _fmt_region(item),
+        "province": _extract_province(item) or "-",
+        "cooperation_times": coop_int,
+        "amount_num": amt_num,
+        "bidding_title": _s(item.get("biddingTitle")),
+        "project_type": _s(item.get("biddingProjectType")),
+    }
 
 
 def build_channel_network_model(payload: Mapping[str, Any], *, dry_run: bool = False) -> Dict[str, Any]:
@@ -70,44 +117,45 @@ def build_channel_network_model(payload: Mapping[str, Any], *, dry_run: bool = F
     suppliers_raw = [dict(r) for r in (core.get("enterprise_suppliers") or []) if isinstance(r, Mapping)]
     graph_raw = core.get("relation_graph") or {}
 
-    customers: List[Dict[str, Any]] = []
-    for c in customers_raw:
-        customers.append({
-            "name": _extract_partner_name(c),
-            "relation": _s(c.get("relation") or c.get("cooperateType") or c.get("biddingProjectType"), "下游客户"),
-            "amount_or_share": _fmt_amount_or_coop(c),
-            "date": _s(c.get("anncPubTime") or c.get("tradeDate") or c.get("foundTime")),
-            "products": _fmt_products(c),
-            "region": _fmt_region(c),
-            "cooperation_times": int(c.get("cooperationTimes") or 1) if str(c.get("cooperationTimes") or "").isdigit() else 1,
-            "amount_num": float(c["totalAmount"]) if isinstance(c.get("totalAmount"), (int, float)) else None,
-        })
-
-    suppliers: List[Dict[str, Any]] = []
-    for s in suppliers_raw:
-        suppliers.append({
-            "name": _extract_partner_name(s),
-            "relation": _s(s.get("relation") or s.get("cooperateType") or s.get("biddingProjectType"), "上游供应商"),
-            "amount_or_share": _fmt_amount_or_coop(s),
-            "date": _s(s.get("anncPubTime") or s.get("tradeDate") or s.get("foundTime")),
-            "products": _fmt_products(s),
-            "region": _fmt_region(s),
-            "cooperation_times": int(s.get("cooperationTimes") or 1) if str(s.get("cooperationTimes") or "").isdigit() else 1,
-            "amount_num": float(s["totalAmount"]) if isinstance(s.get("totalAmount"), (int, float)) else None,
-        })
+    customers: List[Dict[str, Any]] = [_make_partner_row(c, "下游客户") for c in customers_raw]
+    suppliers: List[Dict[str, Any]] = [_make_partner_row(s, "上游供应商") for s in suppliers_raw]
+    seen_c = {x["name"] for x in customers if x.get("name") and x["name"] != "-"}
+    seen_s = {x["name"] for x in suppliers if x.get("name") and x["name"] != "-"}
 
     if isinstance(graph_raw, Mapping):
+        for c in graph_raw.get("biddingCustomers") or []:
+            if isinstance(c, Mapping):
+                row = _make_partner_row(c, "图谱关联客户")
+                if row["name"] != "-" and row["name"] not in seen_c:
+                    seen_c.add(row["name"])
+                    customers.append(row)
+        for s in graph_raw.get("biddingSuppliers") or []:
+            if isinstance(s, Mapping):
+                nm = _extract_partner_name(s)
+                # Skip pure-digit/phone noise in relation_graph too
+                if nm == "-" or all(ch.isdigit() or ch in "-+() ." for ch in nm):
+                    continue
+                row = _make_partner_row(s, "图谱关联供应商")
+                if row["name"] not in seen_s:
+                    seen_s.add(row["name"])
+                    suppliers.append(row)
         for n in graph_raw.get("nodes") or graph_raw.get("resultList") or []:
             if isinstance(n, Mapping):
                 role = _s(n.get("type") or n.get("role") or n.get("nodeType"))
                 nm = _extract_partner_name(n)
                 if nm != "-":
                     if any(k in role.lower() for k in ("cust", "买", "客", "下")):
-                        if all(x["name"] != nm for x in customers):
-                            customers.append({"name": nm, "relation": "图谱关联客户", "amount_or_share": _s(n.get("weight")), "date": "-", "products": "-"})
+                        if nm not in seen_c:
+                            seen_c.add(nm)
+                            customers.append({"name": nm, "relation": "图谱关联客户", "amount_or_share": _s(n.get("weight")), "date": "-", "products": "-", "region": "-", "province": "-", "cooperation_times": 1, "amount_num": None})
                     elif any(k in role.lower() for k in ("supp", "供", "卖", "上")):
-                        if all(x["name"] != nm for x in suppliers):
-                            suppliers.append({"name": nm, "relation": "图谱关联供应商", "amount_or_share": _s(n.get("weight")), "date": "-", "products": "-"})
+                        if nm not in seen_s:
+                            seen_s.add(nm)
+                            suppliers.append({"name": nm, "relation": "图谱关联供应商", "amount_or_share": _s(n.get("weight")), "date": "-", "products": "-", "region": "-", "province": "-", "cooperation_times": 1, "amount_num": None})
+
+    # Sort customers & suppliers by cooperation_times desc, then amount_num desc
+    customers.sort(key=lambda x: (-int(x.get("cooperation_times") or 1), -(float(x.get("amount_num") or 0)), str(x.get("name") or "")))
+    suppliers.sort(key=lambda x: (-int(x.get("cooperation_times") or 1), -(float(x.get("amount_num") or 0)), str(x.get("name") or "")))
 
     return {
         "subject_name": canon,

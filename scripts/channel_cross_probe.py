@@ -13,6 +13,12 @@ import sys
 from typing import Any, Dict, List, Mapping, Optional, Sequence, Set
 
 
+from mcp_client import _make_sse_safe_http_client
+from risk_time_split import analyze_risk_bundle_dual
+
+from mcp_server_wrapper import local_stdio_env
+
+
 # 单 MCP 闭环配置：生产环境严格仅连接当前 Skill 专属 MCP 服务（factory-channel-mcp-server）；
 # 仅在研发测试阶段显式设置 HANDAAS_ALLOW_EXPERIMENTAL_CROSS_MCP=1 时才允许跨源实验探查。
 OWN_ENV_PREFIX = 'FACTORY_CHANNEL'
@@ -88,13 +94,8 @@ def _get_connection(domain: str = "own") -> Optional[Dict[str, str]]:
     return _get_experimental_connection(domain)
 
 
-def _resolve_wrapper_path() -> Optional[pathlib.Path]:
-    here = pathlib.Path(__file__).resolve()
-    for base in (here.parents[1], here.parents[2] if len(here.parents) > 2 else here.parents[1]):
-        cand = base / "assets" / "mcp_server_wrapper.py"
-        if cand.is_file():
-            return cand
-    return None
+def _resolve_wrapper_path() -> pathlib.Path:
+    return pathlib.Path(__file__).resolve().parent / "mcp_server_wrapper.py"
 
 def _sys_exec() -> str:
     py = os.environ.get("HANDAAS_MCP_PYTHON", "").strip()
@@ -297,7 +298,12 @@ class _SiblingClient:
                 if tok and "token=" not in conn["url"]:
                     headers["Authorization"] = f"Bearer {tok}"
                 hc = await self._stack.enter_async_context(
-                    httpx.AsyncClient(headers=headers, timeout=httpx.Timeout(60, read=120), follow_redirects=True)
+                    _make_sse_safe_http_client(
+                        httpx,
+                        headers=headers,
+                        timeout=httpx.Timeout(60, read=180),
+                        follow_redirects=True,
+                    )
                 )
                 streams = await self._stack.enter_async_context(streamable_http_client(url=conn["url"], http_client=hc))
                 r, w, *_ = streams
@@ -307,8 +313,8 @@ class _SiblingClient:
                 spath = pathlib.Path(conn["server_path"])
                 cwd = str(spath.resolve().parents[1])
                 wp = _resolve_wrapper_path()
-                wrapper_args = [str(wp), str(spath)] if wp else [str(spath), "stdio"]
-                params = StdioServerParameters(command=_sys_exec(), args=wrapper_args, env=None, cwd=cwd)
+                wrapper_args = [str(wp), str(spath)]
+                params = StdioServerParameters(command=_sys_exec(), args=wrapper_args, env=local_stdio_env(), cwd=cwd)
                 streams = await self._stack.enter_async_context(stdio_client(params))
                 r, w, *_ = streams
             session = await self._stack.enter_async_context(ClientSession(r, w))
@@ -342,16 +348,60 @@ class _SiblingClient:
             return {"_error": f"[{OWN_SERVER_DIR}:{tool}] {exc}"}
 
 
+def _fmt_reg_cap(val: Any) -> str:
+    if isinstance(val, dict):
+        if val.get("origin"):
+            return _text(val.get("origin"))
+        v = val.get("value")
+        coin = _text(val.get("coinType"))
+        if v not in (None, ""):
+            try:
+                num = float(v)
+                if num >= 1e8:
+                    return f"{num / 1e8:.2f} 亿{coin}"
+                if num >= 1e4:
+                    return f"{num / 1e4:.2f} 万{coin}"
+                return f"{num:,.0f} {coin}".strip()
+            except (TypeError, ValueError):
+                return f"{v} {coin}".strip()
+    return _text(val) or "-"
+
+
 def _extract_identity_sets(base_res: Any, g4_res: Any, mp_res: Any) -> Dict[str, Any]:
-    base = _as_result(base_res) if not _is_err(base_res) else {}
-    if not isinstance(base, dict):
-        base = {}
-    legal_rep = _text(base.get("operName") or base.get("legalPerson") or base.get("legalRep"))
-    address = _text(base.get("address") or base.get("regAddress"))
+    raw_base = _as_result(base_res) if not _is_err(base_res) else {}
+    if not isinstance(raw_base, dict):
+        raw_base = {}
+    base = raw_base.get("base_info") if isinstance(raw_base.get("base_info"), dict) else raw_base
+    tag = raw_base.get("tag") if isinstance(raw_base.get("tag"), dict) else {}
+    addr_val = base.get("addressValue") if isinstance(base.get("addressValue"), dict) else {}
+    ind_val = base.get("industry") if isinstance(base.get("industry"), dict) else {}
+
+    legal_rep = _text(
+        base.get("legalRepresentative")
+        or base.get("operName")
+        or base.get("legalPerson")
+        or base.get("legalRep")
+    )
+    address = _text(base.get("address") or addr_val.get("value") or base.get("regAddress"))
+    province = _text(addr_val.get("province"))
+    city = _text(addr_val.get("city"))
+    oper_status = _text(base.get("operStatus") or tag.get("operStatus"))
+    found_time = _text(base.get("foundTime"))
+    reg_capital = _fmt_reg_cap(base.get("regCapital"))
+    industry = _text(
+        ind_val.get("thirdIndustry")
+        or ind_val.get("secondIndustry")
+        or ind_val.get("firstIndustry")
+        or ind_val.get("originName")
+    )
+    cls_list = tag.get("enterpriseClassification") if isinstance(tag.get("enterpriseClassification"), list) else []
+    classification = " / ".join(_text(x) for x in cls_list if _text(x)) or "-"
+    is_anomaly = _int_val(tag.get("isAnomaly")) or 0
+
     holders: Set[str] = set()
     g4 = _as_result(g4_res) if not _is_err(g4_res) else {}
     if isinstance(g4, dict):
-        for h in (g4.get("calHolderList") or []):
+        for h in (g4.get("calHolderList") or []) + (g4.get("calStockHolderList") or []):
             if isinstance(h, dict):
                 hn = _text(h.get("name"))
                 if hn and hn != "-" and "其他" not in hn:
@@ -363,7 +413,45 @@ def _extract_identity_sets(base_res: Any, g4_res: Any, mp_res: Any) -> Dict[str,
         pn = _text(p.get("name") or p.get("personName"))
         if pn and pn != "-":
             persons.add(pn)
-    return {"legal_rep": legal_rep, "address": address, "holders": holders, "persons": persons}
+    return {
+        "legal_rep": legal_rep,
+        "address": address,
+        "province": province,
+        "city": city,
+        "oper_status": oper_status,
+        "found_time": found_time,
+        "reg_capital": reg_capital,
+        "industry": industry,
+        "classification": classification,
+        "is_anomaly": is_anomaly,
+        "holders": holders,
+        "persons": persons,
+    }
+
+
+def _short_dual_verdict(dual: Mapping[str, Any]) -> str:
+    cur = list(dual.get("current_items") or [])
+    hist = list(dual.get("historical_items") or [])
+    if any(x.get("severity") == "high" for x in cur):
+        return "高风险关注"
+    if cur:
+        return "中度关注"
+    if hist:
+        return "当前清洁·仅存历史"
+    return "低风险清洁"
+
+
+def _summarize_dual_flags(items: Sequence[Mapping[str, Any]], empty_label: str) -> str:
+    if not items:
+        return empty_label
+    parts: List[str] = []
+    for it in items:
+        cat = _text(it.get("category"))
+        cnt = it.get("count")
+        if cat:
+            cat_short = cat.replace("（近12月）", "").replace("（近12月/当年）", "").replace("（当年/近期）", "")
+            parts.append(f"{cat_short}({cnt})" if cnt is not None else cat_short)
+    return "、".join(parts[:5]) or empty_label
 
 
 def select_counterparties(
@@ -432,18 +520,17 @@ async def _probe_async(
             )
             target_sig = _extract_identity_sets(t_base, t_g4, t_mp)
 
-        # Step 2: Probe each counterparty across enterprise + enterprise-risk
+        # Step 2: Probe each counterparty using own single-service tools + dual-track risk split
         async def _one(t: Dict[str, str]) -> Dict[str, Any]:
             nm = t["name"]
-            c_base, c_g4, c_mp, sc_res, lt_res = await asyncio.gather(
-                cli.call("enterprise", "channel_insight_enterprise_base_info", {"keyword": nm}),
-                cli.call("enterprise", "channel_insight_four_level_graph", {"matchKeyword": nm, "keywordType": "name"}),
-                cli.call("enterprise", "channel_insight_enterprise_main_person_info", {"keyword": nm}),
-                cli.call("enterprise-risk", "enterprise_risk_insight_score", {"matchKeyword": nm, "keywordType": "name"}),
-                cli.call("enterprise-risk", "channel_insight_litigation_risk_profile", {"matchKeyword": nm, "keywordType": "name"}),
+            c_base, c_g4, c_mp, lt_res = await asyncio.gather(
+                cli.call("own", "channel_insight_enterprise_base_info", {"keyword": nm}),
+                cli.call("own", "channel_insight_four_level_graph", {"matchKeyword": nm, "keywordType": "name"}),
+                cli.call("own", "channel_insight_enterprise_main_person_info", {"keyword": nm}),
+                cli.call("own", "channel_insight_litigation_risk_profile", {"matchKeyword": nm, "keywordType": "name"}),
             )
-            if _is_err(c_base) and _is_err(sc_res):
-                errors.append(f"{nm}: 跨MCP穿透失败")
+            if _is_err(c_base) and _is_err(lt_res):
+                errors.append(f"{nm}: 客商工商与涉诉核查受阻")
 
             cp_sig = _extract_identity_sets(c_base, c_g4, c_mp)
 
@@ -460,54 +547,85 @@ async def _probe_async(
             if target_sig["address"] and cp_sig["address"] and len(target_sig["address"]) >= 10 and target_sig["address"] == cp_sig["address"]:
                 rel_clues.append("工商注册同址")
 
-            # Risk contagion signals
-            sc = _as_result(sc_res) if not _is_err(sc_res) else {}
+            # Dual-track Current (近12月/存续) vs Historical (12月前) litigation risk screening
             lt = _as_result(lt_res) if not _is_err(lt_res) else {}
             lp = lt.get("profile") if isinstance(lt, dict) and isinstance(lt.get("profile"), dict) else (lt if isinstance(lt, dict) else {})
-            ex_cnt = _pick_int(lp, "enforcementTotal", "executedCount", "bzxrCount") or 0
-            sx_cnt = _pick_int(lp, "edTotal", "dishonestCount", "sxCount") or 0
-            xg_cnt = _pick_int(lp, "limitedTotal", "limitHighCount", "xgCount") or 0
-            kt_cnt = _pick_int(lp, "caKaitingTotal", "courtCount", "ktggCount") or 0
-            score_v = sc.get("score") if isinstance(sc, dict) else None
-            risk_level = _text(sc.get("riskLevel") or sc.get("grade")) or "-" if isinstance(sc, dict) else "-"
+            if isinstance(lp, dict) and lp.get("text") == "查询数据为空":
+                lp = {}
+            dual = analyze_risk_bundle_dual(litigation_profile=lp)
+            cur_items = list(dual.get("current_items") or [])
+            hist_items = list(dual.get("historical_items") or [])
+            cur_high_n = sum(int(x.get("count") or 0) for x in cur_items if x.get("severity") == "high")
+            cur_total_n = sum(int(x.get("count") or 0) for x in cur_items)
+            hist_total_n = sum(int(x.get("count") or 0) for x in hist_items)
+            latest_cur_dates = [str(x.get("latest_date") or "") for x in cur_items if x.get("latest_date")]
+            latest_cur_date = max(latest_cur_dates) if latest_cur_dates else ""
 
-            risk_flags: List[str] = []
-            if sx_cnt > 0:
-                risk_flags.append(f"失信({sx_cnt})")
-            if xg_cnt > 0:
-                risk_flags.append(f"限高({xg_cnt})")
-            if ex_cnt > 0:
-                risk_flags.append(f"被执行({ex_cnt})")
-            if kt_cnt > 0:
-                risk_flags.append(f"开庭({kt_cnt})")
+            current_risk_flags = _summarize_dual_flags(cur_items, "当前/近12月无新增")
+            historical_risk_flags = _summarize_dual_flags(hist_items, "无历史记录")
+            verdict_short = _short_dual_verdict(dual)
 
             is_related = bool(rel_clues)
-            has_risk = bool(sx_cnt > 0 or xg_cnt > 0 or ex_cnt > 0)
-            severity = "高关注" if (is_related or sx_cnt > 0 or xg_cnt > 0) else ("中关注" if ex_cnt > 0 else "正常参考")
+            has_current_risk = bool(cur_items)
+            has_historical_only = (not has_current_risk) and bool(hist_items)
+            if is_related or cur_high_n > 0:
+                severity = "高关注"
+            elif has_current_risk:
+                severity = "中关注"
+            elif has_historical_only:
+                severity = "仅存历史记录"
+            else:
+                severity = "正常参考"
+
+            combined_flags = (
+                f"当前：{current_risk_flags}" + (f" ｜ 历史：{historical_risk_flags}" if hist_items else "")
+                if has_current_risk
+                else (f"仅查得历史记录：{historical_risk_flags}" if hist_items else "在已查当前及历史记录中未发现高风险司法事项")
+            )
             return {
                 "name": nm,
                 "role": t["role"],
                 "legal_rep": cp_sig["legal_rep"] or "-",
+                "oper_status": cp_sig["oper_status"] or "-",
+                "province": cp_sig["province"] or "-",
+                "found_time": cp_sig["found_time"] or "-",
+                "reg_capital": cp_sig["reg_capital"] or "-",
+                "industry": cp_sig["industry"] or "-",
+                "classification": cp_sig["classification"] or "-",
+                "is_anomaly": cp_sig["is_anomaly"],
                 "related_party_clues": "；".join(rel_clues) or "暂未检出显性股权/高管关联",
                 "is_related_party": is_related,
-                "risk_score": str(score_v) if score_v is not None else "-",
-                "risk_level": risk_level,
-                "risk_flags": "、".join(risk_flags) or "暂无司法红线命中",
-                "has_risk_contagion": has_risk,
+                "risk_level": verdict_short,
+                "risk_dual_verdict": dual.get("verdict") or verdict_short,
+                "current_risk_flags": current_risk_flags,
+                "historical_risk_flags": historical_risk_flags,
+                "current_risk_count": len(cur_items),
+                "current_risk_records": cur_total_n,
+                "current_high_count": cur_high_n,
+                "historical_risk_count": len(hist_items),
+                "historical_risk_records": hist_total_n,
+                "latest_current_date": latest_cur_date or "-",
+                "risk_flags": combined_flags,
+                "has_risk_contagion": has_current_risk,
+                "has_historical_only": has_historical_only,
                 "severity": severity,
+                "risk_dual": dual,
             }
 
         results = await asyncio.gather(*(_one(t) for t in targets))
 
+    sev_rank = {"高关注": 0, "中关注": 1, "仅存历史记录": 2, "正常参考": 3}
     results = sorted(
         results,
-        key=lambda x: (0 if x["is_related_party"] else (1 if x["has_risk_contagion"] else 2), x["name"]),
+        key=lambda x: (sev_rank.get(str(x.get("severity")), 9), -int(x.get("current_high_count") or 0), -int(x.get("current_risk_records") or 0), x["name"]),
     )
     return {
         "counterparty_probes": results,
         "probed_count": len(results),
         "related_party_hits": sum(1 for x in results if x["is_related_party"]),
         "risk_contagion_hits": sum(1 for x in results if x["has_risk_contagion"]),
+        "current_high_hits": sum(1 for x in results if int(x.get("current_high_count") or 0) > 0),
+        "historical_only_hits": sum(1 for x in results if x.get("has_historical_only")),
         "errors": errors[:10],
     }
 

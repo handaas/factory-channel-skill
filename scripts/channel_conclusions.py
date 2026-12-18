@@ -256,12 +256,28 @@ def _extract_findings(report: Mapping[str, Any]) -> List[Dict[str, Any]]:
     if cps:
         rel_n = int(fk.get("related_party_hits") or 0)
         risk_n = int(fk.get("risk_contagion_hits") or 0)
+        high_n = int(fk.get("current_high_hits") or 0)
+        hist_n = int(fk.get("historical_only_hits") or 0)
         conf, cs = _detail_conf(len(cps), gate, is_l4=True)
         out.append(_mk(
-            "高关注" if (rel_n > 0 or risk_n > 0) else "核心发现", conf, cs, "客商隐性关联与司法传导",
-            f"穿透 {len(cps)} 家核心客商：发现隐性股权/高管关联 {rel_n} 家、司法风险暴露 {risk_n} 家",
-            f"首要穿透客商：{cps[0].get('name', '-')}（{cps[0].get('risk_flags', '-')}）",
-            "对高风险上游供应商建立备选替代名录，对关联客商核查交易公允性",
+            "高关注" if (rel_n > 0 or high_n > 0) else ("中关注" if risk_n > 0 else "核心发现"),
+            conf, cs, "客商隐性关联与当前/历史风险传导",
+            f"已核查 {len(cps)} 家主要客户和供应商。{rel_n} 家有股权或高管关联线索，{risk_n} 家有近12个月或仍有效的风险记录（其中 {high_n} 家有高风险记录），另有 {hist_n} 家仅有12个月前的记录",
+            f"首要核查客商：{cps[0].get('name', '-')}（{cps[0].get('risk_level', '-')}｜{cps[0].get('current_risk_flags', cps[0].get('risk_flags', '-'))}）",
+            "对有当前高风险记录的客商，建议核实履约保障或评估备选供应商。仅有历史记录的客商按常规流程复核，有关联线索的客商另行核实交易价格和条件",
+        ))
+
+    dual = report.get("risk_dual_track")
+    if isinstance(dual, Mapping) and (dual.get("current_items") or dual.get("historical_items")):
+        cur_items = list(dual.get("current_items") or [])
+        hist_items = list(dual.get("historical_items") or [])
+        has_high = any(x.get("severity") == "high" for x in cur_items)
+        out.append(_mk(
+            "高关注" if has_high else ("中关注" if cur_items else "核心发现"),
+            "高置信(风险时效切分)", 0.96, "目标企业自身司法风险时效分层",
+            f"按切分点 {dual.get('cutoff_date', '-')} 划分：当前存续/近12月涉诉动态 {len(cur_items)} 类，12个月前历史记录 {len(hist_items)} 类（{dual.get('verdict', '-')}）",
+            "；".join(str(x.get("label") or "") for x in (cur_items[:2] or hist_items[:2])),
+            "聚焦近12个月新增诉讼进展与履约影响，历史已结或超期记录仅作背景参考",
         ))
     return out
 

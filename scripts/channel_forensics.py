@@ -57,10 +57,16 @@ def _build_dry_run_forensics(
                 "legal_rep": "张某（样例）",
                 "related_party_clues": "【样例演练】董监高/法人交叉任职(张某)、共同上层股东(示例控股)",
                 "is_related_party": True,
-                "risk_score": "68",
-                "risk_level": "中关注",
-                "risk_flags": "开庭(4)、被执行(1)",
+                "risk_level": "高风险关注",
+                "current_risk_flags": "被执行人(1)、开庭公告(2)",
+                "historical_risk_flags": "历史裁判文书(3)",
+                "current_risk_count": 2,
+                "current_high_count": 1,
+                "historical_risk_count": 1,
+                "latest_current_date": "2026-08-15",
+                "risk_flags": "当前：被执行人(1)、开庭公告(2) ｜ 历史：历史裁判文书(3)",
                 "has_risk_contagion": True,
+                "has_historical_only": False,
                 "severity": "高关注",
             },
             {
@@ -69,10 +75,16 @@ def _build_dry_run_forensics(
                 "legal_rep": "李某（样例）",
                 "related_party_clues": "暂未检出显性股权/高管关联",
                 "is_related_party": False,
-                "risk_score": "91",
-                "risk_level": "正常参考",
-                "risk_flags": "暂无司法红线命中",
+                "risk_level": "低风险清洁",
+                "current_risk_flags": "当前/近12月无新增",
+                "historical_risk_flags": "无历史记录",
+                "current_risk_count": 0,
+                "current_high_count": 0,
+                "historical_risk_count": 0,
+                "latest_current_date": "-",
+                "risk_flags": "在已查当前及历史记录中未发现高风险司法事项",
                 "has_risk_contagion": False,
+                "has_historical_only": False,
                 "severity": "正常参考",
             },
         ]
@@ -220,22 +232,19 @@ def build_channel_forensics(
     cust_cr5 = _top5_concentration(customers)
     supp_cr5 = _top5_concentration(suppliers)
 
-    # 3. Regional clustering (strictly from explicit region/province/city/address/biddingRegion fields)
+    # 3. Regional clustering (strictly single-counted from normalized customers + suppliers)
     reg_counter: Counter[str] = Counter()
-    for row in list(raw_customers) + list(raw_suppliers) + list(customers) + list(suppliers):
+    for row in list(customers) + list(suppliers):
         if isinstance(row, Mapping):
-            br = row.get("biddingRegion")
-            rg = _infer_region(br) if isinstance(br, Mapping) else ""
-            if not rg:
-                rg = _infer_region(row)
+            rg = _infer_region(row)
             if rg:
                 reg_counter[rg] += 1
     regional_clusters = [
-        {"region": rg, "count": cnt, "note": "基于客商明细显式地域字段统计"}
-        for rg, cnt in reg_counter.most_common(10)
+        {"region": rg, "count": cnt, "note": "基于清洗后客商明细显式地域字段统计"}
+        for rg, cnt in reg_counter.most_common(12)
     ]
 
-    # 4. L4 Counterparty probes (strictly empty when deep_probe_enabled is False)
+    # 4. Counterparty probes (strictly empty when deep_probe_enabled is False)
     cp_probes = list((probe_result or {}).get("counterparty_probes") or []) if deep_probe_enabled else []
     probe_errors = list((probe_result or {}).get("errors") or []) if deep_probe_enabled else []
 
@@ -253,6 +262,8 @@ def build_channel_forensics(
             "probed_counterparties": len(cp_probes),
             "related_party_hits": sum(1 for x in cp_probes if x.get("is_related_party")),
             "risk_contagion_hits": sum(1 for x in cp_probes if x.get("has_risk_contagion")),
+            "current_high_hits": sum(1 for x in cp_probes if int(x.get("current_high_count") or 0) > 0),
+            "historical_only_hits": sum(1 for x in cp_probes if x.get("has_historical_only")),
         },
         "concentration": {"customers": cust_cr5, "suppliers": supp_cr5},
         "dual_role_alerts": dual_role_alerts,
@@ -260,5 +271,5 @@ def build_channel_forensics(
         "regional_clusters": regional_clusters,
         "counterparty_probes": cp_probes,
         "probe_errors": probe_errors,
-        "methodology": "基于清洗后客商明细核查 Top5 集中度、重复合作频次、客商同体循环交易预警与显式区域聚集；开启关联核查时同步核对核心客商的隐性关联关系与司法风险传导。",
+        "methodology": "基于清洗后客商明细核查 Top5 集中度、重复合作频次、客商同体循环交易预警与显式区域聚集；开启关联核查时同步核对核心客商的隐性关联关系与近期及历史司法记录。",
     }
