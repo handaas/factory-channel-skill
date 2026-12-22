@@ -22,16 +22,39 @@
 
 查询企业供应链时建议提供工商全称；做渠道寻源时，可同时叠加省份及内贸、外贸方向来缩小候选范围。
 
-## 🧭 六个方向，按业务问题选用
+## 🧭 使用场景：怎么提问，能得到什么
 
-| 您想知道 | 可以查看 | 适合用在 |
-| --- | --- | --- |
-| 🕸️ 企业的客户和供应商都是谁？ | 上下游往来名录、地区分布与重复合作次数 | 商业尽调、大客户摸底与生态盘点 |
-| 🔁 下游客户复购稳不稳？ | 复购率、高频核心客户清单与终端直客占比 | 评估客户粘性与二供切入难度 |
-| ⚠️ 核心客商有没有当前履约隐患？ | 客商近 12 个月存续风险与历史记录分层、隐性关联排查 | 授信审批、年度供应商复审与风控排雷 |
-| 🤝 是否存在既是客户又是供应商的主体？ | 双角色同体客商识别与往来明细对照 | 贸易合规审计与关联交易核查 |
-| 🔍 某个产品去哪里找靠谱经销商？ | 区域渠道池结构、老牌渠道占比与重点候选商初筛评分 | 新市场招商与代理商准入筛选 |
-| ⚔️ 和竞品的客户、供应商重合吗？ | 重合终端客户、共同供应商与各自重仓省市对比 | 制定区域攻防与差异化拓客计划 |
+已有目标企业，写全称并说明要查客户、供应商还是双方。还没有合作对象，直接写产品名、目标省份，以及想找内贸还是外贸经销商。
+
+复制最接近的问法，换成您的信息即可。点击文件名查看成品，或浏览[全部示例](examples/README.md)。
+
+### 初次接触一家企业，谁给它供货，谁向它采购？
+
+> 帮我画出比亚迪股份有限公司的上下游关系。把客户、供应商和同时扮演两种角色的企业分开，看看重点合作方有没有股权或高管关联。
+
+**您会得到**：可按上下游查看的关系图和重点客商名单，标出角色重叠、关联关系及近期司法记录，便于核实交易背景。  
+**交付文件**：[HTML 关系图谱](examples/channel_byd/供应链上下游关系交互图谱_比亚迪股份有限公司.html) · [Word 专报](examples/channel_byd/供应链上下游与渠道分析专报_比亚迪股份有限公司.docx) · [JSON 数据](examples/channel_byd/data.json) ｜ [单企业上下游关系图谱 · 示例说明](examples/channel_byd/README.md)
+
+### 布局新区域，同行有哪些共同客户和共同供应商？
+
+> 对比迈瑞医疗和联影医疗的上下游。请分别找共同采购单位和共同供应商，再看看哪些省份的客户只在一家企业的样本里多次出现。
+
+**您会得到**：上下游各自的重合名单、地区分布和重复合作情况。可先核对终端客户与代理机构，再确定要走访的区域。  
+**交付文件**：[HTML 交互看板](examples/channel_compare_mindray_uih/竞品供应链与渠道对标看板_迈瑞_vs_联影.html) · [Word 专报](examples/channel_compare_mindray_uih/竞品供应链与渠道对标专报_迈瑞_vs_联影.docx) · [JSON 数据](examples/channel_compare_mindray_uih/data.json) ｜ [多竞品供应链与渠道对标 · 示例说明](examples/channel_compare_mindray_uih/README.md)
+
+### 续约复盘，哪些是长期客户，哪些合作方需先查履约情况？
+
+> 请梳理迈瑞医疗下游客户的采购频次，区分终端买家和招标代理，再把主要客户、供应商近一年及更早的司法记录分开列出。
+
+**您会得到**：按合作频次分组的客商台账，可核对重复交易的对象、实际买方和近期风险，方便安排续约回访。  
+**交付文件**：[Word 专报](examples/channel_audit_mindray/供应链深度审计与风控专报_深圳迈瑞生物医疗电子股份有限公司.docx) · [Excel 台账](examples/channel_audit_mindray/供应链深度审计与客商风控台账_深圳迈瑞生物医疗电子股份有限公司.xlsx) · [JSON 数据](examples/channel_audit_mindray/data.json) ｜ [供应链合作粘性深度审计 · 示例说明](examples/channel_audit_mindray/README.md)
+
+### 新产品招代理，哪些经销商值得先联系？
+
+> 我们生产光伏逆变器，准备找内贸经销商。请按省市和经营年限整理候选企业，选几家重点查工商和近期履约情况，说明先联系谁。
+
+**您会得到**：候选经销商名录、重点核查结果和推荐理由，便于进一步确认代理区域、授权期限及在售品牌。  
+**交付文件**：[Word 专报](examples/channel_search_pv_inverter/渠道寻源与经销商尽调专报_光伏逆变器.docx) · [Excel 台账](examples/channel_search_pv_inverter/渠道寻源与经销商评分台账_光伏逆变器.xlsx) · [JSON 数据](examples/channel_search_pv_inverter/data.json) ｜ [行业渠道寻源与经销商筛选 · 示例说明](examples/channel_search_pv_inverter/README.md)
 
 ## 🔬 示例解读｜两家医疗龙头，下游客户和上游供应商重合吗？
 
@@ -78,24 +101,6 @@
 | 交互拓扑图谱、筛选重合客群 | 图文兼备、适合评审与归档 | 核对客商清单、推进招商跟进 | 二次分析、对接供应链系统 |
 
 含交互看板的场景支持在浏览器中直接打印或导出 PDF。
-
-### 📂 适用场景与交付组合
-
-| 适用场景 | 交付组合 | 推荐关注 |
-| --- | --- | --- |
-| 单企业上下游关系图谱 | HTML 交互看板 + Word 专报 + JSON 数据 | 双翼关系图谱、客商同体预警、隐性关联与双轨司法风险 |
-| 多竞品供应链与渠道对标 | HTML 交互看板 + Word 专报 + JSON 数据 | 重合终端客户、共同供应商、复购粘性差与省市重仓对比 |
-| 供应链合作粘性深度审计 | Word 专报 + Excel 台账 + JSON 数据 | 复购频次分层、直客与代理区分、重点客商当前风险复审 |
-| 行业渠道寻源与经销商筛选 | Word 专报 + Excel 台账 + JSON 数据 | 区域渠道结构、候选商尽调评分与风险拦截依据 |
-
-**快速查看示例交付物**（更多说明见 [示例总览](examples/README.md)）：
-
-| 示例场景 | 快速查看 |
-| --- | --- |
-| 深圳迈瑞生物医疗电子股份有限公司 供应链深度审计与客商风控报告 | [Word](examples/channel_audit_mindray/供应链深度审计与风控专报_深圳迈瑞生物医疗电子股份有限公司.docx) · [Excel](examples/channel_audit_mindray/供应链深度审计与客商风控台账_深圳迈瑞生物医疗电子股份有限公司.xlsx) · [JSON](examples/channel_audit_mindray/data.json) · [说明](examples/channel_audit_mindray/README.md) |
-| 比亚迪股份有限公司 企业规模同行基准报告 | [HTML](examples/channel_byd/供应链上下游关系交互图谱_比亚迪股份有限公司.html) · [Word](examples/channel_byd/供应链上下游与渠道分析专报_比亚迪股份有限公司.docx) · [JSON](examples/channel_byd/data.json) · [说明](examples/channel_byd/README.md) |
-| 迈瑞 vs 联影 竞品供应链与渠道对标报告 | [HTML](examples/channel_compare_mindray_uih/竞品供应链与渠道对标看板_迈瑞_vs_联影.html) · [Word](examples/channel_compare_mindray_uih/竞品供应链与渠道对标专报_迈瑞_vs_联影.docx) · [JSON](examples/channel_compare_mindray_uih/data.json) · [说明](examples/channel_compare_mindray_uih/README.md) |
-| 光伏逆变器 渠道寻源与经销商筛选报告 | [Word](examples/channel_search_pv_inverter/渠道寻源与经销商尽调专报_光伏逆变器.docx) · [Excel](examples/channel_search_pv_inverter/渠道寻源与经销商评分台账_光伏逆变器.xlsx) · [JSON](examples/channel_search_pv_inverter/data.json) · [说明](examples/channel_search_pv_inverter/README.md) |
 
 ## 💡 使用数据时，请留意
 
