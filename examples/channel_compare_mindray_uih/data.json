@@ -1,0 +1,2214 @@
+{
+  "schema_version": "v3",
+  "report_type": "factory_channel_analysis",
+  "title": "迈瑞 vs 联影 竞品供应链与渠道对标报告",
+  "banner": "渠道信息分析报告",
+  "subject": {
+    "enterprise": "迈瑞 vs 联影",
+    "matchKeyword": "迈瑞 vs 联影",
+    "match_raw": "深圳迈瑞生物医疗电子股份有限公司,上海联影医疗科技股份有限公司",
+    "enterprises": [
+      "深圳迈瑞生物医疗电子股份有限公司",
+      "上海联影医疗科技股份有限公司"
+    ],
+    "mode": "compare",
+    "search_mode": false,
+    "resolved": true
+  },
+  "abstract": "本次比对检出重合客户 11 家。客户交集中有 9 家未标注为招采或贸易代理。当前保存的供应商记录中检出 0 家重合主体。迈瑞纳入的 300 家客户中，有 110 家出现两次及以上合作。联影纳入的 297 家客户中，有 167 家出现两次及以上合作。渠道复核可先比对重复合作项目的标段、公告日期和采购主体。",
+  "summary": "本次比对检出重合客户 11 家。客户交集中有 9 家未标注为招采或贸易代理。当前保存的供应商记录中检出 0 家重合主体。迈瑞纳入的 300 家客户中，有 110 家出现两次及以上合作。联影纳入的 297 家客户中，有 167 家出现两次及以上合作。渠道复核可先比对重复合作项目的标段、公告日期和采购主体。",
+  "executive_highlights": [
+    {
+      "tone": "navy",
+      "tag": "合作记录交集",
+      "title": "本次比对检出重合客户 11 家",
+      "body": "客户交集中有 9 家未标注为招采或贸易代理。当前保存的供应商记录中检出 0 家重合主体。"
+    },
+    {
+      "tone": "ok",
+      "tag": "重复合作",
+      "title": "当前记录中的重复合作",
+      "body": "迈瑞纳入的 300 家客户中，有 110 家出现两次及以上合作。联影纳入的 297 家客户中，有 167 家出现两次及以上合作。渠道复核可先比对重复合作项目的标段、公告日期和采购主体。"
+    },
+    {
+      "tone": "accent",
+      "tag": "区域覆盖",
+      "title": "已知地址的省市覆盖",
+      "body": "迈瑞覆盖 30 个省市，联影覆盖 27 个省市。省市分布仅按有可用地址的客户记录统计。"
+    },
+    {
+      "tone": "warn",
+      "tag": "近期及历史司法记录对比",
+      "title": "近期与历史风险时效对照",
+      "body": "现有当前存续或近12个月事项与历史事项分别为迈瑞 10 条与 118 条，联影 60 条与 95 条。可按案号、主体角色和履行状态复核当期事项，再评估对具体合作的影响。"
+    }
+  ],
+  "executive_summary": [
+    "【合作记录交集】本次比对检出重合客户 11 家。客户交集中有 9 家未标注为招采或贸易代理。当前保存的供应商记录中检出 0 家重合主体。",
+    "【重复合作】当前记录中的重复合作。迈瑞纳入的 300 家客户中，有 110 家出现两次及以上合作。联影纳入的 297 家客户中，有 167 家出现两次及以上合作。渠道复核可先比对重复合作项目的标段、公告日期和采购主体。",
+    "【区域覆盖】已知地址的省市覆盖。迈瑞覆盖 30 个省市，联影覆盖 27 个省市。省市分布仅按有可用地址的客户记录统计。",
+    "【近期及历史司法记录对比】近期与历史风险时效对照。现有当前存续或近12个月事项与历史事项分别为迈瑞 10 条与 118 条，联影 60 条与 95 条。可按案号、主体角色和履行状态复核当期事项，再评估对具体合作的影响。"
+  ],
+  "metrics": [
+    {
+      "label": "对标企业数",
+      "value": "2 家",
+      "hint": "迈瑞、联影"
+    },
+    {
+      "label": "正面重合客户",
+      "value": "11 家",
+      "hint": "其中 9 家未标注为招采或贸易代理"
+    },
+    {
+      "label": "重合上游供应商",
+      "value": "0 家",
+      "hint": "在本次纳入的各企业供应商记录内做名称交叉核查"
+    },
+    {
+      "label": "样本中仅单方可见的重复合作客户",
+      "value": "265 家",
+      "hint": "在单方记录中出现两次及以上合作且未见于对手样本"
+    },
+    {
+      "label": "迈瑞复购率",
+      "value": "约 36.7%",
+      "hint": "覆盖 30 省，最高 36 次"
+    },
+    {
+      "label": "联影复购率",
+      "value": "约 56.2%",
+      "hint": "覆盖 27 省，最高 50 次"
+    }
+  ],
+  "caliber": {
+    "match_target": "迈瑞 vs 联影",
+    "match_type": "多企业供应链上下游与渠道横向对标",
+    "data_scope": "迈瑞纳入分析的下游客户 300 家、上游供应商 39 家。联影纳入分析的下游客户 297 家、上游供应商 17 家。分页进度按上游原始记录条数计算，纳入规模按清洗后的合作主体计数。",
+    "reference_basis": "公开招投标合作客户与供应商记录、企业经营关系图谱、企业规模同行基准、工商基本信息及公开司法涉诉公告。",
+    "limit": "1. 迈瑞下游客户已扫描 300 / 1,000 条，剩余 700 条。联影下游客户已扫描 300 / 1,000 条，剩余 700 条。客户交集及仅单方可见的合作均以纳入的记录计算。 2. 结合公开合作名称区分终端客户与招采或贸易代理，接洽前核对交易对手的实际角色。 3. 迈瑞上游供应商已扫描 39 / 39 条，分页已核对完整。联影上游供应商已扫描 17 / 17 条，分页已核对完整。重合供应商统计限于本次已纳入记录。 4. 近12个月新增涉诉与仍存续的事项单列，较早的历史记录另行对照。",
+    "products": [
+      "渠道分析",
+      "企业下游客户",
+      "企业上游供应商",
+      "经营关系图谱",
+      "企业工商基本信息",
+      "司法诉讼风险画像"
+    ]
+  },
+  "risk_dual_track": {
+    "cutoff_date": "2025-12-09",
+    "months": 12,
+    "verdict": "迈瑞：高风险关注 ｜ 联影：中度关注",
+    "current_count": 2,
+    "historical_count": 2,
+    "current_items": [
+      {
+        "category": "迈瑞",
+        "count": 10,
+        "severity": "high",
+        "label": "高风险关注：被执行人(1)、裁判文书(1)、法院公告(1)、开庭公告(7)（样本近期动态共 10 条）"
+      },
+      {
+        "category": "联影",
+        "count": 60,
+        "severity": "medium",
+        "label": "中度关注：裁判文书(4)、法院公告(15)、开庭公告(41)（样本近期动态共 60 条）"
+      }
+    ],
+    "historical_items": [
+      {
+        "category": "迈瑞",
+        "count": 118,
+        "label": "12个月前历史记录：历史被执行人(7)、历史裁判文书(49)、历史法院公告(24)、历史开庭公告(38)（共 118 条）"
+      },
+      {
+        "category": "联影",
+        "count": 95,
+        "label": "12个月前历史记录：历史被执行人(7)、历史裁判文书(46)、历史法院公告(35)、历史开庭公告(7)（共 95 条）"
+      }
+    ]
+  },
+  "core_analysis": {
+    "scenario_mode": "compare",
+    "sections": [
+      {
+        "key": "channel_compare",
+        "title": "竞品供应链与渠道横向对标模型",
+        "kind": "custom"
+      }
+    ],
+    "channel_compare": {
+      "subject_name": "迈瑞 vs 联影",
+      "enterprises": [
+        {
+          "name": "深圳迈瑞生物医疗电子股份有限公司",
+          "short_name": "迈瑞",
+          "hq_province": "广东",
+          "reg_capital": "12.12 亿人民币",
+          "found_time": "1999-01-25",
+          "peer_capital_scope": "5000+",
+          "peer_turnover_scope": "5000+",
+          "customer_total": 1000,
+          "customer_sampled": 300,
+          "supplier_total": 39,
+          "supplier_sampled": 39,
+          "repeat_count": 110,
+          "repeat_pct": 36.7,
+          "high_freq_count": 16,
+          "mid_freq_count": 94,
+          "once_count": 190,
+          "avg_coop": 2.04,
+          "max_coop": 36,
+          "disclosed_amt_wan": 72890.82,
+          "disclosed_amt_display": "7.29 亿元",
+          "province_count": 30,
+          "top_provinces": "云南(27)、湖北(24)、甘肃(23)、四川(17)",
+          "current_risk_types": 4,
+          "current_risk_records": 10,
+          "current_high_records": 1,
+          "historical_risk_types": 4,
+          "historical_risk_records": 118,
+          "current_risk_flags": "被执行人(1)、裁判文书(1)、法院公告(1)、开庭公告(7)",
+          "historical_risk_flags": "历史被执行人(7)、历史裁判文书(49)、历史法院公告(24)、历史开庭公告(38)",
+          "risk_verdict": "高风险关注",
+          "risk_dual_full_verdict": "已查得当前或近12个月的高风险记录",
+          "cutoff_date": "2025-12-09",
+          "top_suppliers": [
+            {
+              "name": "江苏耀中建设工程有限公司",
+              "side": "上游供应商",
+              "cooperation_times": 2,
+              "amount_wan": 398.0,
+              "amount_display": "398.00 万元",
+              "latest_date": "2021-12-06",
+              "province": "江苏",
+              "sector": "上游供应商",
+              "is_agency": false,
+              "project_type": "工程",
+              "subjects": "室内装修工程",
+              "bidding_title": "深圳迈瑞生物医疗电子股份有限公司杭州分公司办公室室内装修工程-中标结果公示",
+              "source": "明细接口"
+            },
+            {
+              "name": "安徽冲锋信息技术有限公司",
+              "side": "上游供应商",
+              "cooperation_times": 2,
+              "amount_wan": 35.88,
+              "amount_display": "35.88 万元",
+              "latest_date": "2016-07-15",
+              "province": "安徽",
+              "sector": "上游供应商",
+              "is_agency": false,
+              "project_type": "货物",
+              "subjects": "监护系统",
+              "bidding_title": "萧县人民医院中心监护系统项目中标公告",
+              "source": "明细接口"
+            },
+            {
+              "name": "徐州德源电子有限公司",
+              "side": "上游供应商",
+              "cooperation_times": 2,
+              "amount_wan": 35.88,
+              "amount_display": "35.88 万元",
+              "latest_date": "2016-07-15",
+              "province": "江苏",
+              "sector": "上游供应商",
+              "is_agency": false,
+              "project_type": "货物",
+              "subjects": "监护系统",
+              "bidding_title": "萧县人民医院中心监护系统项目中标公告",
+              "source": "明细接口"
+            },
+            {
+              "name": "上海光电医用电子仪器有限公司",
+              "side": "上游供应商",
+              "cooperation_times": 2,
+              "amount_wan": null,
+              "amount_display": "-",
+              "latest_date": "2021-06-24",
+              "province": "上海",
+              "sector": "上游供应商",
+              "is_agency": false,
+              "project_type": "货物",
+              "subjects": "北京地铁8号线、9号线、10号线、房山线、八通线、S1线AED设备集中采购、安装",
+              "bidding_title": "北京地铁8号线、9号线、10号线、房山线、八通线、S1线AED设备集中采购、安装",
+              "source": "明细接口"
+            },
+            {
+              "name": "中建三局第一建设工程有限责任公司",
+              "side": "上游供应商",
+              "cooperation_times": 2,
+              "amount_wan": null,
+              "amount_display": "-",
+              "latest_date": "2017-12-12",
+              "province": "湖北",
+              "sector": "上游供应商",
+              "is_agency": false,
+              "project_type": "工程",
+              "subjects": "C座及地下室总承包工程",
+              "bidding_title": "迈瑞总部大厦一期C座及地下室总承包工程",
+              "source": "明细接口"
+            },
+            {
+              "name": "北京麦邦光电仪器有限公司",
+              "side": "上游供应商",
+              "cooperation_times": 2,
+              "amount_wan": null,
+              "amount_display": "-",
+              "latest_date": "2021-05-14",
+              "province": "北京",
+              "sector": "上游供应商",
+              "is_agency": false,
+              "project_type": "货物",
+              "subjects": "AED设备",
+              "bidding_title": "北京地铁5号线、6号线、7号线、15号线、昌平线、亦庄线、机场线AED设备集中采购、安装",
+              "source": "明细接口"
+            },
+            {
+              "name": "郑州中兴工程监理有限公司",
+              "side": "上游供应商",
+              "cooperation_times": 1,
+              "amount_wan": 21998.34,
+              "amount_display": "2.20 亿元",
+              "latest_date": "2018-12-04",
+              "province": "河南",
+              "sector": "上游供应商",
+              "is_agency": false,
+              "project_type": "货物",
+              "subjects": "办公研发主楼(A座)等6项(迈瑞北京研究院工程项目)",
+              "bidding_title": "办公研发主楼(A座)等6项(迈瑞北京研究院工程项目)",
+              "source": "明细接口"
+            },
+            {
+              "name": "辽宁百纳生物科技有限公司",
+              "side": "上游供应商",
+              "cooperation_times": 1,
+              "amount_wan": 219.8,
+              "amount_display": "219.80 万元",
+              "latest_date": "2022-08-26",
+              "province": "辽宁",
+              "sector": "上游供应商",
+              "is_agency": false,
+              "project_type": "货物",
+              "subjects": "血常规检测流水线、尿液常规检测流水线",
+              "bidding_title": "2022年医院血常规检测流水线和尿液常规检测流水线采购项目结果公告",
+              "source": "明细接口"
+            },
+            {
+              "name": "重庆蝶禾医疗器械有限公司",
+              "side": "上游供应商",
+              "cooperation_times": 1,
+              "amount_wan": 74.8,
+              "amount_display": "74.80 万元",
+              "latest_date": "2015-11-04",
+              "province": "重庆",
+              "sector": "上游供应商",
+              "is_agency": false,
+              "project_type": "货物",
+              "subjects": "医疗设备",
+              "bidding_title": "重庆市北碚区静观镇中心卫生院医疗设备采购结果公告(项目编号=ZHZFCG15041(15A1143))",
+              "source": "明细接口"
+            },
+            {
+              "name": "中华人民共和国财政部",
+              "side": "上游供应商",
+              "cooperation_times": 1,
+              "amount_wan": 35.88,
+              "amount_display": "35.88 万元",
+              "latest_date": "2016-07-15",
+              "province": "北京",
+              "sector": "上游供应商",
+              "is_agency": false,
+              "project_type": "货物",
+              "subjects": "监护系统",
+              "bidding_title": "萧县人民医院中心监护系统项目中标公告",
+              "source": "明细接口"
+            }
+          ]
+        },
+        {
+          "name": "上海联影医疗科技股份有限公司",
+          "short_name": "联影",
+          "hq_province": "上海",
+          "reg_capital": "8.24 亿人民币",
+          "found_time": "2011-03-21",
+          "peer_capital_scope": "-",
+          "peer_turnover_scope": "-",
+          "customer_total": 1000,
+          "customer_sampled": 297,
+          "supplier_total": 17,
+          "supplier_sampled": 17,
+          "repeat_count": 167,
+          "repeat_pct": 56.2,
+          "high_freq_count": 52,
+          "mid_freq_count": 115,
+          "once_count": 130,
+          "avg_coop": 3.15,
+          "max_coop": 50,
+          "disclosed_amt_wan": 310067.51,
+          "disclosed_amt_display": "31.01 亿元",
+          "province_count": 27,
+          "top_provinces": "江苏(42)、上海(29)、广东(25)、四川(20)",
+          "current_risk_types": 3,
+          "current_risk_records": 60,
+          "current_high_records": 0,
+          "historical_risk_types": 4,
+          "historical_risk_records": 95,
+          "current_risk_flags": "裁判文书(4)、法院公告(15)、开庭公告(41)",
+          "historical_risk_flags": "历史被执行人(7)、历史裁判文书(46)、历史法院公告(35)、历史开庭公告(7)",
+          "risk_verdict": "中度关注",
+          "risk_dual_full_verdict": "中度关注（存在近12月一般涉诉/公告动态，需核验进展）",
+          "cutoff_date": "2025-12-09",
+          "top_suppliers": [
+            {
+              "name": "上海江南建筑设计院有限公司",
+              "side": "上游供应商",
+              "cooperation_times": 3,
+              "amount_wan": 512.53,
+              "amount_display": "512.53 万元",
+              "latest_date": "2017-01-14",
+              "province": "上海",
+              "sector": "上游供应商",
+              "is_agency": false,
+              "project_type": "货物",
+              "subjects": "高端医疗影像设备生产及示范基地",
+              "bidding_title": "高端医疗影像设备生产及示范基地",
+              "source": "明细接口"
+            },
+            {
+              "name": "上海迈笙贸易商行",
+              "side": "上游供应商",
+              "cooperation_times": 2,
+              "amount_wan": 248.0,
+              "amount_display": "248.00 万元",
+              "latest_date": "2019-11-26",
+              "province": "上海",
+              "sector": "上游供应商",
+              "is_agency": false,
+              "project_type": "货物",
+              "subjects": "奉贤区上海联影医疗科技有限公司旋转调强用剂量分布图检测仪采购成交公告",
+              "bidding_title": "奉贤区上海联影医疗科技有限公司旋转调强用剂量分布图检测仪采购成交公告",
+              "source": "明细接口"
+            },
+            {
+              "name": "培德维辐射测量仪器(北京)有限公司",
+              "side": "上游供应商",
+              "cooperation_times": 2,
+              "amount_wan": 36.2,
+              "amount_display": "36.20 万元",
+              "latest_date": "2019-12-27",
+              "province": "北京",
+              "sector": "上游供应商",
+              "is_agency": false,
+              "project_type": "货物",
+              "subjects": "电离室等相关配套设备",
+              "bidding_title": "上海联影医疗科技有限公司电离室等相关配套设备采购项目成交公告",
+              "source": "明细接口"
+            },
+            {
+              "name": "上海一测建设咨询有限公司",
+              "side": "上游供应商",
+              "cooperation_times": 1,
+              "amount_wan": 620.0,
+              "amount_display": "620.00 万元",
+              "latest_date": "2021-12-11",
+              "province": "上海",
+              "sector": "上游供应商",
+              "is_agency": false,
+              "project_type": "货物",
+              "subjects": "高端医疗影像设备产业化基金",
+              "bidding_title": "联影生产研发基地一期(高端医疗影像设备产业化基金项目)",
+              "source": "明细接口"
+            },
+            {
+              "name": "上海嘉甬建筑安装有限公司",
+              "side": "上游供应商",
+              "cooperation_times": 1,
+              "amount_wan": 403.0,
+              "amount_display": "403.00 万元",
+              "latest_date": "2017-01-14",
+              "province": "上海",
+              "sector": "上游供应商",
+              "is_agency": false,
+              "project_type": "工程",
+              "subjects": "扩建辅助厂房",
+              "bidding_title": "扩建辅助厂房",
+              "source": "明细接口"
+            },
+            {
+              "name": "上海建通工程建设有限公司",
+              "side": "上游供应商",
+              "cooperation_times": 1,
+              "amount_wan": 403.0,
+              "amount_display": "403.00 万元",
+              "latest_date": "2017-01-14",
+              "province": "上海",
+              "sector": "上游供应商",
+              "is_agency": false,
+              "project_type": "工程",
+              "subjects": "扩建辅助厂房",
+              "bidding_title": "扩建辅助厂房",
+              "source": "明细接口"
+            },
+            {
+              "name": "上海科元燃化工程设计有限公司",
+              "side": "上游供应商",
+              "cooperation_times": 1,
+              "amount_wan": 403.0,
+              "amount_display": "403.00 万元",
+              "latest_date": "2017-01-14",
+              "province": "上海",
+              "sector": "上游供应商",
+              "is_agency": false,
+              "project_type": "工程",
+              "subjects": "扩建辅助厂房",
+              "bidding_title": "扩建辅助厂房",
+              "source": "明细接口"
+            },
+            {
+              "name": "上海鸿阳医疗器械有限公司",
+              "side": "上游供应商",
+              "cooperation_times": 1,
+              "amount_wan": 131.54,
+              "amount_display": "131.54 万元",
+              "latest_date": "2019-12-25",
+              "province": "上海",
+              "sector": "上游供应商",
+              "is_agency": false,
+              "project_type": "货物",
+              "subjects": "水箱",
+              "bidding_title": "上海联影医疗科技有限公司水箱等相关配套设备中标公告",
+              "source": "明细接口"
+            },
+            {
+              "name": "上海建工七建集团有限公司",
+              "side": "上游供应商",
+              "cooperation_times": 1,
+              "amount_wan": 109.53,
+              "amount_display": "109.53 万元",
+              "latest_date": "2017-01-14",
+              "province": "上海",
+              "sector": "上游供应商",
+              "is_agency": false,
+              "project_type": "货物",
+              "subjects": "高技术产业化基地",
+              "bidding_title": "高技术产业化基地",
+              "source": "明细接口"
+            },
+            {
+              "name": "上海景业建设工程监理咨询有限公司",
+              "side": "上游供应商",
+              "cooperation_times": 1,
+              "amount_wan": 109.53,
+              "amount_display": "109.53 万元",
+              "latest_date": "2017-01-14",
+              "province": "上海",
+              "sector": "上游供应商",
+              "is_agency": false,
+              "project_type": "货物",
+              "subjects": "高技术产业化基地",
+              "bidding_title": "高技术产业化基地",
+              "source": "明细接口"
+            }
+          ]
+        }
+      ],
+      "overlapping_customers": [
+        {
+          "customer": "温州医科大学附属第一医院",
+          "province": "浙江",
+          "sector": "医疗卫生机构",
+          "is_agency": false,
+          "comp_count": 2,
+          "total_coop": 22,
+          "leader": "联影",
+          "breakdown_display": "迈瑞(9次/327.20 万元) vs 联影(13次/573.00 万元)",
+          "latest_date": "2026-02-28"
+        },
+        {
+          "customer": "江苏舜天国际集团",
+          "province": "江苏",
+          "sector": "招采/贸易与代理机构",
+          "is_agency": true,
+          "comp_count": 2,
+          "total_coop": 22,
+          "leader": "迈瑞",
+          "breakdown_display": "迈瑞(17次/-) vs 联影(5次/-)",
+          "latest_date": "2021-11-03"
+        },
+        {
+          "customer": "厦门市第三医院",
+          "province": "福建",
+          "sector": "医疗卫生机构",
+          "is_agency": false,
+          "comp_count": 2,
+          "total_coop": 5,
+          "leader": "联影",
+          "breakdown_display": "迈瑞(1次/61.90 万元) vs 联影(4次/1,934.14 万元)",
+          "latest_date": "2025-12-09"
+        },
+        {
+          "customer": "沧州市人民医院",
+          "province": "河北",
+          "sector": "医疗卫生机构",
+          "is_agency": false,
+          "comp_count": 2,
+          "total_coop": 4,
+          "leader": "迈瑞(金额占优)",
+          "breakdown_display": "迈瑞(2次/229.60 万元) vs 联影(2次/45.00 万元)",
+          "latest_date": "2025-12-31"
+        },
+        {
+          "customer": "浙江大学医学院附属第二医院",
+          "province": "浙江",
+          "sector": "医疗卫生机构",
+          "is_agency": false,
+          "comp_count": 2,
+          "total_coop": 4,
+          "leader": "迈瑞(金额占优)",
+          "breakdown_display": "迈瑞(2次/2,576.79 万元) vs 联影(2次/-)",
+          "latest_date": "2026-08-12"
+        },
+        {
+          "customer": "湖北省肿瘤医院(湖北省肿瘤研究所)",
+          "province": "湖北",
+          "sector": "医疗卫生机构",
+          "is_agency": false,
+          "comp_count": 2,
+          "total_coop": 4,
+          "leader": "联影",
+          "breakdown_display": "迈瑞(1次/268.39 万元) vs 联影(3次/666.00 万元)",
+          "latest_date": "2024-01-05"
+        },
+        {
+          "customer": "武山县人民医院",
+          "province": "甘肃",
+          "sector": "医疗卫生机构",
+          "is_agency": false,
+          "comp_count": 2,
+          "total_coop": 3,
+          "leader": "联影",
+          "breakdown_display": "迈瑞(1次/19.00 万元) vs 联影(2次/-)",
+          "latest_date": "2025-07-30"
+        },
+        {
+          "customer": "武汉创世纪招标有限公司",
+          "province": "湖北",
+          "sector": "招采/贸易与代理机构",
+          "is_agency": true,
+          "comp_count": 2,
+          "total_coop": 3,
+          "leader": "迈瑞",
+          "breakdown_display": "迈瑞(2次/29.96 万元) vs 联影(1次/-)",
+          "latest_date": "2015-05-11"
+        },
+        {
+          "customer": "佛山市第一人民医院",
+          "province": "广东",
+          "sector": "医疗卫生机构",
+          "is_agency": false,
+          "comp_count": 2,
+          "total_coop": 2,
+          "leader": "联影(金额占优)",
+          "breakdown_display": "迈瑞(1次/-) vs 联影(1次/18.00 万元)",
+          "latest_date": "2026-06-18"
+        },
+        {
+          "customer": "成都大学附属医院",
+          "province": "四川",
+          "sector": "医疗卫生机构",
+          "is_agency": false,
+          "comp_count": 2,
+          "total_coop": 2,
+          "leader": "联影(金额占优)",
+          "breakdown_display": "迈瑞(1次/-) vs 联影(1次/950.00 万元)",
+          "latest_date": "2021-02-26"
+        },
+        {
+          "customer": "成都市第七人民医院",
+          "province": "四川",
+          "sector": "医疗卫生机构",
+          "is_agency": false,
+          "comp_count": 2,
+          "total_coop": 2,
+          "leader": "联影(金额占优)",
+          "breakdown_display": "迈瑞(1次/-) vs 联影(1次/742.79 万元)",
+          "latest_date": "2022-11-23"
+        }
+      ],
+      "overlapping_suppliers": [],
+      "exclusive_customers": [
+        {
+          "owner": "联影",
+          "customer": "潍坊市妇幼保健院",
+          "province": "山东",
+          "sector": "医疗卫生机构",
+          "is_agency": false,
+          "cooperation_times": 50,
+          "amount_display": "232.51 万元",
+          "latest_date": "2025-02-25"
+        },
+        {
+          "owner": "迈瑞",
+          "customer": "新疆医科大学第一附属医院",
+          "province": "新疆",
+          "sector": "医疗卫生机构",
+          "is_agency": false,
+          "cooperation_times": 36,
+          "amount_display": "4,877.62 万元",
+          "latest_date": "2026-12-02"
+        },
+        {
+          "owner": "联影",
+          "customer": "梅州市人民医院",
+          "province": "广东",
+          "sector": "医疗卫生机构",
+          "is_agency": false,
+          "cooperation_times": 27,
+          "amount_display": "1.72 亿元",
+          "latest_date": "2026-09-28"
+        },
+        {
+          "owner": "迈瑞",
+          "customer": "昆明市中医医院",
+          "province": "云南",
+          "sector": "医疗卫生机构",
+          "is_agency": false,
+          "cooperation_times": 26,
+          "amount_display": "2,498.43 万元",
+          "latest_date": "2026-10-14"
+        },
+        {
+          "owner": "联影",
+          "customer": "徐州市第一人民医院",
+          "province": "江苏",
+          "sector": "医疗卫生机构",
+          "is_agency": false,
+          "cooperation_times": 21,
+          "amount_display": "5,900.00 万元",
+          "latest_date": "2025-12-12"
+        },
+        {
+          "owner": "迈瑞",
+          "customer": "浙江省医学科技教育发展中心",
+          "province": "浙江",
+          "sector": "医疗卫生机构",
+          "is_agency": false,
+          "cooperation_times": 20,
+          "amount_display": "10.00 万元",
+          "latest_date": "2026-01-21"
+        },
+        {
+          "owner": "联影",
+          "customer": "上海市胸科医院",
+          "province": "上海",
+          "sector": "医疗卫生机构",
+          "is_agency": false,
+          "cooperation_times": 17,
+          "amount_display": "1.45 亿元",
+          "latest_date": "2026-05-22"
+        },
+        {
+          "owner": "联影",
+          "customer": "昭通市第一人民医院",
+          "province": "云南",
+          "sector": "医疗卫生机构",
+          "is_agency": false,
+          "cooperation_times": 17,
+          "amount_display": "647.21 万元",
+          "latest_date": "2025-12-30"
+        },
+        {
+          "owner": "联影",
+          "customer": "北京清华长庚医院",
+          "province": "北京",
+          "sector": "医疗卫生机构",
+          "is_agency": false,
+          "cooperation_times": 16,
+          "amount_display": "8,603.78 万元",
+          "latest_date": "2026-06-22"
+        },
+        {
+          "owner": "联影",
+          "customer": "上海临床研究中心",
+          "province": "上海",
+          "sector": "企业及其他",
+          "is_agency": false,
+          "cooperation_times": 15,
+          "amount_display": "3.07 亿元",
+          "latest_date": "2025-05-22"
+        },
+        {
+          "owner": "联影",
+          "customer": "光山县人民医院",
+          "province": "河南",
+          "sector": "医疗卫生机构",
+          "is_agency": false,
+          "cooperation_times": 15,
+          "amount_display": "259.20 万元",
+          "latest_date": "2025-11-14"
+        },
+        {
+          "owner": "迈瑞",
+          "customer": "海南政采招投标有限公司",
+          "province": "海南",
+          "sector": "招采/贸易与代理机构",
+          "is_agency": true,
+          "cooperation_times": 15,
+          "amount_display": "-",
+          "latest_date": "2021-07-02"
+        },
+        {
+          "owner": "联影",
+          "customer": "延安大学附属医院",
+          "province": "陕西",
+          "sector": "医疗卫生机构",
+          "is_agency": false,
+          "cooperation_times": 14,
+          "amount_display": "524.50 万元",
+          "latest_date": "2025-07-23"
+        },
+        {
+          "owner": "联影",
+          "customer": "安徽省庐江县中医院",
+          "province": "安徽",
+          "sector": "医疗卫生机构",
+          "is_agency": false,
+          "cooperation_times": 13,
+          "amount_display": "173.80 万元",
+          "latest_date": "2025-09-18"
+        },
+        {
+          "owner": "联影",
+          "customer": "首都医科大学附属北京积水潭医院",
+          "province": "北京",
+          "sector": "医疗卫生机构",
+          "is_agency": false,
+          "cooperation_times": 12,
+          "amount_display": "942.30 万元",
+          "latest_date": "2026-02-10"
+        },
+        {
+          "owner": "联影",
+          "customer": "上海市嘉定区中医医院",
+          "province": "上海",
+          "sector": "医疗卫生机构",
+          "is_agency": false,
+          "cooperation_times": 11,
+          "amount_display": "9,887.20 万元",
+          "latest_date": "2026-09-01"
+        },
+        {
+          "owner": "联影",
+          "customer": "上海市荣誉军人疗养院",
+          "province": "上海",
+          "sector": "企业及其他",
+          "is_agency": false,
+          "cooperation_times": 10,
+          "amount_display": "3,765.00 万元",
+          "latest_date": "2025-12-10"
+        },
+        {
+          "owner": "联影",
+          "customer": "六安市人民医院",
+          "province": "安徽",
+          "sector": "医疗卫生机构",
+          "is_agency": false,
+          "cooperation_times": 10,
+          "amount_display": "527.80 万元",
+          "latest_date": "2026-05-29"
+        },
+        {
+          "owner": "联影",
+          "customer": "灵山县中医医院",
+          "province": "广西",
+          "sector": "医疗卫生机构",
+          "is_agency": false,
+          "cooperation_times": 10,
+          "amount_display": "555.00 万元",
+          "latest_date": "2025-05-12"
+        },
+        {
+          "owner": "联影",
+          "customer": "第八师石河子市总医院",
+          "province": "新疆",
+          "sector": "医疗卫生机构",
+          "is_agency": false,
+          "cooperation_times": 10,
+          "amount_display": "573.00 万元",
+          "latest_date": "2026-01-15"
+        },
+        {
+          "owner": "联影",
+          "customer": "重庆医科大学附属第一医院",
+          "province": "重庆",
+          "sector": "医疗卫生机构",
+          "is_agency": false,
+          "cooperation_times": 9,
+          "amount_display": "2.40 亿元",
+          "latest_date": "2025-12-04"
+        },
+        {
+          "owner": "迈瑞",
+          "customer": "苏美达国际技术贸易有限公司",
+          "province": "江苏",
+          "sector": "招采/贸易与代理机构",
+          "is_agency": true,
+          "cooperation_times": 9,
+          "amount_display": "-",
+          "latest_date": "2019-11-12"
+        },
+        {
+          "owner": "联影",
+          "customer": "三原县卫生健康局",
+          "province": "陕西",
+          "sector": "企业及其他",
+          "is_agency": false,
+          "cooperation_times": 8,
+          "amount_display": "145.30 万元",
+          "latest_date": "2026-07-18"
+        },
+        {
+          "owner": "联影",
+          "customer": "丰都县中医院",
+          "province": "重庆",
+          "sector": "医疗卫生机构",
+          "is_agency": false,
+          "cooperation_times": 8,
+          "amount_display": "229.00 万元",
+          "latest_date": "2025-08-07"
+        },
+        {
+          "owner": "联影",
+          "customer": "云南省曲靖中心医院",
+          "province": "云南",
+          "sector": "医疗卫生机构",
+          "is_agency": false,
+          "cooperation_times": 8,
+          "amount_display": "1.44 亿元",
+          "latest_date": "2026-06-18"
+        },
+        {
+          "owner": "联影",
+          "customer": "宜都市中医医院",
+          "province": "湖北",
+          "sector": "医疗卫生机构",
+          "is_agency": false,
+          "cooperation_times": 8,
+          "amount_display": "282.00 万元",
+          "latest_date": "2026-02-05"
+        },
+        {
+          "owner": "联影",
+          "customer": "江苏省卫生健康委员会",
+          "province": "江苏",
+          "sector": "政府与公共机构",
+          "is_agency": false,
+          "cooperation_times": 8,
+          "amount_display": "3,773.40 万元",
+          "latest_date": "2025-12-30"
+        },
+        {
+          "owner": "联影",
+          "customer": "河南省肿瘤医院",
+          "province": "河南",
+          "sector": "医疗卫生机构",
+          "is_agency": false,
+          "cooperation_times": 8,
+          "amount_display": "3,631.80 万元",
+          "latest_date": "2025-12-09"
+        },
+        {
+          "owner": "联影",
+          "customer": "贵州省人民医院",
+          "province": "贵州",
+          "sector": "医疗卫生机构",
+          "is_agency": false,
+          "cooperation_times": 8,
+          "amount_display": "1,284.00 万元",
+          "latest_date": "2025-06-12"
+        },
+        {
+          "owner": "联影",
+          "customer": "重庆医科大学附属第二医院",
+          "province": "重庆",
+          "sector": "医疗卫生机构",
+          "is_agency": false,
+          "cooperation_times": 8,
+          "amount_display": "1.85 亿元",
+          "latest_date": "2025-10-28"
+        },
+        {
+          "owner": "联影",
+          "customer": "钦州市中医医院",
+          "province": "广西",
+          "sector": "医疗卫生机构",
+          "is_agency": false,
+          "cooperation_times": 8,
+          "amount_display": "3,116.64 万元",
+          "latest_date": "2026-07-14"
+        },
+        {
+          "owner": "迈瑞",
+          "customer": "上海交通大学医学院附属瑞金医院",
+          "province": "上海",
+          "sector": "医疗卫生机构",
+          "is_agency": false,
+          "cooperation_times": 8,
+          "amount_display": "-",
+          "latest_date": "2022-02-14"
+        },
+        {
+          "owner": "联影",
+          "customer": "乐清市人民医院",
+          "province": "浙江",
+          "sector": "医疗卫生机构",
+          "is_agency": false,
+          "cooperation_times": 7,
+          "amount_display": "772.00 万元",
+          "latest_date": "2024-08-16"
+        },
+        {
+          "owner": "联影",
+          "customer": "乐清市第五人民医院",
+          "province": "浙江",
+          "sector": "医疗卫生机构",
+          "is_agency": false,
+          "cooperation_times": 7,
+          "amount_display": "224.00 万元",
+          "latest_date": "2024-04-29"
+        },
+        {
+          "owner": "联影",
+          "customer": "天台县人民医院",
+          "province": "浙江",
+          "sector": "医疗卫生机构",
+          "is_agency": false,
+          "cooperation_times": 7,
+          "amount_display": "900.00 万元",
+          "latest_date": "2019-03-15"
+        },
+        {
+          "owner": "联影",
+          "customer": "河南省中医院",
+          "province": "河南",
+          "sector": "医疗卫生机构",
+          "is_agency": false,
+          "cooperation_times": 7,
+          "amount_display": "79.40 万元",
+          "latest_date": "2025-09-15"
+        },
+        {
+          "owner": "联影",
+          "customer": "浙江大学医学院附属邵逸夫医院",
+          "province": "浙江",
+          "sector": "医疗卫生机构",
+          "is_agency": false,
+          "cooperation_times": 7,
+          "amount_display": "644.80 万元",
+          "latest_date": "2020-08-20"
+        },
+        {
+          "owner": "联影",
+          "customer": "红安县中医医院",
+          "province": "湖北",
+          "sector": "医疗卫生机构",
+          "is_agency": false,
+          "cooperation_times": 7,
+          "amount_display": "315.00 万元",
+          "latest_date": "2026-03-16"
+        },
+        {
+          "owner": "联影",
+          "customer": "长春市中心医院",
+          "province": "吉林",
+          "sector": "医疗卫生机构",
+          "is_agency": false,
+          "cooperation_times": 7,
+          "amount_display": "3,000.00 万元",
+          "latest_date": "2026-01-14"
+        },
+        {
+          "owner": "迈瑞",
+          "customer": "西北(陕西)国际招标有限公司",
+          "province": "陕西",
+          "sector": "招采/贸易与代理机构",
+          "is_agency": true,
+          "cooperation_times": 7,
+          "amount_display": "-",
+          "latest_date": "2021-07-09"
+        },
+        {
+          "owner": "联影",
+          "customer": "大竹县人民医院",
+          "province": "四川",
+          "sector": "医疗卫生机构",
+          "is_agency": false,
+          "cooperation_times": 6,
+          "amount_display": "663.20 万元",
+          "latest_date": "2025-12-31"
+        },
+        {
+          "owner": "联影",
+          "customer": "广东省卫生健康委员会",
+          "province": "广东",
+          "sector": "政府与公共机构",
+          "is_agency": false,
+          "cooperation_times": 6,
+          "amount_display": "6,346.00 万元",
+          "latest_date": "2025-12-15"
+        },
+        {
+          "owner": "联影",
+          "customer": "广州市第一人民医院(广州消化疾病中心、广州医科大学附属市一人民医院、华南理工大学附属第二医院)",
+          "province": "广东",
+          "sector": "医疗卫生机构",
+          "is_agency": false,
+          "cooperation_times": 6,
+          "amount_display": "250.80 万元",
+          "latest_date": "2025-06-11"
+        },
+        {
+          "owner": "联影",
+          "customer": "楚雄彝族自治州人民医院",
+          "province": "云南",
+          "sector": "医疗卫生机构",
+          "is_agency": false,
+          "cooperation_times": 6,
+          "amount_display": "159.90 万元",
+          "latest_date": "2026-09-23"
+        },
+        {
+          "owner": "联影",
+          "customer": "济宁市中西医结合医院",
+          "province": "山东",
+          "sector": "医疗卫生机构",
+          "is_agency": false,
+          "cooperation_times": 6,
+          "amount_display": "246.75 万元",
+          "latest_date": "2024-10-18"
+        },
+        {
+          "owner": "联影",
+          "customer": "闽侯县医院",
+          "province": "福建",
+          "sector": "医疗卫生机构",
+          "is_agency": false,
+          "cooperation_times": 6,
+          "amount_display": "270.80 万元",
+          "latest_date": "2021-10-28"
+        },
+        {
+          "owner": "迈瑞",
+          "customer": "黑龙江省政府",
+          "province": "黑龙江",
+          "sector": "政府与公共机构",
+          "is_agency": false,
+          "cooperation_times": 6,
+          "amount_display": "1.02 亿元",
+          "latest_date": "2013-03-20"
+        },
+        {
+          "owner": "联影",
+          "customer": "东阳市人民医院",
+          "province": "浙江",
+          "sector": "医疗卫生机构",
+          "is_agency": false,
+          "cooperation_times": 5,
+          "amount_display": "216.00 万元",
+          "latest_date": "2026-06-15"
+        },
+        {
+          "owner": "联影",
+          "customer": "中国科学院深圳先进技术研究院",
+          "province": "广东",
+          "sector": "高校科研院所",
+          "is_agency": false,
+          "cooperation_times": 5,
+          "amount_display": "403.30 万元",
+          "latest_date": "2019-05-07"
+        },
+        {
+          "owner": "联影",
+          "customer": "中山大学附属第三医院(中山大学肝脏病医院)",
+          "province": "广东",
+          "sector": "医疗卫生机构",
+          "is_agency": false,
+          "cooperation_times": 5,
+          "amount_display": "896.40 万元",
+          "latest_date": "2026-06-03"
+        },
+        {
+          "owner": "联影",
+          "customer": "某医学中心",
+          "province": "上海",
+          "sector": "医疗卫生机构",
+          "is_agency": false,
+          "cooperation_times": 5,
+          "amount_display": "-",
+          "latest_date": "2026-06-05"
+        },
+        {
+          "owner": "联影",
+          "customer": "武汉市第三医院",
+          "province": "湖北",
+          "sector": "医疗卫生机构",
+          "is_agency": false,
+          "cooperation_times": 5,
+          "amount_display": "1,530.00 万元",
+          "latest_date": "2025-05-02"
+        },
+        {
+          "owner": "联影",
+          "customer": "浙江大学医学院附属第二医院(浙江省第二医院)",
+          "province": "浙江",
+          "sector": "医疗卫生机构",
+          "is_agency": false,
+          "cooperation_times": 5,
+          "amount_display": "360.00 万元",
+          "latest_date": "2024-08-06"
+        },
+        {
+          "owner": "联影",
+          "customer": "湖南中医药大学第一附属医院",
+          "province": "湖南",
+          "sector": "医疗卫生机构",
+          "is_agency": false,
+          "cooperation_times": 5,
+          "amount_display": "4,937.60 万元",
+          "latest_date": "2026-06-29"
+        },
+        {
+          "owner": "联影",
+          "customer": "甘肃省肿瘤医院",
+          "province": "广东",
+          "sector": "医疗卫生机构",
+          "is_agency": false,
+          "cooperation_times": 5,
+          "amount_display": "9,748.23 万元",
+          "latest_date": "2026-01-04"
+        },
+        {
+          "owner": "联影",
+          "customer": "绵阳市第三人民医院",
+          "province": "四川",
+          "sector": "医疗卫生机构",
+          "is_agency": false,
+          "cooperation_times": 5,
+          "amount_display": "175.50 万元",
+          "latest_date": "2025-09-19"
+        },
+        {
+          "owner": "联影",
+          "customer": "靖边县人民医院",
+          "province": "陕西",
+          "sector": "医疗卫生机构",
+          "is_agency": false,
+          "cooperation_times": 5,
+          "amount_display": "170.00 万元",
+          "latest_date": "2026-07-17"
+        },
+        {
+          "owner": "联影",
+          "customer": "黎平县中医医院",
+          "province": "贵州",
+          "sector": "医疗卫生机构",
+          "is_agency": false,
+          "cooperation_times": 5,
+          "amount_display": "84.40 万元",
+          "latest_date": "2026-01-05"
+        },
+        {
+          "owner": "迈瑞",
+          "customer": "南京鼓楼医院",
+          "province": "江苏",
+          "sector": "医疗卫生机构",
+          "is_agency": false,
+          "cooperation_times": 5,
+          "amount_display": "-",
+          "latest_date": "2021-06-07"
+        },
+        {
+          "owner": "迈瑞",
+          "customer": "南昌大学第二附属医院",
+          "province": "江西",
+          "sector": "医疗卫生机构",
+          "is_agency": false,
+          "cooperation_times": 5,
+          "amount_display": "-",
+          "latest_date": "2025-12-22"
+        },
+        {
+          "owner": "迈瑞",
+          "customer": "屯溪区昱西社区卫生服务中心",
+          "province": "安徽",
+          "sector": "企业及其他",
+          "is_agency": false,
+          "cooperation_times": 5,
+          "amount_display": "305.00 万元",
+          "latest_date": "2024-12-24"
+        },
+        {
+          "owner": "迈瑞",
+          "customer": "海口市人民医院",
+          "province": "海南",
+          "sector": "医疗卫生机构",
+          "is_agency": false,
+          "cooperation_times": 5,
+          "amount_display": "973.25 万元",
+          "latest_date": "2020-03-03"
+        },
+        {
+          "owner": "迈瑞",
+          "customer": "湖南五一招标有限公司",
+          "province": "湖南",
+          "sector": "招采/贸易与代理机构",
+          "is_agency": true,
+          "cooperation_times": 5,
+          "amount_display": "-",
+          "latest_date": "2021-08-12"
+        },
+        {
+          "owner": "迈瑞",
+          "customer": "遵义医科大学附属医院",
+          "province": "贵州",
+          "sector": "医疗卫生机构",
+          "is_agency": false,
+          "cooperation_times": 5,
+          "amount_display": "2,930.79 万元",
+          "latest_date": "2026-01-04"
+        },
+        {
+          "owner": "联影",
+          "customer": "上海市浦东新区人民医院",
+          "province": "上海",
+          "sector": "医疗卫生机构",
+          "is_agency": false,
+          "cooperation_times": 4,
+          "amount_display": "899.60 万元",
+          "latest_date": "2025-12-03"
+        },
+        {
+          "owner": "联影",
+          "customer": "中山大学孙逸仙纪念医院",
+          "province": "广东",
+          "sector": "医疗卫生机构",
+          "is_agency": false,
+          "cooperation_times": 4,
+          "amount_display": "533.88 万元",
+          "latest_date": "2026-01-04"
+        },
+        {
+          "owner": "联影",
+          "customer": "中山大学肿瘤防治中心(中山大学附属肿瘤医院、中山大学肿瘤研究所)",
+          "province": "广东",
+          "sector": "医疗卫生机构",
+          "is_agency": false,
+          "cooperation_times": 4,
+          "amount_display": "5,970.00 万元",
+          "latest_date": "2026-06-29"
+        },
+        {
+          "owner": "联影",
+          "customer": "合江县人民医院",
+          "province": "四川",
+          "sector": "医疗卫生机构",
+          "is_agency": false,
+          "cooperation_times": 4,
+          "amount_display": "477.60 万元",
+          "latest_date": "2026-06-30"
+        },
+        {
+          "owner": "联影",
+          "customer": "太仓市沙溪人民医院",
+          "province": "江苏",
+          "sector": "医疗卫生机构",
+          "is_agency": false,
+          "cooperation_times": 4,
+          "amount_display": "800.00 万元",
+          "latest_date": "2021-09-17"
+        },
+        {
+          "owner": "联影",
+          "customer": "山东省千佛山医院",
+          "province": "山东",
+          "sector": "医疗卫生机构",
+          "is_agency": false,
+          "cooperation_times": 4,
+          "amount_display": "3,479.90 万元",
+          "latest_date": "2023-06-25"
+        },
+        {
+          "owner": "联影",
+          "customer": "嵊泗县人民医院",
+          "province": "浙江",
+          "sector": "医疗卫生机构",
+          "is_agency": false,
+          "cooperation_times": 4,
+          "amount_display": "56.00 万元",
+          "latest_date": "2023-01-31"
+        },
+        {
+          "owner": "联影",
+          "customer": "广东省第二人民医院(广东省卫生应急医院)",
+          "province": "广东",
+          "sector": "医疗卫生机构",
+          "is_agency": false,
+          "cooperation_times": 4,
+          "amount_display": "1.08 亿元",
+          "latest_date": "2024-01-12"
+        },
+        {
+          "owner": "联影",
+          "customer": "建德市卫生健康局",
+          "province": "浙江",
+          "sector": "企业及其他",
+          "is_agency": false,
+          "cooperation_times": 4,
+          "amount_display": "784.00 万元",
+          "latest_date": "2020-12-28"
+        },
+        {
+          "owner": "联影",
+          "customer": "开远市人民医院",
+          "province": "云南",
+          "sector": "医疗卫生机构",
+          "is_agency": false,
+          "cooperation_times": 4,
+          "amount_display": "-",
+          "latest_date": "2020-09-10"
+        },
+        {
+          "owner": "联影",
+          "customer": "新疆新之建工程咨询有限公司",
+          "province": "新疆",
+          "sector": "招采/贸易与代理机构",
+          "is_agency": true,
+          "cooperation_times": 4,
+          "amount_display": "-",
+          "latest_date": "2021-06-29"
+        },
+        {
+          "owner": "联影",
+          "customer": "本溪市中心医院",
+          "province": "辽宁",
+          "sector": "医疗卫生机构",
+          "is_agency": false,
+          "cooperation_times": 4,
+          "amount_display": "123.00 万元",
+          "latest_date": "2025-04-30"
+        },
+        {
+          "owner": "联影",
+          "customer": "栾川县中医院",
+          "province": "河南",
+          "sector": "医疗卫生机构",
+          "is_agency": false,
+          "cooperation_times": 4,
+          "amount_display": "226.00 万元",
+          "latest_date": "2026-10-09"
+        },
+        {
+          "owner": "联影",
+          "customer": "江苏省中医药研究院",
+          "province": "江苏",
+          "sector": "医疗卫生机构",
+          "is_agency": false,
+          "cooperation_times": 4,
+          "amount_display": "920.00 万元",
+          "latest_date": "2025-07-14"
+        },
+        {
+          "owner": "联影",
+          "customer": "浦北县人民医院",
+          "province": "广西",
+          "sector": "医疗卫生机构",
+          "is_agency": false,
+          "cooperation_times": 4,
+          "amount_display": "990.00 万元",
+          "latest_date": "2023-04-11"
+        },
+        {
+          "owner": "联影",
+          "customer": "淮安市第一人民医院",
+          "province": "江苏",
+          "sector": "医疗卫生机构",
+          "is_agency": false,
+          "cooperation_times": 4,
+          "amount_display": "442.80 万元",
+          "latest_date": "2025-01-16"
+        }
+      ],
+      "province_battleground": [
+        {
+          "province": "江苏",
+          "total": 58,
+          "迈瑞": 16,
+          "联影": 42
+        },
+        {
+          "province": "湖北",
+          "total": 42,
+          "迈瑞": 24,
+          "联影": 18
+        },
+        {
+          "province": "上海",
+          "total": 40,
+          "迈瑞": 11,
+          "联影": 29
+        },
+        {
+          "province": "四川",
+          "total": 37,
+          "迈瑞": 17,
+          "联影": 20
+        },
+        {
+          "province": "云南",
+          "total": 36,
+          "迈瑞": 27,
+          "联影": 9
+        },
+        {
+          "province": "广东",
+          "total": 35,
+          "迈瑞": 10,
+          "联影": 25
+        },
+        {
+          "province": "甘肃",
+          "total": 30,
+          "迈瑞": 23,
+          "联影": 7
+        },
+        {
+          "province": "浙江",
+          "total": 29,
+          "迈瑞": 11,
+          "联影": 18
+        },
+        {
+          "province": "河南",
+          "total": 28,
+          "迈瑞": 11,
+          "联影": 17
+        },
+        {
+          "province": "广西",
+          "total": 26,
+          "迈瑞": 16,
+          "联影": 10
+        },
+        {
+          "province": "新疆",
+          "total": 25,
+          "迈瑞": 15,
+          "联影": 10
+        },
+        {
+          "province": "北京",
+          "total": 24,
+          "迈瑞": 8,
+          "联影": 16
+        }
+      ],
+      "kpis": {
+        "enterprise_count": 2,
+        "overlapping_customer_count": 11,
+        "terminal_overlap_count": 9,
+        "overlapping_supplier_count": 0,
+        "exclusive_high_freq_count": 265
+      },
+      "charts": [
+        {
+          "id": "chart_cmp_prov",
+          "title": "重点省市下游客户布局正面交锋（Top 12 省份）",
+          "subtitle": "比较各方在核心省级市场的渠道密度与优势腹地",
+          "spec": {
+            "type": "bar",
+            "orient": "v",
+            "names": [
+              "江苏",
+              "湖北",
+              "上海",
+              "四川",
+              "云南",
+              "广东",
+              "甘肃",
+              "浙江",
+              "河南",
+              "广西",
+              "新疆",
+              "北京"
+            ],
+            "series": [
+              {
+                "name": "迈瑞",
+                "data": [
+                  16,
+                  24,
+                  11,
+                  17,
+                  27,
+                  10,
+                  23,
+                  11,
+                  11,
+                  16,
+                  15,
+                  8
+                ],
+                "color": "#0b5ca8"
+              },
+              {
+                "name": "联影",
+                "data": [
+                  42,
+                  18,
+                  29,
+                  20,
+                  9,
+                  25,
+                  7,
+                  18,
+                  17,
+                  10,
+                  10,
+                  16
+                ],
+                "color": "#059669"
+              }
+            ]
+          }
+        },
+        {
+          "id": "chart_cmp_stickiness",
+          "title": "下游客户合作粘性结构对比（按公开合作频次分档）",
+          "subtitle": "对比高频核心(≥5次)、稳定复购(2–4次)与单次合作客户数",
+          "spec": {
+            "type": "bar",
+            "orient": "v",
+            "names": [
+              "高频核心(≥5次)",
+              "稳定复购(2–4次)",
+              "单次合作(1次)"
+            ],
+            "series": [
+              {
+                "name": "迈瑞",
+                "data": [
+                  16,
+                  94,
+                  190
+                ],
+                "color": "#0b5ca8"
+              },
+              {
+                "name": "联影",
+                "data": [
+                  52,
+                  115,
+                  130
+                ],
+                "color": "#059669"
+              }
+            ]
+          }
+        },
+        {
+          "id": "chart_cmp_scale",
+          "title": "供应链广度与复购核心指标对照",
+          "subtitle": "本次纳入的上游供应商数、省市覆盖、重复合作客户数与最高合作频次",
+          "spec": {
+            "type": "bar",
+            "orient": "v",
+            "names": [
+              "上游供应商(家)",
+              "覆盖省市(个)",
+              "复购客户(家)",
+              "最高合作频次(次)"
+            ],
+            "series": [
+              {
+                "name": "迈瑞",
+                "data": [
+                  39,
+                  30,
+                  110,
+                  36
+                ],
+                "color": "#0b5ca8"
+              },
+              {
+                "name": "联影",
+                "data": [
+                  17,
+                  27,
+                  167,
+                  50
+                ],
+                "color": "#059669"
+              }
+            ]
+          }
+        },
+        {
+          "id": "chart_cmp_risk",
+          "title": "当前(近12月) vs 历史(12月前)涉诉记录条数对比",
+          "subtitle": "样本内按切分点 2025-12-09 严格分离近12月实时涉诉与历史已结记录",
+          "spec": {
+            "type": "bar",
+            "orient": "v",
+            "names": [
+              "迈瑞",
+              "联影"
+            ],
+            "series": [
+              {
+                "name": "当前存续/近12月(条)",
+                "data": [
+                  10,
+                  60
+                ],
+                "color": "#dc2626"
+              },
+              {
+                "name": "12个月前历史样本(条)",
+                "data": [
+                  118,
+                  95
+                ],
+                "color": "#64748b"
+              }
+            ]
+          }
+        }
+      ],
+      "executive_highlights": [
+        {
+          "tone": "navy",
+          "tag": "合作记录交集",
+          "title": "本次比对检出重合客户 11 家",
+          "body": "客户交集中有 9 家未标注为招采或贸易代理。当前保存的供应商记录中检出 0 家重合主体。"
+        },
+        {
+          "tone": "ok",
+          "tag": "重复合作",
+          "title": "当前记录中的重复合作",
+          "body": "迈瑞纳入的 300 家客户中，有 110 家出现两次及以上合作。联影纳入的 297 家客户中，有 167 家出现两次及以上合作。渠道复核可先比对重复合作项目的标段、公告日期和采购主体。"
+        },
+        {
+          "tone": "accent",
+          "tag": "区域覆盖",
+          "title": "已知地址的省市覆盖",
+          "body": "迈瑞覆盖 30 个省市，联影覆盖 27 个省市。省市分布仅按有可用地址的客户记录统计。"
+        },
+        {
+          "tone": "warn",
+          "tag": "近期及历史司法记录对比",
+          "title": "近期与历史风险时效对照",
+          "body": "现有当前存续或近12个月事项与历史事项分别为迈瑞 10 条与 118 条，联影 60 条与 95 条。可按案号、主体角色和履行状态复核当期事项，再评估对具体合作的影响。"
+        }
+      ],
+      "caliber_formal": {
+        "data_scope": "迈瑞纳入分析的下游客户 300 家、上游供应商 39 家。联影纳入分析的下游客户 297 家、上游供应商 17 家。分页进度按上游原始记录条数计算，纳入规模按清洗后的合作主体计数。",
+        "reference_basis": "公开招投标合作客户与供应商记录、企业经营关系图谱、企业规模同行基准、工商基本信息及公开司法涉诉公告。",
+        "attention_points": [
+          "迈瑞下游客户已扫描 300 / 1,000 条，剩余 700 条。联影下游客户已扫描 300 / 1,000 条，剩余 700 条。客户交集及仅单方可见的合作均以纳入的记录计算。",
+          "结合公开合作名称区分终端客户与招采或贸易代理，接洽前核对交易对手的实际角色。",
+          "迈瑞上游供应商已扫描 39 / 39 条，分页已核对完整。联影上游供应商已扫描 17 / 17 条，分页已核对完整。重合供应商统计限于本次已纳入记录。",
+          "近12个月新增涉诉与仍存续的事项单列，较早的历史记录另行对照。"
+        ],
+        "attention_text": "1. 迈瑞下游客户已扫描 300 / 1,000 条，剩余 700 条。联影下游客户已扫描 300 / 1,000 条，剩余 700 条。客户交集及仅单方可见的合作均以纳入的记录计算。 2. 结合公开合作名称区分终端客户与招采或贸易代理，接洽前核对交易对手的实际角色。 3. 迈瑞上游供应商已扫描 39 / 39 条，分页已核对完整。联影上游供应商已扫描 17 / 17 条，分页已核对完整。重合供应商统计限于本次已纳入记录。 4. 近12个月新增涉诉与仍存续的事项单列，较早的历史记录另行对照。"
+      },
+      "data_hygiene": {
+        "raw_records": 656,
+        "dedup_removed": 0,
+        "clean_records": 656,
+        "anomaly_count": 0,
+        "anomalies": [],
+        "datasets": [
+          {
+            "dataset": "迈瑞下游客户",
+            "raw_count": 300,
+            "dedup_removed": 0,
+            "clean_count": 300,
+            "anomaly_count": 0,
+            "anomalies": []
+          },
+          {
+            "dataset": "迈瑞上游供应商",
+            "raw_count": 39,
+            "dedup_removed": 0,
+            "clean_count": 39,
+            "anomaly_count": 0,
+            "anomalies": []
+          },
+          {
+            "dataset": "联影下游客户",
+            "raw_count": 300,
+            "dedup_removed": 0,
+            "clean_count": 300,
+            "anomaly_count": 0,
+            "anomalies": []
+          },
+          {
+            "dataset": "联影上游供应商",
+            "raw_count": 17,
+            "dedup_removed": 0,
+            "clean_count": 17,
+            "anomaly_count": 0,
+            "anomalies": []
+          }
+        ],
+        "summary_text": "核查渠道/客商原始明细 656 条，清洗后有效 656 条。"
+      }
+    }
+  },
+  "representative_records": [
+    {
+      "customer": "温州医科大学附属第一医院",
+      "province": "浙江",
+      "sector": "医疗卫生机构",
+      "is_agency": false,
+      "comp_count": 2,
+      "total_coop": 22,
+      "leader": "联影",
+      "breakdown_display": "迈瑞(9次/327.20 万元) vs 联影(13次/573.00 万元)",
+      "latest_date": "2026-02-28"
+    },
+    {
+      "customer": "江苏舜天国际集团",
+      "province": "江苏",
+      "sector": "招采/贸易与代理机构",
+      "is_agency": true,
+      "comp_count": 2,
+      "total_coop": 22,
+      "leader": "迈瑞",
+      "breakdown_display": "迈瑞(17次/-) vs 联影(5次/-)",
+      "latest_date": "2021-11-03"
+    },
+    {
+      "customer": "厦门市第三医院",
+      "province": "福建",
+      "sector": "医疗卫生机构",
+      "is_agency": false,
+      "comp_count": 2,
+      "total_coop": 5,
+      "leader": "联影",
+      "breakdown_display": "迈瑞(1次/61.90 万元) vs 联影(4次/1,934.14 万元)",
+      "latest_date": "2025-12-09"
+    },
+    {
+      "customer": "沧州市人民医院",
+      "province": "河北",
+      "sector": "医疗卫生机构",
+      "is_agency": false,
+      "comp_count": 2,
+      "total_coop": 4,
+      "leader": "迈瑞(金额占优)",
+      "breakdown_display": "迈瑞(2次/229.60 万元) vs 联影(2次/45.00 万元)",
+      "latest_date": "2025-12-31"
+    },
+    {
+      "customer": "浙江大学医学院附属第二医院",
+      "province": "浙江",
+      "sector": "医疗卫生机构",
+      "is_agency": false,
+      "comp_count": 2,
+      "total_coop": 4,
+      "leader": "迈瑞(金额占优)",
+      "breakdown_display": "迈瑞(2次/2,576.79 万元) vs 联影(2次/-)",
+      "latest_date": "2026-08-12"
+    },
+    {
+      "customer": "湖北省肿瘤医院(湖北省肿瘤研究所)",
+      "province": "湖北",
+      "sector": "医疗卫生机构",
+      "is_agency": false,
+      "comp_count": 2,
+      "total_coop": 4,
+      "leader": "联影",
+      "breakdown_display": "迈瑞(1次/268.39 万元) vs 联影(3次/666.00 万元)",
+      "latest_date": "2024-01-05"
+    },
+    {
+      "customer": "武山县人民医院",
+      "province": "甘肃",
+      "sector": "医疗卫生机构",
+      "is_agency": false,
+      "comp_count": 2,
+      "total_coop": 3,
+      "leader": "联影",
+      "breakdown_display": "迈瑞(1次/19.00 万元) vs 联影(2次/-)",
+      "latest_date": "2025-07-30"
+    },
+    {
+      "customer": "武汉创世纪招标有限公司",
+      "province": "湖北",
+      "sector": "招采/贸易与代理机构",
+      "is_agency": true,
+      "comp_count": 2,
+      "total_coop": 3,
+      "leader": "迈瑞",
+      "breakdown_display": "迈瑞(2次/29.96 万元) vs 联影(1次/-)",
+      "latest_date": "2015-05-11"
+    },
+    {
+      "customer": "佛山市第一人民医院",
+      "province": "广东",
+      "sector": "医疗卫生机构",
+      "is_agency": false,
+      "comp_count": 2,
+      "total_coop": 2,
+      "leader": "联影(金额占优)",
+      "breakdown_display": "迈瑞(1次/-) vs 联影(1次/18.00 万元)",
+      "latest_date": "2026-06-18"
+    },
+    {
+      "customer": "成都大学附属医院",
+      "province": "四川",
+      "sector": "医疗卫生机构",
+      "is_agency": false,
+      "comp_count": 2,
+      "total_coop": 2,
+      "leader": "联影(金额占优)",
+      "breakdown_display": "迈瑞(1次/-) vs 联影(1次/950.00 万元)",
+      "latest_date": "2021-02-26"
+    },
+    {
+      "customer": "成都市第七人民医院",
+      "province": "四川",
+      "sector": "医疗卫生机构",
+      "is_agency": false,
+      "comp_count": 2,
+      "total_coop": 2,
+      "leader": "联影(金额占优)",
+      "breakdown_display": "迈瑞(1次/-) vs 联影(1次/742.79 万元)",
+      "latest_date": "2022-11-23"
+    }
+  ],
+  "insights": [
+    {
+      "feature": "本次比对检出重合客户 11 家",
+      "evidence": "本次比对检出重合客户 11 家",
+      "interpretation": "客户交集中有 9 家未标注为招采或贸易代理。当前保存的供应商记录中检出 0 家重合主体。"
+    },
+    {
+      "feature": "当前记录中的重复合作",
+      "evidence": "当前记录中的重复合作",
+      "interpretation": "迈瑞纳入的 300 家客户中，有 110 家出现两次及以上合作。联影纳入的 297 家客户中，有 167 家出现两次及以上合作。渠道复核可先比对重复合作项目的标段、公告日期和采购主体。"
+    },
+    {
+      "feature": "已知地址的省市覆盖",
+      "evidence": "已知地址的省市覆盖",
+      "interpretation": "迈瑞覆盖 30 个省市，联影覆盖 27 个省市。省市分布仅按有可用地址的客户记录统计。"
+    },
+    {
+      "feature": "近期与历史风险时效对照",
+      "evidence": "近期与历史风险时效对照",
+      "interpretation": "现有当前存续或近12个月事项与历史事项分别为迈瑞 10 条与 118 条，联影 60 条与 95 条。可按案号、主体角色和履行状态复核当期事项，再评估对具体合作的影响。"
+    }
+  ],
+  "data_source": {
+    "mcp_server": "factory-channel-mcp-server",
+    "scenario_mode": "compare",
+    "products": [
+      {
+        "name": "渠道分析",
+        "product_id": "66f3d8bf64bd2be52d68a0fe"
+      },
+      {
+        "name": "企业下游客户",
+        "product_id": "66bf124bf134a4c21b4fc2da"
+      },
+      {
+        "name": "企业上游供应商",
+        "product_id": "66bf124bf134a4c21b4fc2b8"
+      },
+      {
+        "name": "经营关系图谱",
+        "product_id": "66bf124bf134a4c21b4fc30b"
+      },
+      {
+        "name": "企业工商基本信息",
+        "product_id": "66dbccbec7a7e3460f5e613f"
+      },
+      {
+        "name": "司法诉讼风险画像",
+        "product_id": "66bb1aa834d3cd3e43928163"
+      }
+    ],
+    "generated_at": "2026-12-09T00:23:52+08:00",
+    "dry_run": false,
+    "data_hygiene": {
+      "raw_records": 656,
+      "dedup_removed": 0,
+      "clean_records": 656,
+      "anomaly_count": 0,
+      "anomalies": [],
+      "datasets": [
+        {
+          "dataset": "迈瑞下游客户",
+          "raw_count": 300,
+          "dedup_removed": 0,
+          "clean_count": 300,
+          "anomaly_count": 0,
+          "anomalies": []
+        },
+        {
+          "dataset": "迈瑞上游供应商",
+          "raw_count": 39,
+          "dedup_removed": 0,
+          "clean_count": 39,
+          "anomaly_count": 0,
+          "anomalies": []
+        },
+        {
+          "dataset": "联影下游客户",
+          "raw_count": 300,
+          "dedup_removed": 0,
+          "clean_count": 300,
+          "anomaly_count": 0,
+          "anomalies": []
+        },
+        {
+          "dataset": "联影上游供应商",
+          "raw_count": 17,
+          "dedup_removed": 0,
+          "clean_count": 17,
+          "anomaly_count": 0,
+          "anomalies": []
+        }
+      ],
+      "summary_text": "核查渠道/客商原始明细 656 条，清洗后有效 656 条。"
+    },
+    "enabled_modules": {
+      "compare_enabled": true
+    },
+    "quality_report": {
+      "total_sections": 5,
+      "populated_sections": 5,
+      "empty_sections": 0,
+      "coverage_pct": 100,
+      "section_coverage_pct": 100,
+      "detail_coverage": [
+        {
+          "scope": "迈瑞·下游客户",
+          "fetched": 300,
+          "total": 1000,
+          "pct": 30.0,
+          "status": "partial"
+        },
+        {
+          "scope": "迈瑞·上游供应商",
+          "fetched": 39,
+          "total": 39,
+          "pct": 100.0,
+          "status": "complete"
+        },
+        {
+          "scope": "联影·下游客户",
+          "fetched": 300,
+          "total": 1000,
+          "pct": 30.0,
+          "status": "partial"
+        },
+        {
+          "scope": "联影·上游供应商",
+          "fetched": 17,
+          "total": 17,
+          "pct": 100.0,
+          "status": "complete"
+        }
+      ],
+      "field_completeness": {
+        "basis": "代表记录",
+        "filled": 99,
+        "slots": 99,
+        "pct": 100.0
+      },
+      "scope_note": "章节覆盖 5/5 · 明细采集 迈瑞·下游客户 300/1,000、联影·下游客户 300/1,000，按样本解读 · 代表记录字段完整率约 100%（99/99）"
+    },
+    "pagination": {
+      "迈瑞·下游客户": {
+        "sample_size": null,
+        "page_size": 50,
+        "max_pages": 6,
+        "call_budget": 6,
+        "estimated_calls": 6,
+        "collection_mode": "coverage",
+        "upstream_total": 1000,
+        "latest_total": 1000,
+        "total_pages": 20,
+        "pages_fetched": 6,
+        "pages_succeeded": 6,
+        "rows_fetched": 300,
+        "rows_accepted": 300,
+        "rows_scanned": 300,
+        "sample_count": 300,
+        "remaining_rows": 700,
+        "unfetched_rows": 700,
+        "remaining_pages": 14,
+        "source_exhausted": false,
+        "stop_reason": "max_pages",
+        "failed_page": null,
+        "repeated_from_page": null
+      },
+      "迈瑞·上游供应商": {
+        "sample_size": null,
+        "page_size": 50,
+        "max_pages": 6,
+        "call_budget": 6,
+        "estimated_calls": 1,
+        "collection_mode": "coverage",
+        "upstream_total": 39,
+        "latest_total": 39,
+        "total_pages": 1,
+        "pages_fetched": 1,
+        "pages_succeeded": 1,
+        "rows_fetched": 39,
+        "rows_accepted": 39,
+        "rows_scanned": 39,
+        "sample_count": 39,
+        "remaining_rows": 0,
+        "unfetched_rows": 0,
+        "remaining_pages": 0,
+        "source_exhausted": true,
+        "stop_reason": "total_exhausted",
+        "failed_page": null,
+        "repeated_from_page": null
+      },
+      "联影·下游客户": {
+        "sample_size": null,
+        "page_size": 50,
+        "max_pages": 6,
+        "call_budget": 6,
+        "estimated_calls": 6,
+        "collection_mode": "coverage",
+        "upstream_total": 1000,
+        "latest_total": 1000,
+        "total_pages": 20,
+        "pages_fetched": 6,
+        "pages_succeeded": 6,
+        "rows_fetched": 300,
+        "rows_accepted": 300,
+        "rows_scanned": 300,
+        "sample_count": 300,
+        "remaining_rows": 700,
+        "unfetched_rows": 700,
+        "remaining_pages": 14,
+        "source_exhausted": false,
+        "stop_reason": "max_pages",
+        "failed_page": null,
+        "repeated_from_page": null
+      },
+      "联影·上游供应商": {
+        "sample_size": null,
+        "page_size": 50,
+        "max_pages": 6,
+        "call_budget": 6,
+        "estimated_calls": 1,
+        "collection_mode": "coverage",
+        "upstream_total": 17,
+        "latest_total": 17,
+        "total_pages": 1,
+        "pages_fetched": 1,
+        "pages_succeeded": 1,
+        "rows_fetched": 17,
+        "rows_accepted": 17,
+        "rows_scanned": 17,
+        "sample_count": 17,
+        "remaining_rows": 0,
+        "unfetched_rows": 0,
+        "remaining_pages": 0,
+        "source_exhausted": true,
+        "stop_reason": "total_exhausted",
+        "failed_page": null,
+        "repeated_from_page": null
+      }
+    },
+    "call_usage": {
+      "executed_requests": 22,
+      "reused_requests": 0,
+      "scope": "current_report_only"
+    }
+  },
+  "deliverables": [
+    {
+      "kind": "cockpit_html",
+      "title": "竞品供应链与渠道对标看板（HTML看板）",
+      "path": "竞品供应链与渠道对标看板_迈瑞_vs_联影.html"
+    },
+    {
+      "kind": "docx",
+      "title": "竞品供应链与渠道对标专报（Word可编辑）",
+      "path": "竞品供应链与渠道对标专报_迈瑞_vs_联影.docx"
+    },
+    {
+      "kind": "data_json",
+      "title": "结构化分析数据包",
+      "path": "data.json"
+    }
+  ],
+  "data_insights": [
+    {
+      "topic": "替代渠道核查",
+      "evidence": "对比企业的下游客户有 11 家重合，上游供应商有 0 家重合",
+      "conclusion": "上下游交集不能互相替代，应先核对重合客户的产品规格及采购期，再筛选可替代供应商",
+      "tag": "核查重点",
+      "tone": "info",
+      "sentence": "对比企业的下游客户有 11 家重合，上游供应商有 0 家重合。上下游交集不能互相替代，应先核对重合客户的产品规格及采购期，再筛选可替代供应商。",
+      "index": "01",
+      "scope_note": "章节覆盖 5/5 · 明细采集 迈瑞·下游客户 300/1,000、联影·下游客户 300/1,000，按样本解读 · 代表记录字段完整率约 100%（99/99）"
+    },
+    {
+      "topic": "本次比对检出重合客户 11 家",
+      "tag": "合作记录交集",
+      "tone": "info",
+      "evidence": "客户交集中有 9 家未标注为招采或贸易代理。",
+      "conclusion": "当前保存的供应商记录中检出 0 家重合主体。",
+      "index": "02",
+      "sentence": "客户交集中有 9 家未标注为招采或贸易代理。当前保存的供应商记录中检出 0 家重合主体。"
+    },
+    {
+      "topic": "当前记录中的重复合作",
+      "tag": "重复合作",
+      "tone": "info",
+      "evidence": "迈瑞纳入的 300 家客户中，有 110 家出现两次及以上合作；联影纳入的 297 家客户中，有 167 家出现两次及以上合作。",
+      "conclusion": "渠道复核可先比对重复合作项目的标段、公告日期和采购主体。",
+      "index": "03",
+      "sentence": "迈瑞纳入的 300 家客户中，有 110 家出现两次及以上合作；联影纳入的 297 家客户中，有 167 家出现两次及以上合作。渠道复核可先比对重复合作项目的标段、公告日期和采购主体。"
+    },
+    {
+      "topic": "已知地址的省市覆盖",
+      "tag": "区域覆盖",
+      "tone": "info",
+      "evidence": "迈瑞覆盖 30 个省市，联影覆盖 27 个省市。",
+      "conclusion": "省市分布仅按有可用地址的客户记录统计。",
+      "index": "04",
+      "sentence": "迈瑞覆盖 30 个省市，联影覆盖 27 个省市。省市分布仅按有可用地址的客户记录统计。"
+    },
+    {
+      "topic": "近期与历史风险时效对照",
+      "tag": "样本观察",
+      "tone": "info",
+      "evidence": "现有当前存续或近12个月事项与历史事项分别为迈瑞 10 条与 118 条，联影 60 条与 95 条。",
+      "conclusion": "可按案号、主体角色和履行状态复核当期事项，再评估对具体合作的影响。",
+      "index": "05",
+      "sentence": "现有当前存续或近12个月事项与历史事项分别为迈瑞 10 条与 118 条，联影 60 条与 95 条。可按案号、主体角色和履行状态复核当期事项，再评估对具体合作的影响。"
+    }
+  ],
+  "decision_evidence": [
+    {
+      "topic": "替代渠道核查",
+      "evidence": "对比企业的下游客户有 11 家重合，上游供应商有 0 家重合",
+      "conclusion": "上下游交集不能互相替代，应先核对重合客户的产品规格及采购期，再筛选可替代供应商",
+      "tag": "核查重点",
+      "tone": "info",
+      "sentence": "对比企业的下游客户有 11 家重合，上游供应商有 0 家重合。上下游交集不能互相替代，应先核对重合客户的产品规格及采购期，再筛选可替代供应商。"
+    }
+  ]
+}

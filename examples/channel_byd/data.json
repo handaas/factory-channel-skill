@@ -1,0 +1,2264 @@
+{
+  "report_type": "factory_channel_analysis",
+  "title": "比亚迪股份有限公司 企业规模同行基准报告",
+  "banner": "渠道信息分析报告",
+  "subject": {
+    "enterprise": "比亚迪股份有限公司",
+    "matchKeyword": "比亚迪股份有限公司",
+    "keywordType": "name",
+    "match_raw": "比亚迪股份有限公司",
+    "resolved": true,
+    "resolve_reason": "视为企业全称",
+    "search_mode": false,
+    "mode": "enterprise",
+    "requires_confirmation": false,
+    "candidates": [],
+    "fuzzy_requested": false
+  },
+  "abstract": "本报告以“比亚迪股份有限公司”为分析对象，呈现注册资本与营收同行基准；该产品不提供企业渠道结构证据。关键指标包括：注册资本同行排名 433897 / 433988、注册资本区间 5000+、营收同行排名 359192 / 364126、营收区间 5000+、同行企业总数 433988。同行排名与区间仅按上游口径展示；未说明排名方向时不做前/后百分比解读。",
+  "summary": "本报告以“比亚迪股份有限公司”为分析对象，呈现注册资本与营收同行基准；该产品不提供企业渠道结构证据。关键指标包括：注册资本同行排名 433897 / 433988、注册资本区间 5000+、营收同行排名 359192 / 364126、营收区间 5000+、同行企业总数 433988。同行排名与区间仅按上游口径展示；未说明排名方向时不做前/后百分比解读。",
+  "executive_summary": [
+    "【高关注｜多维交叉核对】穿透 10 家核心客商：检出隐性股权/高管关联 1 家、近12月/存续风险 4 家（其中高风险记录 2 家），另有 4 家仅存12月前历史记录；建议优先对存在当前高风险司法记录的客商落实履约担保或备选二供，对仅存历史记录客商按常规准入复核，对关联客商核查交易公允性。",
+    "【中关注｜风险时效切分】按切分点 2025-12-09 划分：当前存续/近12月涉诉动态 3 类，12个月前历史记录 4 类（中度关注（存在近12月一般涉诉/公告动态，需核验进展））；建议聚焦近12个月新增诉讼进展与履约影响，历史已结或超期记录仅作背景参考。",
+    "【核心发现｜样本观察(样本21条)】清洗后识别下游客户 13 家（Top5 占比 约 99.8%）、上游供应商 8 家（Top5 占比 约 81.2%），高频合作方 4 家；建议围绕高频复购客商核查供应链议价权与单一客商依赖风险。"
+  ],
+  "metrics": [
+    {
+      "label": "注册资本同行排名",
+      "value": "433897 / 433988",
+      "hint": "上游序位，未说明排名方向",
+      "delta": "排名 433897/433988"
+    },
+    {
+      "label": "注册资本区间",
+      "value": "5000+",
+      "hint": "注册资本规模区间"
+    },
+    {
+      "label": "营收同行排名",
+      "value": "359192 / 364126",
+      "hint": "上游序位，未说明排名方向",
+      "delta": "排名 359192/364126"
+    },
+    {
+      "label": "营收区间",
+      "value": "5000+",
+      "hint": "年营收规模区间"
+    },
+    {
+      "label": "同行企业总数",
+      "value": "433988",
+      "hint": "同行业企业数量"
+    }
+  ],
+  "caliber": {
+    "match_target": "比亚迪股份有限公司",
+    "match_type": "渠道分析按企业主体匹配（匹配依据：企业名称），并与同行对比；支持企业名称/注册号/统一社会信用代码/企业 id",
+    "data_scope": "企业规模同行基准",
+    "products": [
+      "渠道分析"
+    ],
+    "limit": "企业分析实际为注册资本/营收同行基准，不等同于渠道结构；模糊名称存在多候选时必须确认主体后再调用。企业下游客户：上游 total=13，按单页 20 条预计 1 页，实际请求 1 页、取得 13 条，未纳入 0 条；已完整采集，停止原因 total_exhausted。企业上游供应商：上游 total=9，按单页 20 条预计 1 页，实际请求 1 页、取得 9 条，未纳入 0 条；已完整采集，停止原因 total_exhausted；所有口径局限与样本边界已统一收口至本附录，结论严格基于已返回客观数据与标注置信度。"
+  },
+  "core_analysis": {
+    "sections": [
+      {
+        "key": "channel_analysis",
+        "title": "企业规模同行基准",
+        "kind": "kv",
+        "note": "注册资本 / 年营收在上游同行口径中的排名与区间；排名方向未说明，不代表渠道结构"
+      }
+    ],
+    "channel_analysis": {
+      "注册资本区间": "5000+",
+      "营收区间": "5000+",
+      "注册资本同行总数": "433988",
+      "营收同行总数": "364126",
+      "注册资本排名": "433897 / 433988",
+      "营收排名": "359192 / 364126"
+    },
+    "channel_search": [],
+    "source_status": {
+      "channel_analysis": "success",
+      "channel_search": "not_requested"
+    },
+    "enterprise_customers": [
+      {
+        "anncPubTime": "2013-09-06",
+        "biddingId": "e17f790d7821a710",
+        "biddingProjectType": "货物",
+        "biddingRegion": {
+          "city": "深圳市",
+          "province": "广东省"
+        },
+        "biddingTitle": "第八事业部点胶机自动加热系统采购",
+        "cooperationTimes": 1,
+        "customName": "温州市公共资源交易与行政审批服务中心",
+        "totalAmount": 105.9
+      },
+      {
+        "anncPubTime": "2018-03-09",
+        "biddingId": "fd0cbd8d57d84ec5",
+        "biddingProjectType": "服务",
+        "biddingRegion": {
+          "city": "玉溪市",
+          "province": "云南省"
+        },
+        "biddingTitle": "\"新能源公交、出租车车辆采购\"项目合同公示",
+        "cooperationTimes": 6,
+        "customAddress": {
+          "city": "玉溪市",
+          "district": "红塔区",
+          "province": "云南省"
+        },
+        "customId": "3a699c3b56ab4943",
+        "customName": "玉溪新能源汽车推广发展有限公司",
+        "totalAmount": 115840.0
+      },
+      {
+        "anncPubTime": "2019-10-24",
+        "biddingId": "38c2e03c3896cc2e",
+        "biddingProjectType": "货物",
+        "biddingRegion": {
+          "city": "天水市",
+          "district": "秦州区",
+          "province": "甘肃省"
+        },
+        "biddingTitle": "甘肃机电职业技术学院-甘肃机电职业技术学院新能源汽车实训室项目中标公告",
+        "cooperationTimes": 1,
+        "customName": "甘肃机电职业技术学院",
+        "totalAmount": 128.36
+      },
+      {
+        "anncPubTime": "2020-12-01",
+        "biddingId": "4baf7ccef734416f",
+        "biddingProjectType": "货物",
+        "biddingRegion": {
+          "city": "甘南藏族自治州",
+          "district": "合作市",
+          "province": "甘肃省"
+        },
+        "biddingTitle": "龙岗比亚迪学校接入网机房租赁(2020)-采购项目中标公示",
+        "cooperationTimes": 1,
+        "customName": "龙岗比亚迪学校"
+      },
+      {
+        "anncPubTime": "2018-07-05",
+        "biddingId": "d389b996bfc7e3c1",
+        "biddingProjectType": "工程",
+        "biddingRegion": {
+          "city": "庆阳市",
+          "district": "西峰区",
+          "province": "甘肃省"
+        },
+        "biddingTitle": "甘肃省庆阳林业学校新能源汽车专业建设项目中标公告",
+        "cooperationTimes": 1,
+        "customAddress": {
+          "city": "庆阳市",
+          "district": "西峰区",
+          "province": "甘肃省"
+        },
+        "customId": "3c7cff2e5bebf5c9",
+        "customName": "甘肃省庆阳林业学校",
+        "totalAmount": 205.6
+      },
+      {
+        "anncPubTime": "2012-12-29",
+        "biddingId": "83cbef2f2f17fe2c",
+        "biddingProjectType": "货物",
+        "biddingRegion": {
+          "city": "深圳市",
+          "province": "广东省"
+        },
+        "biddingTitle": "新能源汽车战略合作伙伴单一来源采购(Y)中标公告",
+        "cooperationTimes": 1,
+        "customAddress": {
+          "city": "深圳市",
+          "district": "福田区",
+          "province": "广东省"
+        },
+        "customId": "3c7cff2c20ebf6a9",
+        "customName": "深圳市政府采购中心"
+      },
+      {
+        "anncPubTime": "2024-12-10",
+        "biddingId": "fd233ac66a4bdfc8",
+        "biddingProjectType": "货物",
+        "biddingRegion": {
+          "city": "桂林市",
+          "district": "兴安县",
+          "province": "广西壮族自治区"
+        },
+        "biddingTitle": "中国电建江西水电公司兴安县大界岭风电储能一体化项目其他电气设备采购项目竞价公告",
+        "cooperationTimes": 1,
+        "customName": "江西水电公司新能源公司"
+      },
+      {
+        "anncPubTime": "2019-01-14",
+        "biddingId": "754ef5acc85e947a",
+        "biddingProjectType": "服务",
+        "biddingRegion": {
+          "city": "珠海市",
+          "province": "广东省"
+        },
+        "biddingTitle": "珠海公交柏宁出租车有限公司2018年纯电动出租车采购项目成交公告",
+        "cooperationTimes": 2,
+        "customAddress": {
+          "city": "珠海市",
+          "province": "广东省"
+        },
+        "customId": "376327702f269848",
+        "customName": "珠海公交柏宁出租车有限公司"
+      },
+      {
+        "anncPubTime": "2018-08-30",
+        "biddingId": "4a43389cdc7dcc0f",
+        "biddingProjectType": "货物",
+        "biddingRegion": {
+          "city": "深圳市",
+          "province": "广东省"
+        },
+        "biddingTitle": "二类基础油中海油",
+        "cooperationTimes": 1,
+        "customAddress": {
+          "city": "哈尔滨市",
+          "district": "南岗区",
+          "province": "黑龙江省"
+        },
+        "customId": "3c7cf904ffebf8db",
+        "customName": "黑龙江省方正高速公路管理处"
+      },
+      {
+        "anncPubTime": "2026-07-27",
+        "biddingId": "a34404caab6c0fb4",
+        "biddingProjectType": "货物",
+        "biddingRegion": {
+          "city": "吴忠市",
+          "district": "盐池县",
+          "province": "宁夏回族自治区"
+        },
+        "biddingTitle": "盐池县公安局2026年执法执勤车辆采购项目本公告仅包含一标段中标内容中标公告",
+        "cooperationTimes": 1,
+        "customAddress": {
+          "city": "吴忠市",
+          "district": "盐池县",
+          "province": "宁夏回族自治区"
+        },
+        "customId": "3e3363b62d6b68ba",
+        "customName": "盐池县公安局",
+        "totalAmount": 76.93
+      },
+      {
+        "anncPubTime": "2018-12-20",
+        "biddingId": "96a5d585d5a70862",
+        "biddingProjectType": "货物",
+        "biddingRegion": {
+          "city": "南宁市",
+          "province": "广西壮族自治区"
+        },
+        "biddingTitle": "广西壮族自治区政府采购中心2019-2020年度自治区本级及区内部分市本级预算单位公务用车辆协议供货采购(GXZC2018-G3-10188-CGZX)中标结果公告",
+        "cooperationTimes": 1,
+        "customAddress": {
+          "city": "南宁市",
+          "province": "广西壮族自治区"
+        },
+        "customId": "3c7cff2f80abf425",
+        "customName": "广西壮族自治区政府采购中心"
+      },
+      {
+        "anncPubTime": "2013-09-06",
+        "biddingId": "e17f790d7821a710",
+        "biddingProjectType": "货物",
+        "biddingRegion": {
+          "city": "深圳市",
+          "province": "广东省"
+        },
+        "biddingTitle": "第八事业部点胶机自动加热系统采购",
+        "cooperationTimes": 1,
+        "customName": "第八事业部",
+        "totalAmount": 105.9
+      },
+      {
+        "anncPubTime": "2020-03-09",
+        "biddingId": "4e52091fd4bf5760",
+        "biddingProjectType": "工程",
+        "biddingRegion": {
+          "city": "庆阳市",
+          "district": "镇原县",
+          "province": "甘肃省"
+        },
+        "biddingTitle": "镇原县职业中等专业学校省级示范校建设采购项目中标公告",
+        "cooperationTimes": 1,
+        "customAddress": {
+          "city": "庆阳市",
+          "district": "镇原县",
+          "province": "甘肃省"
+        },
+        "customId": "3c7cf96523abfe58",
+        "customName": "甘肃省镇原县职业中等专业学校",
+        "totalAmount": 117.64
+      }
+    ],
+    "enterprise_suppliers": [
+      {
+        "anncPubTime": "2013-08-13",
+        "biddingId": "b5863c3ccffc7476",
+        "biddingProjectType": "货物",
+        "biddingRegion": {
+          "city": "深圳市",
+          "province": "广东省"
+        },
+        "biddingTitle": "竞价-泡棉-TP10828C-V0报价",
+        "cooperationTimes": 6,
+        "name": "深圳比亚迪股份有限公司",
+        "subjectMatter": [
+          "泡棉"
+        ]
+      },
+      {
+        "anncPubTime": "2013-08-12",
+        "biddingId": "b72ae3b450305873",
+        "biddingProjectType": "货物",
+        "biddingRegion": {
+          "city": "深圳市",
+          "province": "广东省"
+        },
+        "biddingTitle": "传送带",
+        "cooperationTimes": 1,
+        "name": "空调深圳工厂",
+        "subjectMatter": [
+          "传送带"
+        ]
+      },
+      {
+        "address": {
+          "city": "惠州市",
+          "district": "惠阳区",
+          "province": "广东省"
+        },
+        "anncPubTime": "2013-07-12",
+        "biddingId": "81c924f699340cb1",
+        "biddingProjectType": "货物",
+        "biddingRegion": {
+          "city": "深圳市",
+          "province": "广东省"
+        },
+        "biddingTitle": "竞价-E241SQ项目报价",
+        "cooperationTimes": 4,
+        "name": "惠州比亚迪实业有限公司",
+        "nameId": "37622fb7df8530b6"
+      },
+      {
+        "address": {
+          "city": "哈尔滨市",
+          "district": "松北区",
+          "province": "黑龙江省"
+        },
+        "anncPubTime": "2013-07-08",
+        "biddingId": "3aefd6f8ba0353a5",
+        "biddingProjectType": "货物",
+        "biddingRegion": {
+          "city": "深圳市",
+          "province": "广东省"
+        },
+        "biddingTitle": "模具配件(附图)密封比价",
+        "cooperationTimes": 1,
+        "name": "哈尔滨市美利山建筑材料新技术开发有限公司",
+        "nameId": "37622fde29453924",
+        "subjectMatter": [
+          "模具配件(附图)密封"
+        ]
+      },
+      {
+        "address": {
+          "city": "哈尔滨市",
+          "district": "南岗区",
+          "province": "黑龙江省"
+        },
+        "anncPubTime": "2013-07-08",
+        "biddingId": "3aefd6f8ba0353a5",
+        "biddingProjectType": "货物",
+        "biddingRegion": {
+          "city": "深圳市",
+          "province": "广东省"
+        },
+        "biddingTitle": "模具配件(附图)密封比价",
+        "cooperationTimes": 1,
+        "name": "哈尔滨前景装饰设计有限责任公司",
+        "nameId": "37622ff8dc7f3a36",
+        "subjectMatter": [
+          "模具配件(附图)密封"
+        ]
+      },
+      {
+        "address": {
+          "city": "常州市",
+          "district": "武进区",
+          "province": "江苏省"
+        },
+        "anncPubTime": "2013-05-20",
+        "biddingId": "13e215b250977386",
+        "biddingProjectType": "货物",
+        "biddingRegion": {
+          "city": "西安市",
+          "province": "陕西省"
+        },
+        "biddingTitle": "MF-D15CG-0072290-2013XA-齿轮泵_GB-B4(询价文件附图片)",
+        "cooperationTimes": 1,
+        "name": "常州市宏志液压油泵厂",
+        "nameId": "3763277851a69e56",
+        "subjectMatter": [
+          "齿轮泵"
+        ]
+      },
+      {
+        "address": {
+          "city": "遵义市",
+          "district": "桐梓县",
+          "province": "贵州省"
+        },
+        "anncPubTime": "2013-01-30",
+        "biddingId": "509a8e6998768fe5",
+        "biddingProjectType": "货物",
+        "biddingRegion": {
+          "city": "深圳市",
+          "province": "广东省"
+        },
+        "biddingTitle": "MF-A04SZ2B-0017402-2013SZ-弹簧-20130130-LWJ",
+        "cooperationTimes": 1,
+        "name": "遵义恒盛建筑实业有限公司",
+        "nameId": "37623011213f3bfb",
+        "subjectMatter": [
+          "弹簧"
+        ]
+      },
+      {
+        "anncPubTime": "2013-01-25",
+        "biddingId": "f8957664e5577162",
+        "biddingProjectType": "货物",
+        "biddingRegion": {
+          "city": "深圳市",
+          "province": "广东省"
+        },
+        "biddingTitle": "MF-D03CG-0014931-2013SZ-测试橡皮RUBBERERASER_韩国(4支/包,36包/盒)",
+        "cooperationTimes": 1,
+        "name": "泰仕汀测试设备有限公司",
+        "subjectMatter": [
+          "测试橡皮"
+        ]
+      }
+    ],
+    "relation_graph": {
+      "biddingCustomers": [
+        {
+          "anncPubTime": "2013-09-06",
+          "biddingId": "e17f790d7821a710",
+          "biddingProjectType": "货物",
+          "biddingRegion": {
+            "city": "深圳市",
+            "province": "广东省"
+          },
+          "biddingTitle": "第八事业部点胶机自动加热系统采购",
+          "cooperationTimes": 1,
+          "customName": "温州市公共资源交易与行政审批服务中心",
+          "totalAmount": 105.9
+        },
+        {
+          "anncPubTime": "2018-03-09",
+          "biddingId": "fd0cbd8d57d84ec5",
+          "biddingProjectType": "服务",
+          "biddingRegion": {
+            "city": "玉溪市",
+            "province": "云南省"
+          },
+          "biddingTitle": "\"新能源公交、出租车车辆采购\"项目合同公示",
+          "cooperationTimes": 6,
+          "customAddress": {
+            "city": "玉溪市",
+            "district": "红塔区",
+            "province": "云南省"
+          },
+          "customId": "3a699c3b56ab4943",
+          "customName": "玉溪新能源汽车推广发展有限公司",
+          "totalAmount": 115840.0
+        },
+        {
+          "anncPubTime": "2019-10-24",
+          "biddingId": "38c2e03c3896cc2e",
+          "biddingProjectType": "货物",
+          "biddingRegion": {
+            "city": "天水市",
+            "district": "秦州区",
+            "province": "甘肃省"
+          },
+          "biddingTitle": "甘肃机电职业技术学院-甘肃机电职业技术学院新能源汽车实训室项目中标公告",
+          "cooperationTimes": 1,
+          "customName": "甘肃机电职业技术学院",
+          "totalAmount": 128.36
+        },
+        {
+          "anncPubTime": "2020-12-01",
+          "biddingId": "4baf7ccef734416f",
+          "biddingProjectType": "货物",
+          "biddingRegion": {
+            "city": "甘南藏族自治州",
+            "district": "合作市",
+            "province": "甘肃省"
+          },
+          "biddingTitle": "龙岗比亚迪学校接入网机房租赁(2020)-采购项目中标公示",
+          "cooperationTimes": 1,
+          "customName": "龙岗比亚迪学校"
+        },
+        {
+          "anncPubTime": "2018-07-05",
+          "biddingId": "d389b996bfc7e3c1",
+          "biddingProjectType": "工程",
+          "biddingRegion": {
+            "city": "庆阳市",
+            "district": "西峰区",
+            "province": "甘肃省"
+          },
+          "biddingTitle": "甘肃省庆阳林业学校新能源汽车专业建设项目中标公告",
+          "cooperationTimes": 1,
+          "customAddress": {
+            "city": "庆阳市",
+            "district": "西峰区",
+            "province": "甘肃省"
+          },
+          "customId": "3c7cff2e5bebf5c9",
+          "customName": "甘肃省庆阳林业学校",
+          "totalAmount": 205.6
+        },
+        {
+          "anncPubTime": "2012-12-29",
+          "biddingId": "83cbef2f2f17fe2c",
+          "biddingProjectType": "货物",
+          "biddingRegion": {
+            "city": "深圳市",
+            "province": "广东省"
+          },
+          "biddingTitle": "新能源汽车战略合作伙伴单一来源采购(Y)中标公告",
+          "cooperationTimes": 1,
+          "customAddress": {
+            "city": "深圳市",
+            "district": "福田区",
+            "province": "广东省"
+          },
+          "customId": "3c7cff2c20ebf6a9",
+          "customName": "深圳市政府采购中心"
+        },
+        {
+          "anncPubTime": "2024-12-10",
+          "biddingId": "fd233ac66a4bdfc8",
+          "biddingProjectType": "货物",
+          "biddingRegion": {
+            "city": "桂林市",
+            "district": "兴安县",
+            "province": "广西壮族自治区"
+          },
+          "biddingTitle": "中国电建江西水电公司兴安县大界岭风电储能一体化项目其他电气设备采购项目竞价公告",
+          "cooperationTimes": 1,
+          "customName": "江西水电公司新能源公司"
+        },
+        {
+          "anncPubTime": "2019-01-14",
+          "biddingId": "754ef5acc85e947a",
+          "biddingProjectType": "服务",
+          "biddingRegion": {
+            "city": "珠海市",
+            "province": "广东省"
+          },
+          "biddingTitle": "珠海公交柏宁出租车有限公司2018年纯电动出租车采购项目成交公告",
+          "cooperationTimes": 2,
+          "customAddress": {
+            "city": "珠海市",
+            "province": "广东省"
+          },
+          "customId": "376327702f269848",
+          "customName": "珠海公交柏宁出租车有限公司"
+        },
+        {
+          "anncPubTime": "2018-08-30",
+          "biddingId": "4a43389cdc7dcc0f",
+          "biddingProjectType": "货物",
+          "biddingRegion": {
+            "city": "深圳市",
+            "province": "广东省"
+          },
+          "biddingTitle": "二类基础油中海油",
+          "cooperationTimes": 1,
+          "customAddress": {
+            "city": "哈尔滨市",
+            "district": "南岗区",
+            "province": "黑龙江省"
+          },
+          "customId": "3c7cf904ffebf8db",
+          "customName": "黑龙江省方正高速公路管理处"
+        },
+        {
+          "anncPubTime": "2026-07-27",
+          "biddingId": "a34404caab6c0fb4",
+          "biddingProjectType": "货物",
+          "biddingRegion": {
+            "city": "吴忠市",
+            "district": "盐池县",
+            "province": "宁夏回族自治区"
+          },
+          "biddingTitle": "盐池县公安局2026年执法执勤车辆采购项目本公告仅包含一标段中标内容中标公告",
+          "cooperationTimes": 1,
+          "customAddress": {
+            "city": "吴忠市",
+            "district": "盐池县",
+            "province": "宁夏回族自治区"
+          },
+          "customId": "3e3363b62d6b68ba",
+          "customName": "盐池县公安局",
+          "totalAmount": 76.93
+        },
+        {
+          "anncPubTime": "2018-12-20",
+          "biddingId": "96a5d585d5a70862",
+          "biddingProjectType": "货物",
+          "biddingRegion": {
+            "city": "南宁市",
+            "province": "广西壮族自治区"
+          },
+          "biddingTitle": "广西壮族自治区政府采购中心2019-2020年度自治区本级及区内部分市本级预算单位公务用车辆协议供货采购(GXZC2018-G3-10188-CGZX)中标结果公告",
+          "cooperationTimes": 1,
+          "customAddress": {
+            "city": "南宁市",
+            "province": "广西壮族自治区"
+          },
+          "customId": "3c7cff2f80abf425",
+          "customName": "广西壮族自治区政府采购中心"
+        },
+        {
+          "anncPubTime": "2013-09-06",
+          "biddingId": "e17f790d7821a710",
+          "biddingProjectType": "货物",
+          "biddingRegion": {
+            "city": "深圳市",
+            "province": "广东省"
+          },
+          "biddingTitle": "第八事业部点胶机自动加热系统采购",
+          "cooperationTimes": 1,
+          "customName": "第八事业部",
+          "totalAmount": 105.9
+        },
+        {
+          "anncPubTime": "2020-03-09",
+          "biddingId": "4e52091fd4bf5760",
+          "biddingProjectType": "工程",
+          "biddingRegion": {
+            "city": "庆阳市",
+            "district": "镇原县",
+            "province": "甘肃省"
+          },
+          "biddingTitle": "镇原县职业中等专业学校省级示范校建设采购项目中标公告",
+          "cooperationTimes": 1,
+          "customAddress": {
+            "city": "庆阳市",
+            "district": "镇原县",
+            "province": "甘肃省"
+          },
+          "customId": "3c7cf96523abfe58",
+          "customName": "甘肃省镇原县职业中等专业学校",
+          "totalAmount": 117.64
+        }
+      ],
+      "biddingSuppliers": [
+        {
+          "anncPubTime": "2015-03-06",
+          "biddingId": "caa940e10fcdc735",
+          "biddingProjectType": "货物",
+          "biddingRegion": {
+            "city": "深圳市",
+            "province": "广东省"
+          },
+          "biddingTitle": "MF-D14CG-0034759-2015SZ-S6H交流充电转接插头/美标高压端子防触帽模具竞价公告",
+          "cooperationTimes": 4,
+          "name": "86-755-89937043",
+          "subjectMatter": [
+            "交流充电转接插头",
+            "美标高压端子防触帽模具"
+          ]
+        },
+        {
+          "anncPubTime": "2013-08-13",
+          "biddingId": "b5863c3ccffc7476",
+          "biddingProjectType": "货物",
+          "biddingRegion": {
+            "city": "深圳市",
+            "province": "广东省"
+          },
+          "biddingTitle": "竞价-泡棉-TP10828C-V0报价",
+          "cooperationTimes": 6,
+          "name": "深圳比亚迪股份有限公司",
+          "subjectMatter": [
+            "泡棉"
+          ]
+        },
+        {
+          "anncPubTime": "2013-08-12",
+          "biddingId": "b72ae3b450305873",
+          "biddingProjectType": "货物",
+          "biddingRegion": {
+            "city": "深圳市",
+            "province": "广东省"
+          },
+          "biddingTitle": "传送带",
+          "cooperationTimes": 1,
+          "name": "空调深圳工厂",
+          "subjectMatter": [
+            "传送带"
+          ]
+        },
+        {
+          "address": {
+            "city": "惠州市",
+            "district": "惠阳区",
+            "province": "广东省"
+          },
+          "anncPubTime": "2013-07-12",
+          "biddingId": "81c924f699340cb1",
+          "biddingProjectType": "货物",
+          "biddingRegion": {
+            "city": "深圳市",
+            "province": "广东省"
+          },
+          "biddingTitle": "竞价-E241SQ项目报价",
+          "cooperationTimes": 4,
+          "name": "惠州比亚迪实业有限公司",
+          "nameId": "37622fb7df8530b6"
+        },
+        {
+          "address": {
+            "city": "哈尔滨市",
+            "district": "松北区",
+            "province": "黑龙江省"
+          },
+          "anncPubTime": "2013-07-08",
+          "biddingId": "3aefd6f8ba0353a5",
+          "biddingProjectType": "货物",
+          "biddingRegion": {
+            "city": "深圳市",
+            "province": "广东省"
+          },
+          "biddingTitle": "模具配件(附图)密封比价",
+          "cooperationTimes": 1,
+          "name": "哈尔滨市美利山建筑材料新技术开发有限公司",
+          "nameId": "37622fde29453924",
+          "subjectMatter": [
+            "模具配件(附图)密封"
+          ]
+        },
+        {
+          "address": {
+            "city": "哈尔滨市",
+            "district": "南岗区",
+            "province": "黑龙江省"
+          },
+          "anncPubTime": "2013-07-08",
+          "biddingId": "3aefd6f8ba0353a5",
+          "biddingProjectType": "货物",
+          "biddingRegion": {
+            "city": "深圳市",
+            "province": "广东省"
+          },
+          "biddingTitle": "模具配件(附图)密封比价",
+          "cooperationTimes": 1,
+          "name": "哈尔滨前景装饰设计有限责任公司",
+          "nameId": "37622ff8dc7f3a36",
+          "subjectMatter": [
+            "模具配件(附图)密封"
+          ]
+        },
+        {
+          "address": {
+            "city": "常州市",
+            "district": "武进区",
+            "province": "江苏省"
+          },
+          "anncPubTime": "2013-05-20",
+          "biddingId": "13e215b250977386",
+          "biddingProjectType": "货物",
+          "biddingRegion": {
+            "city": "西安市",
+            "province": "陕西省"
+          },
+          "biddingTitle": "MF-D15CG-0072290-2013XA-齿轮泵_GB-B4(询价文件附图片)",
+          "cooperationTimes": 1,
+          "name": "常州市宏志液压油泵厂",
+          "nameId": "3763277851a69e56",
+          "subjectMatter": [
+            "齿轮泵"
+          ]
+        },
+        {
+          "address": {
+            "city": "遵义市",
+            "district": "桐梓县",
+            "province": "贵州省"
+          },
+          "anncPubTime": "2013-01-30",
+          "biddingId": "509a8e6998768fe5",
+          "biddingProjectType": "货物",
+          "biddingRegion": {
+            "city": "深圳市",
+            "province": "广东省"
+          },
+          "biddingTitle": "MF-A04SZ2B-0017402-2013SZ-弹簧-20130130-LWJ",
+          "cooperationTimes": 1,
+          "name": "遵义恒盛建筑实业有限公司",
+          "nameId": "37623011213f3bfb",
+          "subjectMatter": [
+            "弹簧"
+          ]
+        },
+        {
+          "anncPubTime": "2013-01-25",
+          "biddingId": "f8957664e5577162",
+          "biddingProjectType": "货物",
+          "biddingRegion": {
+            "city": "深圳市",
+            "province": "广东省"
+          },
+          "biddingTitle": "MF-D03CG-0014931-2013SZ-测试橡皮RUBBERERASER_韩国(4支/包,36包/盒)",
+          "cooperationTimes": 1,
+          "name": "泰仕汀测试设备有限公司",
+          "subjectMatter": [
+            "测试橡皮"
+          ]
+        }
+      ]
+    },
+    "channel_network": {
+      "subject_name": "比亚迪股份有限公司",
+      "mode": "enterprise",
+      "dry_run": false,
+      "methodology_note": "1) 同行位置仅保留上游原始排名与同行总数，不擅自推导百分位顺逆方向；2) 渠道关键词搜索结果未逐条确认与目标企业的法定/实际交易关系，仅作候选参考。",
+      "analysis_kv": {
+        "注册资本区间": "5000+",
+        "营收区间": "5000+",
+        "注册资本同行总数": "433988",
+        "营收同行总数": "364126",
+        "注册资本排名": "433897 / 433988",
+        "营收排名": "359192 / 364126"
+      },
+      "customers": [
+        {
+          "name": "玉溪新能源汽车推广发展有限公司",
+          "relation": "服务",
+          "amount_or_share": "115,840.00 万元 / 合作 6 次",
+          "date": "2018-03-09",
+          "products": "\"新能源公交、出租车车辆采购\"项目合同公示",
+          "region": "云南省玉溪市红塔区",
+          "province": "云南",
+          "cooperation_times": 6,
+          "amount_num": 115840.0,
+          "bidding_title": "\"新能源公交、出租车车辆采购\"项目合同公示",
+          "project_type": "服务"
+        },
+        {
+          "name": "珠海公交柏宁出租车有限公司",
+          "relation": "服务",
+          "amount_or_share": "合作 2 次",
+          "date": "2019-01-14",
+          "products": "珠海公交柏宁出租车有限公司2018年纯电动出租车采购项目成交公告",
+          "region": "广东省珠海市",
+          "province": "广东",
+          "cooperation_times": 2,
+          "amount_num": null,
+          "bidding_title": "珠海公交柏宁出租车有限公司2018年纯电动出租车采购项目成交公告",
+          "project_type": "服务"
+        },
+        {
+          "name": "甘肃省庆阳林业学校",
+          "relation": "工程",
+          "amount_or_share": "205.60 万元 / 合作 1 次",
+          "date": "2018-07-05",
+          "products": "甘肃省庆阳林业学校新能源汽车专业建设项目中标公告",
+          "region": "甘肃省庆阳市西峰区",
+          "province": "甘肃",
+          "cooperation_times": 1,
+          "amount_num": 205.6,
+          "bidding_title": "甘肃省庆阳林业学校新能源汽车专业建设项目中标公告",
+          "project_type": "工程"
+        },
+        {
+          "name": "甘肃机电职业技术学院",
+          "relation": "货物",
+          "amount_or_share": "128.36 万元 / 合作 1 次",
+          "date": "2019-10-24",
+          "products": "甘肃机电职业技术学院-甘肃机电职业技术学院新能源汽车实训室项目中标公告",
+          "region": "甘肃省天水市秦州区",
+          "province": "甘肃",
+          "cooperation_times": 1,
+          "amount_num": 128.36,
+          "bidding_title": "甘肃机电职业技术学院-甘肃机电职业技术学院新能源汽车实训室项目中标公告",
+          "project_type": "货物"
+        },
+        {
+          "name": "甘肃省镇原县职业中等专业学校",
+          "relation": "工程",
+          "amount_or_share": "117.64 万元 / 合作 1 次",
+          "date": "2020-03-09",
+          "products": "镇原县职业中等专业学校省级示范校建设采购项目中标公告",
+          "region": "甘肃省庆阳市镇原县",
+          "province": "甘肃",
+          "cooperation_times": 1,
+          "amount_num": 117.64,
+          "bidding_title": "镇原县职业中等专业学校省级示范校建设采购项目中标公告",
+          "project_type": "工程"
+        },
+        {
+          "name": "温州市公共资源交易与行政审批服务中心",
+          "relation": "货物",
+          "amount_or_share": "105.90 万元 / 合作 1 次",
+          "date": "2013-09-06",
+          "products": "第八事业部点胶机自动加热系统采购",
+          "region": "广东省深圳市",
+          "province": "广东",
+          "cooperation_times": 1,
+          "amount_num": 105.9,
+          "bidding_title": "第八事业部点胶机自动加热系统采购",
+          "project_type": "货物"
+        },
+        {
+          "name": "第八事业部",
+          "relation": "货物",
+          "amount_or_share": "105.90 万元 / 合作 1 次",
+          "date": "2013-09-06",
+          "products": "第八事业部点胶机自动加热系统采购",
+          "region": "广东省深圳市",
+          "province": "广东",
+          "cooperation_times": 1,
+          "amount_num": 105.9,
+          "bidding_title": "第八事业部点胶机自动加热系统采购",
+          "project_type": "货物"
+        },
+        {
+          "name": "盐池县公安局",
+          "relation": "货物",
+          "amount_or_share": "76.93 万元 / 合作 1 次",
+          "date": "2026-07-27",
+          "products": "盐池县公安局2026年执法执勤车辆采购项目本公告仅包含一标段中标内容中标公告",
+          "region": "宁夏回族自治区吴忠市盐池县",
+          "province": "宁夏",
+          "cooperation_times": 1,
+          "amount_num": 76.93,
+          "bidding_title": "盐池县公安局2026年执法执勤车辆采购项目本公告仅包含一标段中标内容中标公告",
+          "project_type": "货物"
+        },
+        {
+          "name": "广西壮族自治区政府采购中心",
+          "relation": "货物",
+          "amount_or_share": "合作 1 次",
+          "date": "2018-12-20",
+          "products": "广西壮族自治区政府采购中心2019-2020年度自治区本级及区内部分市本级预算单位公务用车辆协议供货采购(GXZC2018-G3-10188-CGZX)中标结果公告",
+          "region": "广西壮族自治区南宁市",
+          "province": "广西",
+          "cooperation_times": 1,
+          "amount_num": null,
+          "bidding_title": "广西壮族自治区政府采购中心2019-2020年度自治区本级及区内部分市本级预算单位公务用车辆协议供货采购(GXZC2018-G3-10188-CGZX)中标结果公告",
+          "project_type": "货物"
+        },
+        {
+          "name": "江西水电公司新能源公司",
+          "relation": "货物",
+          "amount_or_share": "合作 1 次",
+          "date": "2024-12-10",
+          "products": "中国电建江西水电公司兴安县大界岭风电储能一体化项目其他电气设备采购项目竞价公告",
+          "region": "广西壮族自治区桂林市兴安县",
+          "province": "广西",
+          "cooperation_times": 1,
+          "amount_num": null,
+          "bidding_title": "中国电建江西水电公司兴安县大界岭风电储能一体化项目其他电气设备采购项目竞价公告",
+          "project_type": "货物"
+        },
+        {
+          "name": "深圳市政府采购中心",
+          "relation": "货物",
+          "amount_or_share": "合作 1 次",
+          "date": "2012-12-29",
+          "products": "新能源汽车战略合作伙伴单一来源采购(Y)中标公告",
+          "region": "广东省深圳市福田区",
+          "province": "广东",
+          "cooperation_times": 1,
+          "amount_num": null,
+          "bidding_title": "新能源汽车战略合作伙伴单一来源采购(Y)中标公告",
+          "project_type": "货物"
+        },
+        {
+          "name": "黑龙江省方正高速公路管理处",
+          "relation": "货物",
+          "amount_or_share": "合作 1 次",
+          "date": "2018-08-30",
+          "products": "二类基础油中海油",
+          "region": "黑龙江省哈尔滨市南岗区",
+          "province": "黑龙江",
+          "cooperation_times": 1,
+          "amount_num": null,
+          "bidding_title": "二类基础油中海油",
+          "project_type": "货物"
+        },
+        {
+          "name": "龙岗比亚迪学校",
+          "relation": "货物",
+          "amount_or_share": "合作 1 次",
+          "date": "2020-12-01",
+          "products": "龙岗比亚迪学校接入网机房租赁(2020)-采购项目中标公示",
+          "region": "甘肃省甘南藏族自治州合作市",
+          "province": "甘肃",
+          "cooperation_times": 1,
+          "amount_num": null,
+          "bidding_title": "龙岗比亚迪学校接入网机房租赁(2020)-采购项目中标公示",
+          "project_type": "货物"
+        }
+      ],
+      "suppliers": [
+        {
+          "name": "深圳比亚迪股份有限公司",
+          "relation": "货物",
+          "amount_or_share": "合作 6 次",
+          "date": "2013-08-13",
+          "products": "泡棉",
+          "region": "广东省深圳市",
+          "province": "广东",
+          "cooperation_times": 6,
+          "amount_num": null,
+          "bidding_title": "竞价-泡棉-TP10828C-V0报价",
+          "project_type": "货物"
+        },
+        {
+          "name": "惠州比亚迪实业有限公司",
+          "relation": "货物",
+          "amount_or_share": "合作 4 次",
+          "date": "2013-07-12",
+          "products": "竞价-E241SQ项目报价",
+          "region": "广东省惠州市惠阳区",
+          "province": "广东",
+          "cooperation_times": 4,
+          "amount_num": null,
+          "bidding_title": "竞价-E241SQ项目报价",
+          "project_type": "货物"
+        },
+        {
+          "name": "哈尔滨前景装饰设计有限责任公司",
+          "relation": "货物",
+          "amount_or_share": "合作 1 次",
+          "date": "2013-07-08",
+          "products": "模具配件(附图)密封",
+          "region": "黑龙江省哈尔滨市南岗区",
+          "province": "黑龙江",
+          "cooperation_times": 1,
+          "amount_num": null,
+          "bidding_title": "模具配件(附图)密封比价",
+          "project_type": "货物"
+        },
+        {
+          "name": "哈尔滨市美利山建筑材料新技术开发有限公司",
+          "relation": "货物",
+          "amount_or_share": "合作 1 次",
+          "date": "2013-07-08",
+          "products": "模具配件(附图)密封",
+          "region": "黑龙江省哈尔滨市松北区",
+          "province": "黑龙江",
+          "cooperation_times": 1,
+          "amount_num": null,
+          "bidding_title": "模具配件(附图)密封比价",
+          "project_type": "货物"
+        },
+        {
+          "name": "常州市宏志液压油泵厂",
+          "relation": "货物",
+          "amount_or_share": "合作 1 次",
+          "date": "2013-05-20",
+          "products": "齿轮泵",
+          "region": "江苏省常州市武进区",
+          "province": "江苏",
+          "cooperation_times": 1,
+          "amount_num": null,
+          "bidding_title": "MF-D15CG-0072290-2013XA-齿轮泵_GB-B4(询价文件附图片)",
+          "project_type": "货物"
+        },
+        {
+          "name": "泰仕汀测试设备有限公司",
+          "relation": "货物",
+          "amount_or_share": "合作 1 次",
+          "date": "2013-01-25",
+          "products": "测试橡皮",
+          "region": "广东省深圳市",
+          "province": "广东",
+          "cooperation_times": 1,
+          "amount_num": null,
+          "bidding_title": "MF-D03CG-0014931-2013SZ-测试橡皮RUBBERERASER_韩国(4支/包,36包/盒)",
+          "project_type": "货物"
+        },
+        {
+          "name": "空调深圳工厂",
+          "relation": "货物",
+          "amount_or_share": "合作 1 次",
+          "date": "2013-08-12",
+          "products": "传送带",
+          "region": "广东省深圳市",
+          "province": "广东",
+          "cooperation_times": 1,
+          "amount_num": null,
+          "bidding_title": "传送带",
+          "project_type": "货物"
+        },
+        {
+          "name": "遵义恒盛建筑实业有限公司",
+          "relation": "货物",
+          "amount_or_share": "合作 1 次",
+          "date": "2013-01-30",
+          "products": "弹簧",
+          "region": "贵州省遵义市桐梓县",
+          "province": "贵州",
+          "cooperation_times": 1,
+          "amount_num": null,
+          "bidding_title": "MF-A04SZ2B-0017402-2013SZ-弹簧-20130130-LWJ",
+          "project_type": "货物"
+        }
+      ],
+      "search_rows": []
+    },
+    "channel_forensics": {
+      "dry_run": false,
+      "extended_enabled": true,
+      "deep_probe_enabled": true,
+      "summary_kpis": {
+        "customer_count": 13,
+        "supplier_count": 8,
+        "customer_top5_share": "约 99.8%",
+        "supplier_top5_share": "约 81.2%",
+        "dual_role_count": 0,
+        "repeat_partner_count": 4,
+        "probed_counterparties": 10,
+        "related_party_hits": 1,
+        "risk_contagion_hits": 4,
+        "current_high_hits": 2,
+        "historical_only_hits": 4
+      },
+      "concentration": {
+        "customers": {
+          "metric": "金额口径(含金额样本)",
+          "top5_share_pct": "约 99.8%",
+          "sample_n": 7
+        },
+        "suppliers": {
+          "metric": "合作频次口径(当前页样本)",
+          "top5_share_pct": "约 81.2%",
+          "sample_n": 8
+        }
+      },
+      "dual_role_alerts": [],
+      "repeat_partners": [
+        {
+          "partner": "深圳比亚迪股份有限公司",
+          "side": "上游供应商",
+          "occurrences": 6,
+          "note": "累计公开合作频次 6 次，体现持续/高频往来线索"
+        },
+        {
+          "partner": "玉溪新能源汽车推广发展有限公司",
+          "side": "下游客户",
+          "occurrences": 6,
+          "note": "累计公开合作频次 6 次，体现持续/高频往来线索"
+        },
+        {
+          "partner": "惠州比亚迪实业有限公司",
+          "side": "上游供应商",
+          "occurrences": 4,
+          "note": "累计公开合作频次 4 次，体现持续/高频往来线索"
+        },
+        {
+          "partner": "珠海公交柏宁出租车有限公司",
+          "side": "下游客户",
+          "occurrences": 2,
+          "note": "累计公开合作频次 2 次，体现持续/高频往来线索"
+        }
+      ],
+      "regional_clusters": [
+        {
+          "region": "广东",
+          "count": 8,
+          "note": "基于清洗后客商明细显式地域字段统计"
+        },
+        {
+          "region": "甘肃",
+          "count": 4,
+          "note": "基于清洗后客商明细显式地域字段统计"
+        },
+        {
+          "region": "黑龙江",
+          "count": 3,
+          "note": "基于清洗后客商明细显式地域字段统计"
+        },
+        {
+          "region": "广西",
+          "count": 2,
+          "note": "基于清洗后客商明细显式地域字段统计"
+        },
+        {
+          "region": "云南",
+          "count": 1,
+          "note": "基于清洗后客商明细显式地域字段统计"
+        },
+        {
+          "region": "宁夏",
+          "count": 1,
+          "note": "基于清洗后客商明细显式地域字段统计"
+        },
+        {
+          "region": "江苏",
+          "count": 1,
+          "note": "基于清洗后客商明细显式地域字段统计"
+        },
+        {
+          "region": "贵州",
+          "count": 1,
+          "note": "基于清洗后客商明细显式地域字段统计"
+        }
+      ],
+      "counterparty_probes": [
+        {
+          "name": "甘肃省镇原县职业中等专业学校",
+          "role": "下游客户",
+          "legal_rep": "李效清",
+          "oper_status": "营业",
+          "province": "甘肃省",
+          "found_time": "2017-10-20",
+          "reg_capital": "972.00 万人民币",
+          "industry": "-",
+          "classification": "-",
+          "is_anomaly": 0,
+          "related_party_clues": "暂未检出显性股权/高管关联",
+          "is_related_party": false,
+          "risk_level": "高风险关注",
+          "risk_dual_verdict": "已查得当前或近12个月的高风险记录",
+          "current_risk_flags": "被执行人(1)、裁判文书(1)",
+          "historical_risk_flags": "历史被执行人(2)",
+          "current_risk_count": 2,
+          "current_risk_records": 2,
+          "current_high_count": 1,
+          "historical_risk_count": 1,
+          "historical_risk_records": 2,
+          "latest_current_date": "2026-01-08",
+          "risk_flags": "当前：被执行人(1)、裁判文书(1) ｜ 历史：历史被执行人(2)",
+          "has_risk_contagion": true,
+          "has_historical_only": false,
+          "severity": "高关注",
+          "risk_dual": {
+            "cutoff_date": "2025-12-09",
+            "months": 12,
+            "verdict": "已查得当前或近12个月的高风险记录",
+            "current_count": 2,
+            "historical_count": 1,
+            "current_items": [
+              {
+                "category": "被执行人（近12月）",
+                "count": 1,
+                "latest_date": "2026-01-08",
+                "label": "近12月新增被执行 1 条（最新 2026-01-08；样本总披露 3 条）",
+                "severity": "high"
+              },
+              {
+                "category": "裁判文书（近12月）",
+                "count": 1,
+                "latest_date": "2025-12-09",
+                "label": "近12月新增裁判文书 1 份（最新 2025-12-09）",
+                "severity": "medium"
+              }
+            ],
+            "historical_items": [
+              {
+                "category": "历史被执行人",
+                "count": 2,
+                "latest_date": "2023-06-02",
+                "label": "12个月前历史被执行 2 条（历史最新 2023-06-02）"
+              }
+            ],
+            "dimensions": {
+              "enforcement": {
+                "total": 3,
+                "current": 1,
+                "historical": 2,
+                "latest_current": "2026-01-08",
+                "latest_historical": "2023-06-02"
+              },
+              "judgments": {
+                "total": 1,
+                "current": 1,
+                "historical": 0,
+                "latest_current": "2025-12-09",
+                "latest_historical": ""
+              }
+            }
+          }
+        },
+        {
+          "name": "玉溪新能源汽车推广发展有限公司",
+          "role": "下游客户",
+          "legal_rep": "万宇",
+          "oper_status": "营业",
+          "province": "云南省",
+          "found_time": "2017-11-21",
+          "reg_capital": "2.00 亿人民币",
+          "industry": "其他科技推广服务业",
+          "classification": "-",
+          "is_anomaly": 0,
+          "related_party_clues": "暂未检出显性股权/高管关联",
+          "is_related_party": false,
+          "risk_level": "高风险关注",
+          "risk_dual_verdict": "已查得当前或近12个月的高风险记录",
+          "current_risk_flags": "限制高消费(1)",
+          "historical_risk_flags": "历史被执行人(1)、历史裁判文书(1)、历史开庭公告(5)",
+          "current_risk_count": 1,
+          "current_risk_records": 1,
+          "current_high_count": 1,
+          "historical_risk_count": 3,
+          "historical_risk_records": 7,
+          "latest_current_date": "-",
+          "risk_flags": "当前：限制高消费(1) ｜ 历史：历史被执行人(1)、历史裁判文书(1)、历史开庭公告(5)",
+          "has_risk_contagion": true,
+          "has_historical_only": false,
+          "severity": "高关注",
+          "risk_dual": {
+            "cutoff_date": "2025-12-09",
+            "months": 12,
+            "verdict": "已查得当前或近12个月的高风险记录",
+            "current_count": 1,
+            "historical_count": 3,
+            "current_items": [
+              {
+                "category": "限制高消费",
+                "count": 1,
+                "label": "当前限制高消费 1 条",
+                "severity": "high"
+              }
+            ],
+            "historical_items": [
+              {
+                "category": "历史被执行人",
+                "count": 1,
+                "latest_date": "2022-07-19",
+                "label": "12个月前历史被执行 1 条（历史最新 2022-07-19）"
+              },
+              {
+                "category": "历史裁判文书",
+                "count": 1,
+                "latest_date": "2025-11-20",
+                "label": "12个月前历史裁判文书 1 份（历史最新 2025-11-20）"
+              },
+              {
+                "category": "历史开庭公告",
+                "count": 5,
+                "latest_date": "2022-06-30",
+                "label": "12个月前历史开庭公告 5 条"
+              }
+            ],
+            "dimensions": {
+              "enforcement": {
+                "total": 1,
+                "current": 0,
+                "historical": 1,
+                "latest_current": "",
+                "latest_historical": "2022-07-19"
+              },
+              "judgments": {
+                "total": 1,
+                "current": 0,
+                "historical": 1,
+                "latest_current": "",
+                "latest_historical": "2025-11-20"
+              },
+              "court_hearings": {
+                "total": 5,
+                "current": 0,
+                "historical": 5,
+                "latest_current": "",
+                "latest_historical": "2022-06-30"
+              }
+            }
+          }
+        },
+        {
+          "name": "惠州比亚迪实业有限公司",
+          "role": "上游供应商",
+          "legal_rep": "何龙",
+          "oper_status": "营业",
+          "province": "广东省",
+          "found_time": "2006-06-12",
+          "reg_capital": "1.50 亿美元",
+          "industry": "电子器件制造",
+          "classification": "销售型 / 生产型",
+          "is_anomaly": 0,
+          "related_party_clues": "直接/间接股权穿透关联",
+          "is_related_party": true,
+          "risk_level": "中度关注",
+          "risk_dual_verdict": "中度关注（存在近12月一般涉诉/公告动态，需核验进展）",
+          "current_risk_flags": "法院公告(4)、开庭公告(2)",
+          "historical_risk_flags": "历史被执行人(50)、历史裁判文书(36)、历史法院公告(46)、历史开庭公告(48)",
+          "current_risk_count": 2,
+          "current_risk_records": 6,
+          "current_high_count": 0,
+          "historical_risk_count": 4,
+          "historical_risk_records": 180,
+          "latest_current_date": "2026-12-03",
+          "risk_flags": "当前：法院公告(4)、开庭公告(2) ｜ 历史：历史被执行人(50)、历史裁判文书(36)、历史法院公告(46)、历史开庭公告(48)",
+          "has_risk_contagion": true,
+          "has_historical_only": false,
+          "severity": "高关注",
+          "risk_dual": {
+            "cutoff_date": "2025-12-09",
+            "months": 12,
+            "verdict": "中度关注（存在近12月一般涉诉/公告动态，需核验进展）",
+            "current_count": 2,
+            "historical_count": 4,
+            "current_items": [
+              {
+                "category": "法院公告（近12月）",
+                "count": 4,
+                "latest_date": "2026-12-03",
+                "label": "近12月新增法院公告 4 条（最新 2026-12-03）",
+                "severity": "medium"
+              },
+              {
+                "category": "开庭公告（近12月/当年）",
+                "count": 2,
+                "latest_date": "2026-12-03",
+                "label": "近12月/当年开庭公告 2 条，最新 2026-12-03（累计总披露 59 条）",
+                "severity": "medium"
+              }
+            ],
+            "historical_items": [
+              {
+                "category": "历史被执行人",
+                "count": 50,
+                "latest_date": "2018-05-18",
+                "label": "12个月前历史被执行 50 条（历史最新 2018-05-18）"
+              },
+              {
+                "category": "历史裁判文书",
+                "count": 36,
+                "latest_date": "2023-11-18",
+                "label": "12个月前历史裁判文书 36 份（历史最新 2023-11-18）"
+              },
+              {
+                "category": "历史法院公告",
+                "count": 46,
+                "latest_date": "2025-06-18",
+                "label": "12个月前历史法院公告 46 条"
+              },
+              {
+                "category": "历史开庭公告",
+                "count": 48,
+                "latest_date": "2025-06-13",
+                "label": "12个月前历史开庭公告 48 条"
+              }
+            ],
+            "dimensions": {
+              "enforcement": {
+                "total": 135,
+                "current": 0,
+                "historical": 50,
+                "latest_current": "",
+                "latest_historical": "2018-05-18"
+              },
+              "judgments": {
+                "total": 36,
+                "current": 0,
+                "historical": 36,
+                "latest_current": "",
+                "latest_historical": "2023-11-18"
+              },
+              "court_hearings": {
+                "total": 59,
+                "current": 2,
+                "historical": 48,
+                "latest_current": "2026-12-03",
+                "latest_historical": "2025-06-13"
+              }
+            }
+          }
+        },
+        {
+          "name": "珠海公交柏宁出租车有限公司",
+          "role": "下游客户",
+          "legal_rep": "吴伟文",
+          "oper_status": "营业",
+          "province": "广东省",
+          "found_time": "1997-08-14",
+          "reg_capital": "4800.00 万人民币",
+          "industry": "道路运输业",
+          "classification": "-",
+          "is_anomaly": 0,
+          "related_party_clues": "暂未检出显性股权/高管关联",
+          "is_related_party": false,
+          "risk_level": "中度关注",
+          "risk_dual_verdict": "中度关注（存在近12月一般涉诉/公告动态，需核验进展）",
+          "current_risk_flags": "开庭公告(1)",
+          "historical_risk_flags": "历史被执行人(2)、历史裁判文书(18)、历史法院公告(1)、历史开庭公告(18)",
+          "current_risk_count": 1,
+          "current_risk_records": 1,
+          "current_high_count": 0,
+          "historical_risk_count": 4,
+          "historical_risk_records": 39,
+          "latest_current_date": "2026-12-31",
+          "risk_flags": "当前：开庭公告(1) ｜ 历史：历史被执行人(2)、历史裁判文书(18)、历史法院公告(1)、历史开庭公告(18)",
+          "has_risk_contagion": true,
+          "has_historical_only": false,
+          "severity": "中关注",
+          "risk_dual": {
+            "cutoff_date": "2025-12-09",
+            "months": 12,
+            "verdict": "中度关注（存在近12月一般涉诉/公告动态，需核验进展）",
+            "current_count": 1,
+            "historical_count": 4,
+            "current_items": [
+              {
+                "category": "开庭公告（近12月/当年）",
+                "count": 1,
+                "latest_date": "2026-12-31",
+                "label": "近12月/当年开庭公告 1 条，最新 2026-12-31（累计总披露 19 条）",
+                "severity": "medium"
+              }
+            ],
+            "historical_items": [
+              {
+                "category": "历史被执行人",
+                "count": 2,
+                "latest_date": "2012-05-11",
+                "label": "12个月前历史被执行 2 条（历史最新 2012-05-11）"
+              },
+              {
+                "category": "历史裁判文书",
+                "count": 18,
+                "latest_date": "2022-07-15",
+                "label": "12个月前历史裁判文书 18 份（历史最新 2022-07-15）"
+              },
+              {
+                "category": "历史法院公告",
+                "count": 1,
+                "latest_date": "2020-07-01",
+                "label": "12个月前历史法院公告 1 条"
+              },
+              {
+                "category": "历史开庭公告",
+                "count": 18,
+                "latest_date": "2024-10-25",
+                "label": "12个月前历史开庭公告 18 条"
+              }
+            ],
+            "dimensions": {
+              "enforcement": {
+                "total": 2,
+                "current": 0,
+                "historical": 2,
+                "latest_current": "",
+                "latest_historical": "2012-05-11"
+              },
+              "judgments": {
+                "total": 18,
+                "current": 0,
+                "historical": 18,
+                "latest_current": "",
+                "latest_historical": "2022-07-15"
+              },
+              "court_hearings": {
+                "total": 19,
+                "current": 1,
+                "historical": 18,
+                "latest_current": "2026-12-31",
+                "latest_historical": "2024-10-25"
+              }
+            }
+          }
+        },
+        {
+          "name": "哈尔滨前景装饰设计有限责任公司",
+          "role": "上游供应商",
+          "legal_rep": "白晶宝",
+          "oper_status": "营业",
+          "province": "黑龙江省",
+          "found_time": "2002-03-12",
+          "reg_capital": "1000.00 万人民币",
+          "industry": "建筑装饰和装修业",
+          "classification": "-",
+          "is_anomaly": 0,
+          "related_party_clues": "暂未检出显性股权/高管关联",
+          "is_related_party": false,
+          "risk_level": "当前清洁·仅存历史",
+          "risk_dual_verdict": "当前清洁 · 仅存历史记录（近12月无新增实质风险，历史风险已过窗口或已移出）",
+          "current_risk_flags": "当前/近12月无新增",
+          "historical_risk_flags": "历史被执行人(1)、历史裁判文书(5)、历史法院公告(2)、历史开庭公告(2)",
+          "current_risk_count": 0,
+          "current_risk_records": 0,
+          "current_high_count": 0,
+          "historical_risk_count": 4,
+          "historical_risk_records": 10,
+          "latest_current_date": "-",
+          "risk_flags": "当前清洁 ｜ 历史：历史被执行人(1)、历史裁判文书(5)、历史法院公告(2)、历史开庭公告(2)",
+          "has_risk_contagion": false,
+          "has_historical_only": true,
+          "severity": "仅存历史记录",
+          "risk_dual": {
+            "cutoff_date": "2025-12-09",
+            "months": 12,
+            "verdict": "当前清洁 · 仅存历史记录（近12月无新增实质风险，历史风险已过窗口或已移出）",
+            "current_count": 0,
+            "historical_count": 4,
+            "current_items": [],
+            "historical_items": [
+              {
+                "category": "历史被执行人",
+                "count": 1,
+                "latest_date": "2025-02-20",
+                "label": "12个月前历史被执行 1 条（历史最新 2025-02-20）"
+              },
+              {
+                "category": "历史裁判文书",
+                "count": 5,
+                "latest_date": "2019-04-01",
+                "label": "12个月前历史裁判文书 5 份（历史最新 2019-04-01）"
+              },
+              {
+                "category": "历史法院公告",
+                "count": 2,
+                "latest_date": "2024-05-20",
+                "label": "12个月前历史法院公告 2 条"
+              },
+              {
+                "category": "历史开庭公告",
+                "count": 2,
+                "latest_date": "2024-05-20",
+                "label": "12个月前历史开庭公告 2 条"
+              }
+            ],
+            "dimensions": {
+              "enforcement": {
+                "total": 1,
+                "current": 0,
+                "historical": 1,
+                "latest_current": "",
+                "latest_historical": "2025-02-20"
+              },
+              "judgments": {
+                "total": 5,
+                "current": 0,
+                "historical": 5,
+                "latest_current": "",
+                "latest_historical": "2019-04-01"
+              },
+              "court_hearings": {
+                "total": 2,
+                "current": 0,
+                "historical": 2,
+                "latest_current": "",
+                "latest_historical": "2024-05-20"
+              }
+            }
+          }
+        },
+        {
+          "name": "哈尔滨市美利山建筑材料新技术开发有限公司",
+          "role": "上游供应商",
+          "legal_rep": "刘庆山",
+          "oper_status": "营业",
+          "province": "黑龙江省",
+          "found_time": "1999-04-12",
+          "reg_capital": "4000.00 万人民币",
+          "industry": "建筑装饰和装修业",
+          "classification": "-",
+          "is_anomaly": 0,
+          "related_party_clues": "暂未检出显性股权/高管关联",
+          "is_related_party": false,
+          "risk_level": "当前清洁·仅存历史",
+          "risk_dual_verdict": "当前清洁 · 仅存历史记录（近12月无新增实质风险，历史风险已过窗口或已移出）",
+          "current_risk_flags": "当前/近12月无新增",
+          "historical_risk_flags": "历史开庭公告(4)",
+          "current_risk_count": 0,
+          "current_risk_records": 0,
+          "current_high_count": 0,
+          "historical_risk_count": 1,
+          "historical_risk_records": 4,
+          "latest_current_date": "-",
+          "risk_flags": "当前清洁 ｜ 历史：历史开庭公告(4)",
+          "has_risk_contagion": false,
+          "has_historical_only": true,
+          "severity": "仅存历史记录",
+          "risk_dual": {
+            "cutoff_date": "2025-12-09",
+            "months": 12,
+            "verdict": "当前清洁 · 仅存历史记录（近12月无新增实质风险，历史风险已过窗口或已移出）",
+            "current_count": 0,
+            "historical_count": 1,
+            "current_items": [],
+            "historical_items": [
+              {
+                "category": "历史开庭公告",
+                "count": 4,
+                "latest_date": "2024-07-22",
+                "label": "12个月前历史开庭公告 4 条"
+              }
+            ],
+            "dimensions": {
+              "court_hearings": {
+                "total": 4,
+                "current": 0,
+                "historical": 4,
+                "latest_current": "",
+                "latest_historical": "2024-07-22"
+              }
+            }
+          }
+        },
+        {
+          "name": "常州市宏志液压油泵厂",
+          "role": "上游供应商",
+          "legal_rep": "赵志",
+          "oper_status": "营业",
+          "province": "江苏省",
+          "found_time": "2002-10-22",
+          "reg_capital": "40.00 万人民币",
+          "industry": "通用设备制造业",
+          "classification": "销售型 / 生产型",
+          "is_anomaly": 1,
+          "related_party_clues": "暂未检出显性股权/高管关联",
+          "is_related_party": false,
+          "risk_level": "当前清洁·仅存历史",
+          "risk_dual_verdict": "当前清洁 · 仅存历史记录（近12月无新增实质风险，历史风险已过窗口或已移出）",
+          "current_risk_flags": "当前/近12月无新增",
+          "historical_risk_flags": "历史法院公告(1)",
+          "current_risk_count": 0,
+          "current_risk_records": 0,
+          "current_high_count": 0,
+          "historical_risk_count": 1,
+          "historical_risk_records": 1,
+          "latest_current_date": "-",
+          "risk_flags": "当前清洁 ｜ 历史：历史法院公告(1)",
+          "has_risk_contagion": false,
+          "has_historical_only": true,
+          "severity": "仅存历史记录",
+          "risk_dual": {
+            "cutoff_date": "2025-12-09",
+            "months": 12,
+            "verdict": "当前清洁 · 仅存历史记录（近12月无新增实质风险，历史风险已过窗口或已移出）",
+            "current_count": 0,
+            "historical_count": 1,
+            "current_items": [],
+            "historical_items": [
+              {
+                "category": "历史法院公告",
+                "count": 1,
+                "latest_date": "2013-05-18",
+                "label": "12个月前历史法院公告 1 条"
+              }
+            ],
+            "dimensions": {}
+          }
+        },
+        {
+          "name": "甘肃省庆阳林业学校",
+          "role": "下游客户",
+          "legal_rep": "杨有占",
+          "oper_status": "营业",
+          "province": "甘肃省",
+          "found_time": "2019-10-29",
+          "reg_capital": "5503.00 万人民币",
+          "industry": "-",
+          "classification": "-",
+          "is_anomaly": 0,
+          "related_party_clues": "暂未检出显性股权/高管关联",
+          "is_related_party": false,
+          "risk_level": "当前清洁·仅存历史",
+          "risk_dual_verdict": "当前清洁 · 仅存历史记录（近12月无新增实质风险，历史风险已过窗口或已移出）",
+          "current_risk_flags": "当前/近12月无新增",
+          "historical_risk_flags": "历史裁判文书(2)",
+          "current_risk_count": 0,
+          "current_risk_records": 0,
+          "current_high_count": 0,
+          "historical_risk_count": 1,
+          "historical_risk_records": 2,
+          "latest_current_date": "-",
+          "risk_flags": "当前清洁 ｜ 历史：历史裁判文书(2)",
+          "has_risk_contagion": false,
+          "has_historical_only": true,
+          "severity": "仅存历史记录",
+          "risk_dual": {
+            "cutoff_date": "2025-12-09",
+            "months": 12,
+            "verdict": "当前清洁 · 仅存历史记录（近12月无新增实质风险，历史风险已过窗口或已移出）",
+            "current_count": 0,
+            "historical_count": 1,
+            "current_items": [],
+            "historical_items": [
+              {
+                "category": "历史裁判文书",
+                "count": 2,
+                "latest_date": "2022-03-18",
+                "label": "12个月前历史裁判文书 2 份（历史最新 2022-03-18）"
+              }
+            ],
+            "dimensions": {
+              "judgments": {
+                "total": 2,
+                "current": 0,
+                "historical": 2,
+                "latest_current": "",
+                "latest_historical": "2022-03-18"
+              }
+            }
+          }
+        },
+        {
+          "name": "深圳比亚迪股份有限公司",
+          "role": "上游供应商",
+          "legal_rep": "-",
+          "oper_status": "-",
+          "province": "-",
+          "found_time": "-",
+          "reg_capital": "-",
+          "industry": "-",
+          "classification": "-",
+          "is_anomaly": 0,
+          "related_party_clues": "暂未检出显性股权/高管关联",
+          "is_related_party": false,
+          "risk_level": "未发现近期或当前风险记录",
+          "risk_dual_verdict": "未发现近期或当前风险记录（当前及历史公开维度均未见异常或涉诉记录）",
+          "current_risk_flags": "当前/近12月无新增",
+          "historical_risk_flags": "无历史记录",
+          "current_risk_count": 0,
+          "current_risk_records": 0,
+          "current_high_count": 0,
+          "historical_risk_count": 0,
+          "historical_risk_records": 0,
+          "latest_current_date": "-",
+          "risk_flags": "在已查当前及历史记录中未发现高风险司法事项",
+          "has_risk_contagion": false,
+          "has_historical_only": false,
+          "severity": "正常参考",
+          "risk_dual": {
+            "cutoff_date": "2025-12-09",
+            "months": 12,
+            "verdict": "未发现近期或当前风险记录（当前及历史公开维度均未见异常或涉诉记录）",
+            "current_count": 0,
+            "historical_count": 0,
+            "current_items": [],
+            "historical_items": [],
+            "dimensions": {}
+          }
+        },
+        {
+          "name": "甘肃机电职业技术学院",
+          "role": "下游客户",
+          "legal_rep": "-",
+          "oper_status": "-",
+          "province": "-",
+          "found_time": "-",
+          "reg_capital": "-",
+          "industry": "-",
+          "classification": "-",
+          "is_anomaly": 0,
+          "related_party_clues": "暂未检出显性股权/高管关联",
+          "is_related_party": false,
+          "risk_level": "未发现近期或当前风险记录",
+          "risk_dual_verdict": "未发现近期或当前风险记录（当前及历史公开维度均未见异常或涉诉记录）",
+          "current_risk_flags": "当前/近12月无新增",
+          "historical_risk_flags": "无历史记录",
+          "current_risk_count": 0,
+          "current_risk_records": 0,
+          "current_high_count": 0,
+          "historical_risk_count": 0,
+          "historical_risk_records": 0,
+          "latest_current_date": "-",
+          "risk_flags": "在已查当前及历史记录中未发现高风险司法事项",
+          "has_risk_contagion": false,
+          "has_historical_only": false,
+          "severity": "正常参考",
+          "risk_dual": {
+            "cutoff_date": "2025-12-09",
+            "months": 12,
+            "verdict": "未发现近期或当前风险记录（当前及历史公开维度均未见异常或涉诉记录）",
+            "current_count": 0,
+            "historical_count": 0,
+            "current_items": [],
+            "historical_items": [],
+            "dimensions": {}
+          }
+        }
+      ],
+      "probe_errors": [],
+      "methodology": "基于清洗后客商明细核查 Top5 集中度、重复合作频次、客商同体循环交易预警与显式区域聚集；开启关联核查时同步核对核心客商的隐性关联关系与近期及历史司法记录。",
+      "synthesized_conclusions": [
+        {
+          "severity": "高关注",
+          "confidence": "高置信(多维交叉核对)",
+          "score": 86.0,
+          "layer": "客商隐性关联与当前/历史风险传导",
+          "headline": "穿透 10 家核心客商：检出隐性股权/高管关联 1 家、近12月/存续风险 4 家（其中高风险记录 2 家），另有 4 家仅存12月前历史记录",
+          "evidence": "首要核查客商：甘肃省镇原县职业中等专业学校（高风险关注｜被执行人(1)、裁判文书(1)）",
+          "action": "建议优先对存在当前高风险司法记录的客商落实履约担保或备选二供，对仅存历史记录客商按常规准入复核，对关联客商核查交易公允性。",
+          "summary_line": "【高关注｜高置信(多维交叉核对)】穿透 10 家核心客商：检出隐性股权/高管关联 1 家、近12月/存续风险 4 家（其中高风险记录 2 家），另有 4 家仅存12月前历史记录；建议优先对存在当前高风险司法记录的客商落实履约担保或备选二供，对仅存历史记录客商按常规准入复核，对关联客商核查交易公允性。",
+          "rank": 1
+        },
+        {
+          "severity": "中关注",
+          "confidence": "高置信(风险时效切分)",
+          "score": 63.4,
+          "layer": "目标企业自身司法风险时效分层",
+          "headline": "按切分点 2025-12-09 划分：当前存续/近12月涉诉动态 3 类，12个月前历史记录 4 类（中度关注（存在近12月一般涉诉/公告动态，需核验进展））",
+          "evidence": "近12月新增裁判文书 4 份（最新 2026-09-11）；近12月新增法院公告 10 条（最新 2026-10-12）",
+          "action": "建议聚焦近12个月新增诉讼进展与履约影响，历史已结或超期记录仅作背景参考。",
+          "summary_line": "【中关注｜高置信(风险时效切分)】按切分点 2025-12-09 划分：当前存续/近12月涉诉动态 3 类，12个月前历史记录 4 类（中度关注（存在近12月一般涉诉/公告动态，需核验进展））；建议聚焦近12个月新增诉讼进展与履约影响，历史已结或超期记录仅作背景参考。",
+          "rank": 2
+        },
+        {
+          "severity": "核心发现",
+          "confidence": "样本观察(样本21条)",
+          "score": 41.8,
+          "layer": "上下游客商集中度与高频合作",
+          "headline": "清洗后识别下游客户 13 家（Top5 占比 约 99.8%）、上游供应商 8 家（Top5 占比 约 81.2%），高频合作方 4 家",
+          "evidence": "显式地域聚集 Top 省：广东、甘肃、黑龙江",
+          "action": "建议围绕高频复购客商核查供应链议价权与单一客商依赖风险。",
+          "summary_line": "【核心发现｜样本观察(样本21条)】清洗后识别下游客户 13 家（Top5 占比 约 99.8%）、上游供应商 8 家（Top5 占比 约 81.2%），高频合作方 4 家；建议围绕高频复购客商核查供应链议价权与单一客商依赖风险。",
+          "rank": 3
+        }
+      ]
+    },
+    "scenario_mode": "enterprise"
+  },
+  "representative_records": [],
+  "insights": [
+    {
+      "feature": "[高关注] 客商隐性关联与当前/历史风险传导",
+      "evidence": "首要核查客商：甘肃省镇原县职业中等专业学校（高风险关注｜被执行人(1)、裁判文书(1)）（多维交叉核对）。",
+      "interpretation": "穿透 10 家核心客商：检出隐性股权/高管关联 1 家、近12月/存续风险 4 家（其中高风险记录 2 家），另有 4 家仅存12月前历史记录；建议优先对存在当前高风险司法记录的客商落实履约担保或备选二供，对仅存历史记录客商按常规准入复核，对关联客商核查交易公允性。"
+    },
+    {
+      "feature": "[中关注] 目标企业自身司法风险时效分层",
+      "evidence": "近12月新增裁判文书 4 份（最新 2026-09-11）；近12月新增法院公告 10 条（最新 2026-10-12）（风险时效切分）。",
+      "interpretation": "按切分点 2025-12-09 划分：当前存续/近12月涉诉动态 3 类，12个月前历史记录 4 类（中度关注（存在近12月一般涉诉/公告动态，需核验进展））；建议聚焦近12个月新增诉讼进展与履约影响，历史已结或超期记录仅作背景参考。"
+    },
+    {
+      "feature": "[核心发现] 上下游客商集中度与高频合作",
+      "evidence": "显式地域聚集 Top 省：广东、甘肃、黑龙江（样本观察(样本21条)）。",
+      "interpretation": "清洗后识别下游客户 13 家（Top5 占比 约 99.8%）、上游供应商 8 家（Top5 占比 约 81.2%），高频合作方 4 家；建议围绕高频复购客商核查供应链议价权与单一客商依赖风险。"
+    }
+  ],
+  "data_source": {
+    "mcp_server": "factory-channel-mcp-server",
+    "products": [
+      {
+        "name": "渠道分析",
+        "product_id": "66f3d8bf64bd2be52d68a0fe"
+      },
+      {
+        "name": "企业下游客户",
+        "product_id": "66bf124bf134a4c21b4fc2da"
+      },
+      {
+        "name": "企业上游供应商",
+        "product_id": "66bf124bf134a4c21b4fc2b8"
+      },
+      {
+        "name": "经营关系图谱",
+        "product_id": "66bf124bf134a4c21b4fc30b"
+      },
+      {
+        "name": "司法诉讼风险画像",
+        "product_id": "66bb1aa834d3cd3e43928163"
+      }
+    ],
+    "generated_at": "2026-12-09T00:21:20+08:00",
+    "dry_run": false,
+    "quality_report": {
+      "total_sections": 1,
+      "populated_sections": 1,
+      "empty_sections": 0,
+      "coverage_pct": 100,
+      "section_coverage_pct": 100,
+      "detail_coverage": [
+        {
+          "scope": "企业下游客户",
+          "fetched": 13,
+          "total": 13,
+          "pct": 100.0,
+          "status": "complete"
+        },
+        {
+          "scope": "企业上游供应商",
+          "fetched": 9,
+          "total": 9,
+          "pct": 100.0,
+          "status": "complete"
+        }
+      ],
+      "field_completeness": {
+        "basis": "摘要指标",
+        "filled": 5,
+        "slots": 5,
+        "pct": 100.0
+      },
+      "scope_note": "章节覆盖 1/1 · 2 项明细采集量与披露总量一致 · 摘要指标字段完整率约 100%（5/5）"
+    },
+    "source_status": {
+      "channel_analysis": "success",
+      "channel_search": "not_requested"
+    },
+    "mode": "enterprise",
+    "content_revision": {
+      "mode": "offline_source_preserving",
+      "source_sha256": null,
+      "original_generated_at": "2026-12-09T00:21:20+08:00",
+      "reviewed_at": "2026-12-09T00:21:20+08:00",
+      "scope": "撤销无依据的前/后分位；标签摘要化并保留原文；规范注册资本；标注名称/标签命中；未新增查询"
+    },
+    "pagination": {
+      "企业下游客户": {
+        "sample_size": null,
+        "page_size": 20,
+        "max_pages": 6,
+        "call_budget": 6,
+        "estimated_calls": 1,
+        "collection_mode": "coverage",
+        "upstream_total": 13,
+        "latest_total": 13,
+        "total_pages": 1,
+        "pages_fetched": 1,
+        "pages_succeeded": 1,
+        "rows_fetched": 13,
+        "rows_accepted": 13,
+        "rows_scanned": 13,
+        "sample_count": 13,
+        "remaining_rows": 0,
+        "unfetched_rows": 0,
+        "remaining_pages": 0,
+        "source_exhausted": true,
+        "stop_reason": "total_exhausted",
+        "failed_page": null,
+        "repeated_from_page": null
+      },
+      "企业上游供应商": {
+        "sample_size": null,
+        "page_size": 20,
+        "max_pages": 6,
+        "call_budget": 6,
+        "estimated_calls": 1,
+        "collection_mode": "coverage",
+        "upstream_total": 9,
+        "latest_total": 9,
+        "total_pages": 1,
+        "pages_fetched": 1,
+        "pages_succeeded": 1,
+        "rows_fetched": 9,
+        "rows_accepted": 9,
+        "rows_scanned": 9,
+        "sample_count": 9,
+        "remaining_rows": 0,
+        "unfetched_rows": 0,
+        "remaining_pages": 0,
+        "source_exhausted": true,
+        "stop_reason": "total_exhausted",
+        "failed_page": null,
+        "repeated_from_page": null
+      }
+    },
+    "data_hygiene": {
+      "raw_records": 22,
+      "dedup_removed": 1,
+      "clean_records": 21,
+      "anomaly_count": 1,
+      "anomalies": [
+        {
+          "dataset": "企业上游供应商明细",
+          "item": "86-755-89937043",
+          "issue": "客商名称疑似电话/纯数字噪声，已清洗剔除"
+        }
+      ],
+      "datasets": [
+        {
+          "dataset": "企业下游客户明细",
+          "raw_count": 13,
+          "dedup_removed": 0,
+          "clean_count": 13,
+          "anomaly_count": 0,
+          "anomalies": []
+        },
+        {
+          "dataset": "企业上游供应商明细",
+          "raw_count": 9,
+          "dedup_removed": 1,
+          "clean_count": 8,
+          "anomaly_count": 1,
+          "anomalies": [
+            {
+              "dataset": "企业上游供应商明细",
+              "item": "86-755-89937043",
+              "issue": "客商名称疑似电话/纯数字噪声，已清洗剔除"
+            }
+          ]
+        }
+      ],
+      "summary_text": "核查渠道/客商原始明细 22 条，清洗后有效 21 条；去重剔除 1 条；标注日期/金额/比例异常 1 处。"
+    },
+    "enabled_modules": {
+      "deep_probe_enabled": true,
+      "extended_enabled": true
+    },
+    "call_usage": {
+      "executed_requests": 5,
+      "reused_requests": 0,
+      "scope": "current_report_only"
+    },
+    "scenario_mode": "enterprise"
+  },
+  "risk_dual_track": {
+    "cutoff_date": "2025-12-09",
+    "months": 12,
+    "verdict": "中度关注（存在近12月一般涉诉/公告动态，需核验进展）",
+    "current_count": 3,
+    "historical_count": 4,
+    "current_items": [
+      {
+        "category": "裁判文书（近12月）",
+        "count": 4,
+        "latest_date": "2026-09-11",
+        "label": "近12月新增裁判文书 4 份（最新 2026-09-11）",
+        "severity": "medium"
+      },
+      {
+        "category": "法院公告（近12月）",
+        "count": 10,
+        "latest_date": "2026-10-12",
+        "label": "近12月新增法院公告 10 条（最新 2026-10-12）",
+        "severity": "medium"
+      },
+      {
+        "category": "开庭公告（近12月/当年）",
+        "count": 22,
+        "latest_date": "2026-12-31",
+        "label": "近12月/当年开庭公告 22 条，最新 2026-12-31（累计总披露 302 条）",
+        "severity": "medium"
+      }
+    ],
+    "historical_items": [
+      {
+        "category": "历史被执行人",
+        "count": 50,
+        "latest_date": "2016-02-03",
+        "label": "12个月前历史被执行 50 条（历史最新 2016-02-03）"
+      },
+      {
+        "category": "历史裁判文书",
+        "count": 46,
+        "latest_date": "2025-07-11",
+        "label": "12个月前历史裁判文书 46 份（历史最新 2025-07-11）"
+      },
+      {
+        "category": "历史法院公告",
+        "count": 30,
+        "latest_date": "2025-11-25",
+        "label": "12个月前历史法院公告 30 条"
+      },
+      {
+        "category": "历史开庭公告",
+        "count": 20,
+        "latest_date": "2025-10-13",
+        "label": "12个月前历史开庭公告 20 条"
+      }
+    ],
+    "dimensions": {
+      "enforcement": {
+        "total": 59,
+        "current": 0,
+        "historical": 50,
+        "latest_current": "",
+        "latest_historical": "2016-02-03"
+      },
+      "judgments": {
+        "total": 126,
+        "current": 4,
+        "historical": 46,
+        "latest_current": "2026-09-11",
+        "latest_historical": "2025-07-11"
+      },
+      "court_hearings": {
+        "total": 302,
+        "current": 22,
+        "historical": 20,
+        "latest_current": "2026-12-31",
+        "latest_historical": "2025-10-13"
+      }
+    }
+  },
+  "schema_version": "v3",
+  "deliverables": [
+    {
+      "kind": "graph_html",
+      "title": "供应链上下游关系交互图谱（HTML看板）",
+      "path": "供应链上下游关系交互图谱_比亚迪股份有限公司.html"
+    },
+    {
+      "kind": "docx",
+      "title": "供应链上下游与渠道分析专报（Word可编辑）",
+      "path": "供应链上下游与渠道分析专报_比亚迪股份有限公司.docx"
+    },
+    {
+      "kind": "data_json",
+      "title": "结构化分析数据包",
+      "path": "data.json"
+    }
+  ],
+  "data_insights": [
+    {
+      "topic": "渠道实力对照",
+      "evidence": "按名次和参评企业总数列示，注册资本排名为 433897 / 433988，营业收入排名为 359192 / 364126",
+      "conclusion": "两个排名的参照企业数不同，筛选渠道前应统一行业、地区和营收年份，再比较实际履约记录",
+      "tag": "核查重点",
+      "tone": "info",
+      "sentence": "按名次和参评企业总数列示，注册资本排名为 433897 / 433988，营业收入排名为 359192 / 364126。两个排名的参照企业数不同，筛选渠道前应统一行业、地区和营收年份，再比较实际履约记录。",
+      "index": "01",
+      "scope_note": "章节覆盖 1/1 · 2 项明细采集量与披露总量一致 · 摘要指标字段完整率约 100%（5/5）"
+    },
+    {
+      "topic": "客商隐性关联与当前/历史风险传导",
+      "tag": "风险警示",
+      "tone": "risk",
+      "evidence": "首要核查客商：甘肃省镇原县职业中等专业学校（高风险关注｜被执行人(1)、裁判文书(1)）（多维交叉核对）；穿透 10 家核心客商：检出隐性股权/高管关联 1 家、近12月/存续风险 4 家（其中高风险记录 2 家），另有 4 家仅存12月前历史记录。",
+      "conclusion": "建议优先对存在当前高风险司法记录的客商落实履约担保或备选二供，对仅存历史记录客商按常规准入复核，对关联客商核查交易公允性。",
+      "index": "02",
+      "sentence": "首要核查客商：甘肃省镇原县职业中等专业学校（高风险关注｜被执行人(1)、裁判文书(1)）（多维交叉核对）；穿透 10 家核心客商：检出隐性股权/高管关联 1 家、近12月/存续风险 4 家（其中高风险记录 2 家），另有 4 家仅存12月前历史记录。建议优先对存在当前高风险司法记录的客商落实履约担保或备选二供，对仅存历史记录客商按常规准入复核，对关联客商核查交易公允性。"
+    },
+    {
+      "topic": "目标企业自身司法风险时效分层",
+      "tag": "样本观察",
+      "tone": "info",
+      "evidence": "近12月新增裁判文书 4 份（最新 2026-09-11）；近12月新增法院公告 10 条（最新 2026-10-12）（风险时效切分）；按切分点 2025-12-09 划分：当前存续/近12月涉诉动态 3 类，12个月前历史记录 4 类（中度关注（存在近12月一般涉诉/公告动态，需核验进展））。",
+      "conclusion": "建议聚焦近12个月新增诉讼进展与履约影响，历史已结或超期记录仅作背景参考。",
+      "index": "03",
+      "sentence": "近12月新增裁判文书 4 份（最新 2026-09-11）；近12月新增法院公告 10 条（最新 2026-10-12）（风险时效切分）；按切分点 2025-12-09 划分：当前存续/近12月涉诉动态 3 类，12个月前历史记录 4 类（中度关注（存在近12月一般涉诉/公告动态，需核验进展））。建议聚焦近12个月新增诉讼进展与履约影响，历史已结或超期记录仅作背景参考。"
+    },
+    {
+      "topic": "上下游客商集中度与高频合作",
+      "tag": "样本观察",
+      "tone": "info",
+      "evidence": "清洗后识别下游客户 13 家（Top5 占比 约 99.8%）、上游供应商 8 家（Top5 占比 约 81.2%），高频合作方 4 家。",
+      "conclusion": "建议围绕高频复购客商核查供应链议价权与单一客商依赖风险。",
+      "index": "04",
+      "sentence": "清洗后识别下游客户 13 家（Top5 占比 约 99.8%）、上游供应商 8 家（Top5 占比 约 81.2%），高频合作方 4 家。建议围绕高频复购客商核查供应链议价权与单一客商依赖风险。"
+    }
+  ],
+  "decision_evidence": [
+    {
+      "topic": "渠道实力对照",
+      "evidence": "按名次和参评企业总数列示，注册资本排名为 433897 / 433988，营业收入排名为 359192 / 364126",
+      "conclusion": "两个排名的参照企业数不同，筛选渠道前应统一行业、地区和营收年份，再比较实际履约记录",
+      "tag": "核查重点",
+      "tone": "info",
+      "sentence": "按名次和参评企业总数列示，注册资本排名为 433897 / 433988，营业收入排名为 359192 / 364126。两个排名的参照企业数不同，筛选渠道前应统一行业、地区和营收年份，再比较实际履约记录。"
+    }
+  ]
+}

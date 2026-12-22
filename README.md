@@ -120,15 +120,28 @@ python3 factory-channel-skill/scripts/verify_gate.py factory-channel-skill/outpu
 | **供应链深度审计（`supply_audit`）** | `供应链深度审计与风控专报_*.docx`、`供应链深度审计与客商风控台账_*.xlsx`、`data.json` | Word 专报（含 2x 高清图表与双轨风控）+ 5 表 Excel 台账 + 结构化数据包 |
 | **渠道寻源与筛选（`search`）** | `渠道寻源与经销商尽调专报_*.docx`、`渠道寻源与经销商评分台账_*.xlsx`、`data.json` | Word 专报（含 2x 高清图表与准入短名单）+ 4 表 Excel 台账 + 结构化数据包 |
 
+### 快速查看示例交付物
+
+全部业务场景示例成品已整理在 [examples/README.md](examples/README.md)，点击下方链接可直接快速查看：
+
+| 示例场景 | 模式 | 快速查看 |
+| --- | --- | --- |
+| 深圳迈瑞生物医疗电子股份有限公司 供应链深度审计与客商风控报告 | `supply_audit` | [Word](examples/channel_audit_mindray/供应链深度审计与风控专报_深圳迈瑞生物医疗电子股份有限公司.docx) · [Excel](examples/channel_audit_mindray/供应链深度审计与客商风控台账_深圳迈瑞生物医疗电子股份有限公司.xlsx) · [JSON](examples/channel_audit_mindray/data.json) · [说明](examples/channel_audit_mindray/README.md) |
+| 比亚迪股份有限公司 企业规模同行基准报告 | `enterprise` | [HTML](examples/channel_byd/供应链上下游关系交互图谱_比亚迪股份有限公司.html) · [Word](examples/channel_byd/供应链上下游与渠道分析专报_比亚迪股份有限公司.docx) · [JSON](examples/channel_byd/data.json) · [说明](examples/channel_byd/README.md) |
+| 迈瑞 vs 联影 竞品供应链与渠道对标报告 | `compare` | [HTML](examples/channel_compare_mindray_uih/竞品供应链与渠道对标看板_迈瑞_vs_联影.html) · [Word](examples/channel_compare_mindray_uih/竞品供应链与渠道对标专报_迈瑞_vs_联影.docx) · [JSON](examples/channel_compare_mindray_uih/data.json) · [说明](examples/channel_compare_mindray_uih/README.md) |
+| 光伏逆变器 渠道寻源与经销商筛选报告 | `search` | [Word](examples/channel_search_pv_inverter/渠道寻源与经销商尽调专报_光伏逆变器.docx) · [Excel](examples/channel_search_pv_inverter/渠道寻源与经销商评分台账_光伏逆变器.xlsx) · [JSON](examples/channel_search_pv_inverter/data.json) · [说明](examples/channel_search_pv_inverter/README.md) |
+
 ## 目录结构与延伸阅读
 
 ```text
 factory-channel-skill/
 ├── README.md                      # 安装、配置与使用指南
+├── PRODUCT_README.md              # 面向业务用户的产品介绍与场景说明
 ├── SKILL.md                       # 智能体使用契约、场景路由与写作规范
 ├── requirements.txt               # 本 Skill 独立运行依赖
 ├── agents/openai.yaml             # 智能体元数据定义
 ├── assets/config.example.json     # 脱敏示例配置
+├── examples/                      # 业务场景示例交付物与说明（见 examples/README.md）
 ├── references/
 │   ├── deliverable-spec.md        # 交付物规范与数据口径
 │   └── mcp-tools-reference.md     # MCP 工具参考 — factory-channel-mcp-server
@@ -143,5 +156,7 @@ factory-channel-skill/
 ```
 
 - [使用流程、意图路由与执行契约（SKILL.md）](SKILL.md)
+- [产品介绍与业务场景说明（PRODUCT_README.md）](PRODUCT_README.md)
+- [业务场景示例交付物总览（examples/README.md）](examples/README.md)
 - [`factory-channel-skill` 交付物规范与数据口径](references/deliverable-spec.md)
 - [MCP 工具参考 — factory-channel-mcp-server](references/mcp-tools-reference.md)

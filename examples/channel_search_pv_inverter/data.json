@@ -1,0 +1,2375 @@
+{
+  "schema_version": "v3",
+  "report_type": "factory_channel_analysis",
+  "title": "光伏逆变器 渠道寻源与经销商筛选报告",
+  "banner": "渠道信息分析报告",
+  "subject": {
+    "enterprise": "光伏逆变器",
+    "matchKeyword": "光伏逆变器",
+    "match_raw": "光伏逆变器",
+    "search_keyword": "光伏逆变器",
+    "address": "",
+    "search_mode": true,
+    "mode": "search",
+    "resolved": true
+  },
+  "abstract": "本次多页采样清洗有效渠道 120 家（总池 2,325 家）。按企业名称地域前缀识别，头部聚集省市为 广东(70家)、浙江(8家)、上海(7家)、山东(6家)；成立 10 年以上老牌渠道占样本约 63.3%（76 家），注册资本 500 万及以上占约 55.0%（66 家）。对排名前 8 家候选商同步核查工商存续、同行规模与涉诉记录，评出「优先接洽」6 家、「备选复核」1 家、「暂缓接洽」1 家。首推「保定市大冉商贸有限公司」（推算评分 98 分，河北，2,000 万人民币，未发现近期或当前风险记录）。明细部分展示按分页范围获取的近期核心样本，具体覆盖条数与统计口径详见「口径与边界」。",
+  "summary": "本次多页采样清洗有效渠道 120 家（总池 2,325 家）。按企业名称地域前缀识别，头部聚集省市为 广东(70家)、浙江(8家)、上海(7家)、山东(6家)；成立 10 年以上老牌渠道占样本约 63.3%（76 家），注册资本 500 万及以上占约 55.0%（66 家）。对排名前 8 家候选商同步核查工商存续、同行规模与涉诉记录，评出「优先接洽」6 家、「备选复核」1 家、「暂缓接洽」1 家。首推「保定市大冉商贸有限公司」（推算评分 98 分，河北，2,000 万人民币，未发现近期或当前风险记录）。明细部分展示按分页范围获取的近期核心样本，具体覆盖条数与统计口径详见「口径与边界」。",
+  "executive_highlights": [
+    {
+      "tone": "navy",
+      "tag": "候选池总盘",
+      "title": "「光伏逆变器」全国公开渠道池 2,325 家",
+      "body": "本次多页采样清洗有效渠道 120 家（总池 2,325 家）。按企业名称地域前缀识别，头部聚集省市为 广东(70家)、浙江(8家)、上海(7家)、山东(6家)；成立 10 年以上老牌渠道占样本约 63.3%（76 家），注册资本 500 万及以上占约 55.0%（66 家）。"
+    },
+    {
+      "tone": "ok",
+      "tag": "寻源短名单",
+      "title": "Top 8 深度核查：6 家优先接洽",
+      "body": "对排名前 8 家候选商同步核查工商存续、同行规模与涉诉记录，评出「优先接洽」6 家、「备选复核」1 家、「暂缓接洽」1 家。首推「保定市大冉商贸有限公司」（推算评分 98 分，河北，2,000 万人民币，未发现近期或当前风险记录）。"
+    },
+    {
+      "tone": "warn",
+      "tag": "近期及历史风险排雷",
+      "title": "当前或近12个月有司法记录 1 家 · 仅有历史记录 2 家",
+      "body": "按当前存续/近12个月 vs 12个月前历史切分：5 家在已查范围内未发现司法记录，2 家仅存12月前历史记录，1 家存在当前存续/近12月新增风险（如「青岛艾芬特工贸有限公司」），建议暂缓授信或要求前置担保。"
+    },
+    {
+      "tone": "accent",
+      "tag": "品类生态特征",
+      "title": "主营标签共现 1611 类关联产品",
+      "body": "样本渠道高频共现主营产品包括：光伏逆变器、太阳能逆变器、逆变器、太阳能控制器、太阳能发电系统、变压器。建议优先筛选同时覆盖逆变器、控制器及系统集成能力的复合型渠道商，并在实地拜访时核验品牌授权与出货体量。"
+    }
+  ],
+  "executive_summary": [
+    "【候选池总盘】「光伏逆变器」全国公开渠道池 2,325 家：本次多页采样清洗有效渠道 120 家（总池 2,325 家）。按企业名称地域前缀识别，头部聚集省市为 广东(70家)、浙江(8家)、上海(7家)、山东(6家)；成立 10 年以上老牌渠道占样本约 63.3%（76 家），注册资本 500 万及以上占约 55.0%（66 家）。",
+    "【寻源短名单】Top 8 深度核查：6 家优先接洽：对排名前 8 家候选商同步核查工商存续、同行规模与涉诉记录，评出「优先接洽」6 家、「备选复核」1 家、「暂缓接洽」1 家。首推「保定市大冉商贸有限公司」（推算评分 98 分，河北，2,000 万人民币，未发现近期或当前风险记录）。",
+    "【近期及历史风险排雷】当前或近12个月有司法记录 1 家 · 仅有历史记录 2 家：按当前存续/近12个月 vs 12个月前历史切分：5 家在已查范围内未发现司法记录，2 家仅存12月前历史记录，1 家存在当前存续/近12月新增风险（如「青岛艾芬特工贸有限公司」），建议暂缓授信或要求前置担保。",
+    "【品类生态特征】主营标签共现 1611 类关联产品：样本渠道高频共现主营产品包括：光伏逆变器、太阳能逆变器、逆变器、太阳能控制器、太阳能发电系统、变压器。建议优先筛选同时覆盖逆变器、控制器及系统集成能力的复合型渠道商，并在实地拜访时核验品牌授权与出货体量。"
+  ],
+  "metrics": [
+    {
+      "label": "全国公开渠道池",
+      "value": "2,325 家",
+      "hint": "关键词「光伏逆变器」公开检索命中总量"
+    },
+    {
+      "label": "本次采样清洗渠道",
+      "value": "120 家",
+      "hint": "多页去重清洗后用于结构分析的样本规模"
+    },
+    {
+      "label": "深度核查候选商",
+      "value": "8 家",
+      "hint": "执行工商、同行规模与近期及历史司法记录核查"
+    },
+    {
+      "label": "优先接洽推荐",
+      "value": "6 家",
+      "hint": "初筛得分至少78分，未查得当前高风险记录或经营异常"
+    },
+    {
+      "label": "当前或近12个月有司法记录",
+      "value": "1 家",
+      "hint": "近12个月/存续期检出涉诉或被执行风险"
+    },
+    {
+      "label": "10年以上老牌占比",
+      "value": "约 63.3%",
+      "hint": "样本中成立满10年渠道 76 家"
+    }
+  ],
+  "caliber": {
+    "match_target": "光伏逆变器",
+    "match_type": "多页渠道寻源与 Top 候选经销商深度尽调",
+    "data_scope": "渠道寻源关键词「光伏逆变器」（全国范围），公开检索总池 2,325 家，本次分页采样并清洗有效渠道 120 家，对排名前 8 家候选渠道执行工商资质、规模同行基准与近期及历史司法记录核查。",
+    "reference_basis": "公开渠道与供应链企业名录、工商登记与经营异常标识、行业规模同行基准统计、公开法律诉讼与执行公告记录。",
+    "limit": "1. 地域统计口径：120家样本池地域分布基于企业名称地域前缀归类（含未标明地区），Top 8 深度核查名单已核对工商注册地址省市。 2. 主营契合与授权边界：关键词与主营产品标签命中反映公开披露字面覆盖，不直接证明持有特定品牌官方代理授权，商务签约前请核验授权书与出货业绩。 3. 按时间和有效状态区分当前、近12个月及历史司法记录。 4. 评分性质说明：经销商综合评分（0–100分）为基于公开工商、资本、年限、标签与当前风险清洁度的推算排序参考，签约前请结合现场验厂与账期及履约条件复核。渠道搜索：上游 total=2325，按单页 20 条预计 117 页，实际请求 6 页、取得 120 条，未纳入 2205 条；采集不完整，停止原因 max_pages。",
+    "products": [
+      "渠道搜索",
+      "企业工商基本信息",
+      "渠道分析",
+      "司法诉讼风险画像"
+    ]
+  },
+  "risk_dual_track": {
+    "cutoff_date": "2025-12-09",
+    "months": 12,
+    "verdict": "深度核查 8 家候选渠道：查得当前或近12个月司法记录 1 家，未查得当前或近期记录（含仅查得历史记录 2 家）共 7 家",
+    "current_count": 1,
+    "historical_count": 2,
+    "current_items": [
+      {
+        "category": "青岛艾芬特工贸有限公司",
+        "count": 3,
+        "severity": "high",
+        "label": "高风险关注：限制高消费(1)、法院公告(1)、开庭公告(1)（建议：暂缓接洽）"
+      }
+    ],
+    "historical_items": [
+      {
+        "category": "乐清市同迈贸易有限公司",
+        "count": 1,
+        "label": "当前清洁，仅存12月前历史记录：历史开庭公告(3)"
+      },
+      {
+        "category": "藤野贸易(广州)有限公司",
+        "count": 2,
+        "label": "当前清洁，仅存12月前历史记录：历史法院公告(1)、历史开庭公告(2)"
+      }
+    ]
+  },
+  "core_analysis": {
+    "scenario_mode": "search",
+    "sections": [
+      {
+        "key": "channel_sourcing",
+        "title": "渠道寻源与经销商筛选模型",
+        "kind": "custom"
+      }
+    ],
+    "channel_sourcing": {
+      "keyword": "光伏逆变器",
+      "address": "",
+      "upstream_total": 2325,
+      "sampled_count": 120,
+      "audited_count": 8,
+      "kpis": {
+        "upstream_total": 2325,
+        "sampled_count": 120,
+        "audited_count": 8,
+        "priority_count": 6,
+        "watch_count": 1,
+        "blocked_count": 1,
+        "current_risk_count": 1,
+        "historical_only_count": 2,
+        "clean_count": 5,
+        "veteran_10y_count": 76,
+        "veteran_10y_pct": 63.3,
+        "capital_500w_plus_count": 66,
+        "capital_500w_plus_pct": 55.0,
+        "name_hit_count": 0,
+        "tag_hit_count": 40
+      },
+      "province_distribution": [
+        {
+          "province": "广东",
+          "count": 70
+        },
+        {
+          "province": "浙江",
+          "count": 8
+        },
+        {
+          "province": "上海",
+          "count": 7
+        },
+        {
+          "province": "山东",
+          "count": 6
+        },
+        {
+          "province": "江苏",
+          "count": 4
+        },
+        {
+          "province": "河北",
+          "count": 3
+        },
+        {
+          "province": "天津",
+          "count": 3
+        },
+        {
+          "province": "北京",
+          "count": 2
+        },
+        {
+          "province": "陕西",
+          "count": 2
+        },
+        {
+          "province": "四川",
+          "count": 1
+        },
+        {
+          "province": "海南",
+          "count": 1
+        },
+        {
+          "province": "未标明地区",
+          "count": 9
+        }
+      ],
+      "capital_distribution": [
+        {
+          "bucket": "5000万及以上",
+          "count": 7
+        },
+        {
+          "bucket": "1000万–5000万",
+          "count": 28
+        },
+        {
+          "bucket": "500万–1000万",
+          "count": 31
+        },
+        {
+          "bucket": "100万–500万",
+          "count": 32
+        },
+        {
+          "bucket": "100万以下",
+          "count": 21
+        },
+        {
+          "bucket": "未披露",
+          "count": 1
+        }
+      ],
+      "age_distribution": [
+        {
+          "bucket": "10年以上",
+          "count": 76
+        },
+        {
+          "bucket": "5–10年",
+          "count": 43
+        },
+        {
+          "bucket": "3–5年",
+          "count": 1
+        }
+      ],
+      "top_product_tags": [
+        {
+          "tag": "光伏逆变器",
+          "count": 40
+        },
+        {
+          "tag": "太阳能逆变器",
+          "count": 15
+        },
+        {
+          "tag": "逆变器",
+          "count": 14
+        },
+        {
+          "tag": "太阳能控制器",
+          "count": 11
+        },
+        {
+          "tag": "太阳能发电系统",
+          "count": 10
+        },
+        {
+          "tag": "变压器",
+          "count": 7
+        },
+        {
+          "tag": "稳压器",
+          "count": 5
+        },
+        {
+          "tag": "车载逆变器",
+          "count": 5
+        },
+        {
+          "tag": "太阳能发电机",
+          "count": 5
+        },
+        {
+          "tag": "蓄电池",
+          "count": 5
+        },
+        {
+          "tag": "控制器",
+          "count": 5
+        },
+        {
+          "tag": "离网逆变器",
+          "count": 5
+        }
+      ],
+      "shortlist": [
+        {
+          "name": "保定市大冉商贸有限公司",
+          "province": "河北",
+          "city": "保定市",
+          "oper_status": "营业",
+          "found_time": "2013-12-10",
+          "age_years": 13.0,
+          "reg_capital": "2,000 万人民币",
+          "reg_capital_wan": 2000.0,
+          "legal_rep": "冉硕",
+          "classification": "销售型 / 生产型",
+          "industry": "文化、体育用品及器材批发",
+          "main_products": "太阳能电池组件、太阳能逆变器、并网太阳能系统、离网太阳能系统",
+          "peer_capital_scope": "-",
+          "peer_capital_rank": "-",
+          "peer_turnover_scope": "-",
+          "current_risk_flags": "当前/近12月无新增",
+          "historical_risk_flags": "无历史记录",
+          "current_high_count": 0,
+          "current_risk_count": 0,
+          "historical_risk_count": 0,
+          "risk_verdict": "未发现近期或当前风险记录",
+          "score": 98,
+          "tier": "优先接洽",
+          "reason_summary": "注册资本较厚(约2,000万)；经营超13年；主营高度契合(4项相关产品)"
+        },
+        {
+          "name": "乐清市同迈贸易有限公司",
+          "province": "浙江",
+          "city": "温州市",
+          "oper_status": "营业",
+          "found_time": "2014-01-02",
+          "age_years": 12.9,
+          "reg_capital": "100 万人民币",
+          "reg_capital_wan": 100.0,
+          "legal_rep": "王雄标",
+          "classification": "销售型 / 生产型",
+          "industry": "机械设备、五金产品及电子产品批发",
+          "main_products": "变压器、稳压器、调压器、逆变器、高压互感器、高压真空断路器",
+          "peer_capital_scope": "100-500",
+          "peer_capital_rank": "170096 / 433988",
+          "peer_turnover_scope": "50-100",
+          "current_risk_flags": "当前/近12月无新增",
+          "historical_risk_flags": "历史开庭公告(3)",
+          "current_high_count": 0,
+          "current_risk_count": 0,
+          "historical_risk_count": 1,
+          "risk_verdict": "当前清洁·仅存历史",
+          "score": 86,
+          "tier": "优先接洽",
+          "reason_summary": "经营超12年；仅查得12个月前的记录"
+        },
+        {
+          "name": "佛山市数率电子商务有限公司",
+          "province": "广东",
+          "city": "佛山市",
+          "oper_status": "营业",
+          "found_time": "2020-08-21",
+          "age_years": 6.3,
+          "reg_capital": "5 万人民币",
+          "reg_capital_wan": 5.0,
+          "legal_rep": "何嘉强",
+          "classification": "销售型 / 生产型",
+          "industry": "货摊、无店铺及其他零售业",
+          "main_products": "太阳能控制器、太阳能逆变器、电源适变器",
+          "peer_capital_scope": "50-100",
+          "peer_capital_rank": "108167 / 433988",
+          "peer_turnover_scope": "10-50",
+          "current_risk_flags": "当前/近12月无新增",
+          "historical_risk_flags": "无历史记录",
+          "current_high_count": 0,
+          "current_risk_count": 0,
+          "historical_risk_count": 0,
+          "risk_verdict": "未发现近期或当前风险记录",
+          "score": 84,
+          "tier": "优先接洽",
+          "reason_summary": "主营高度契合(2项相关产品)；在已查范围内未发现司法记录"
+        },
+        {
+          "name": "济南上品汇电子商务有限公司",
+          "province": "山东",
+          "city": "济南市",
+          "oper_status": "营业",
+          "found_time": "2017-10-18",
+          "age_years": 9.1,
+          "reg_capital": "10 万",
+          "reg_capital_wan": 10.0,
+          "legal_rep": "郑祥辉",
+          "classification": "销售型 / 生产型",
+          "industry": "机械设备、五金产品及电子产品批发",
+          "main_products": "Inverter、Lithium iron phosphate cell、Power Supply、charger、lithium battery、充电器",
+          "peer_capital_scope": "10-50",
+          "peer_capital_rank": "93842 / 433988",
+          "peer_turnover_scope": "10-50",
+          "current_risk_flags": "当前/近12月无新增",
+          "historical_risk_flags": "无历史记录",
+          "current_high_count": 0,
+          "current_risk_count": 0,
+          "historical_risk_count": 0,
+          "risk_verdict": "未发现近期或当前风险记录",
+          "score": 82,
+          "tier": "优先接洽",
+          "reason_summary": "在已查范围内未发现司法记录"
+        },
+        {
+          "name": "上海豪讯贸易发展有限公司",
+          "province": "上海",
+          "city": "上海市",
+          "oper_status": "营业",
+          "found_time": "1997-12-17",
+          "age_years": 29.0,
+          "reg_capital": "200 万人民币",
+          "reg_capital_wan": 200.0,
+          "legal_rep": "蔡文忠",
+          "classification": "销售型 / 生产型",
+          "industry": "机械设备、五金产品及电子产品批发",
+          "main_products": "Panduit产品、固定座、线槽、线缆扎带",
+          "peer_capital_scope": "1000-5000",
+          "peer_capital_rank": "399030 / 433988",
+          "peer_turnover_scope": "5000+",
+          "current_risk_flags": "当前/近12月无新增",
+          "historical_risk_flags": "无历史记录",
+          "current_high_count": 0,
+          "current_risk_count": 0,
+          "historical_risk_count": 0,
+          "risk_verdict": "未发现近期或当前风险记录",
+          "score": 78,
+          "tier": "优先接洽",
+          "reason_summary": "经营超29年；在已查范围内未发现司法记录"
+        },
+        {
+          "name": "众邦企业(天津)国际贸易有限公司",
+          "province": "天津",
+          "city": "天津市",
+          "oper_status": "营业",
+          "found_time": "2000-04-27",
+          "age_years": 26.6,
+          "reg_capital": "20 万美元",
+          "reg_capital_wan": 142.0,
+          "legal_rep": "沈宛",
+          "classification": "销售型 / 生产型",
+          "industry": "其他批发业",
+          "main_products": "光学薄膜测厚仪、进口欧洲显微镜、进口欧洲牛奶分析仪、进口欧洲食品检测仪、进口高端光谱仪",
+          "peer_capital_scope": "100-500",
+          "peer_capital_rank": "1191 / 2521",
+          "peer_turnover_scope": "500-1000",
+          "current_risk_flags": "当前/近12月无新增",
+          "historical_risk_flags": "无历史记录",
+          "current_high_count": 0,
+          "current_risk_count": 0,
+          "historical_risk_count": 0,
+          "risk_verdict": "未发现近期或当前风险记录",
+          "score": 78,
+          "tier": "优先接洽",
+          "reason_summary": "经营超26年；在已查范围内未发现司法记录"
+        },
+        {
+          "name": "藤野贸易(广州)有限公司",
+          "province": "广东",
+          "city": "广州市",
+          "oper_status": "营业",
+          "found_time": "2018-04-17",
+          "age_years": 8.6,
+          "reg_capital": "660 万人民币",
+          "reg_capital_wan": 660.0,
+          "legal_rep": "张石平",
+          "classification": "销售型",
+          "industry": "其他批发业",
+          "main_products": "FA自动化产品、工具产品、机械设备产品、材料产品、精密仪器产品",
+          "peer_capital_scope": "500-1000",
+          "peer_capital_rank": "48125 / 59930",
+          "peer_turnover_scope": "500-1000",
+          "current_risk_flags": "当前/近12月无新增",
+          "historical_risk_flags": "历史法院公告(1)、历史开庭公告(2)",
+          "current_high_count": 0,
+          "current_risk_count": 0,
+          "historical_risk_count": 2,
+          "risk_verdict": "当前清洁·仅存历史",
+          "score": 76,
+          "tier": "备选复核",
+          "reason_summary": "仅查得12个月前的记录"
+        },
+        {
+          "name": "青岛艾芬特工贸有限公司",
+          "province": "山东",
+          "city": "青岛市",
+          "oper_status": "营业",
+          "found_time": "2007-04-28",
+          "age_years": 19.6,
+          "reg_capital": "200 万",
+          "reg_capital_wan": 200.0,
+          "legal_rep": "吴书凤",
+          "classification": "销售型 / 生产型",
+          "industry": "货摊、无店铺及其他零售业",
+          "main_products": "农业轮胎、叉车轮胎、实心轮胎、履带、工业轮胎、工程轮胎",
+          "peer_capital_scope": "100-500",
+          "peer_capital_rank": "474457 / 710015",
+          "peer_turnover_scope": "500-1000",
+          "current_risk_flags": "限制高消费(1)、法院公告(1)、开庭公告(1)",
+          "historical_risk_flags": "历史被执行人(3)、历史裁判文书(4)、历史法院公告(1)、历史开庭公告(2)",
+          "current_high_count": 1,
+          "current_risk_count": 3,
+          "historical_risk_count": 4,
+          "risk_verdict": "高风险关注",
+          "score": 50,
+          "tier": "风险缓行",
+          "reason_summary": "经营超19年；查得当前高风险司法记录"
+        }
+      ],
+      "pool_records": [
+        {
+          "name": "保定市大冉商贸有限公司",
+          "inferred_province": "河北",
+          "found_time": "2013-12-10",
+          "age_bucket": "10年以上",
+          "reg_capital": "2,000 万人民币",
+          "reg_capital_wan": 2000.0,
+          "capital_bucket": "1000万–5000万",
+          "main_products": "太阳能电池组件、太阳能逆变器、并网太阳能系统、离网太阳能系统",
+          "product_count": 4
+        },
+        {
+          "name": "乐清市同迈贸易有限公司",
+          "inferred_province": "浙江",
+          "found_time": "2014-01-02",
+          "age_bucket": "10年以上",
+          "reg_capital": "100 万人民币",
+          "reg_capital_wan": 100.0,
+          "capital_bucket": "100万–500万",
+          "main_products": "变压器、稳压器、调压器、逆变器、高压互感器、高压真空断路器",
+          "product_count": 8
+        },
+        {
+          "name": "藤野贸易(广州)有限公司",
+          "inferred_province": "广东",
+          "found_time": "2018-04-17",
+          "age_bucket": "5–10年",
+          "reg_capital": "660 万人民币",
+          "reg_capital_wan": 660.0,
+          "capital_bucket": "500万–1000万",
+          "main_products": "FA自动化产品、工具产品、机械设备产品、材料产品、精密仪器产品",
+          "product_count": 5
+        },
+        {
+          "name": "佛山市数率电子商务有限公司",
+          "inferred_province": "广东",
+          "found_time": "2020-08-21",
+          "age_bucket": "5–10年",
+          "reg_capital": "5 万人民币",
+          "reg_capital_wan": 5.0,
+          "capital_bucket": "100万以下",
+          "main_products": "太阳能控制器、太阳能逆变器、电源适变器",
+          "product_count": 3
+        },
+        {
+          "name": "众邦企业(天津)国际贸易有限公司",
+          "inferred_province": "天津",
+          "found_time": "2000-04-27",
+          "age_bucket": "10年以上",
+          "reg_capital": "20 万美元",
+          "reg_capital_wan": 142.0,
+          "capital_bucket": "100万–500万",
+          "main_products": "光学薄膜测厚仪、进口欧洲显微镜、进口欧洲牛奶分析仪、进口欧洲食品检测仪、进口高端光谱仪",
+          "product_count": 5
+        },
+        {
+          "name": "青岛艾芬特工贸有限公司",
+          "inferred_province": "山东",
+          "found_time": "2007-04-28",
+          "age_bucket": "10年以上",
+          "reg_capital": "200 万",
+          "reg_capital_wan": 200.0,
+          "capital_bucket": "100万–500万",
+          "main_products": "农业轮胎、叉车轮胎、实心轮胎、履带、工业轮胎、工程轮胎",
+          "product_count": 10
+        },
+        {
+          "name": "上海豪讯贸易发展有限公司",
+          "inferred_province": "上海",
+          "found_time": "1997-12-17",
+          "age_bucket": "10年以上",
+          "reg_capital": "200 万人民币",
+          "reg_capital_wan": 200.0,
+          "capital_bucket": "100万–500万",
+          "main_products": "Panduit产品、固定座、线槽、线缆扎带",
+          "product_count": 4
+        },
+        {
+          "name": "济南上品汇电子商务有限公司",
+          "inferred_province": "山东",
+          "found_time": "2017-10-18",
+          "age_bucket": "5–10年",
+          "reg_capital": "10 万",
+          "reg_capital_wan": 10.0,
+          "capital_bucket": "100万以下",
+          "main_products": "Inverter、Lithium iron phosphate cell、Power Supply、charger、lithium battery、充电器",
+          "product_count": 13
+        },
+        {
+          "name": "深圳市深智通商贸进出口有限公司",
+          "inferred_province": "广东",
+          "found_time": "2007-10-24",
+          "age_bucket": "10年以上",
+          "reg_capital": "50 万人民币",
+          "reg_capital_wan": 50.0,
+          "capital_bucket": "100万以下",
+          "main_products": "交通设施、停车场管理系统、太阳能逆变器、家用逆变器、挡车器、智能道闸",
+          "product_count": 8
+        },
+        {
+          "name": "上海沃中国际贸易有限公司",
+          "inferred_province": "上海",
+          "found_time": "2003-10-21",
+          "age_bucket": "10年以上",
+          "reg_capital": "1,100 万人民币",
+          "reg_capital_wan": 1100.0,
+          "capital_bucket": "1000万–5000万",
+          "main_products": "Charging Plie、Energy Storage System、PV and solar system、Solar power cable、solar energy support",
+          "product_count": 5
+        },
+        {
+          "name": "上海汉升电源系统有限公司",
+          "inferred_province": "上海",
+          "found_time": "2012-03-26",
+          "age_bucket": "10年以上",
+          "reg_capital": "1,214.29 万人民币",
+          "reg_capital_wan": 1214.29,
+          "capital_bucket": "1000万–5000万",
+          "main_products": "400Hz中频电源、DC-DC双向直流电源、MPPT控制器、PLC防孤岛负载、PV模拟电源、PWM控制器",
+          "product_count": 54
+        },
+        {
+          "name": "宜春市晨曦工贸有限公司",
+          "inferred_province": "未标明地区",
+          "found_time": "2021-08-13",
+          "age_bucket": "5–10年",
+          "reg_capital": "50 万人民币",
+          "reg_capital_wan": 50.0,
+          "capital_bucket": "100万以下",
+          "main_products": "户外电源、移动电源",
+          "product_count": 2
+        },
+        {
+          "name": "深圳市金宇辉进出口贸易有限公司",
+          "inferred_province": "广东",
+          "found_time": "2009-06-24",
+          "age_bucket": "10年以上",
+          "reg_capital": "50 万人民币",
+          "reg_capital_wan": 50.0,
+          "capital_bucket": "100万以下",
+          "main_products": "商检报关、国际空运、快递、物流服务、货代、进出口代理",
+          "product_count": 6
+        },
+        {
+          "name": "广州市金洪发电子贸易有限公司",
+          "inferred_province": "广东",
+          "found_time": "2000-11-02",
+          "age_bucket": "10年以上",
+          "reg_capital": "50 万人民币",
+          "reg_capital_wan": 50.0,
+          "capital_bucket": "100万以下",
+          "main_products": "Air Conditioner Parts、Car Amplifiers、Car Inverter、Car Monitor、Car Player、DC to DC Converter",
+          "product_count": 16
+        },
+        {
+          "name": "广州衍生工贸有限公司",
+          "inferred_province": "广东",
+          "found_time": "2020-06-09",
+          "age_bucket": "5–10年",
+          "reg_capital": "2 万人民币",
+          "reg_capital_wan": 2.0,
+          "capital_bucket": "100万以下",
+          "main_products": "太阳能控制器、电压转换器、电瓶充电器、逆变器",
+          "product_count": 4
+        },
+        {
+          "name": "广州科士达能源科技有限公司",
+          "inferred_province": "广东",
+          "found_time": "2007-02-05",
+          "age_bucket": "10年以上",
+          "reg_capital": "1,008 万人民币",
+          "reg_capital_wan": 1008.0,
+          "capital_bucket": "1000万–5000万",
+          "main_products": "UPS、交流充电产品、储能、光伏逆变器、动力环境监控、太阳能发电机",
+          "product_count": 19
+        },
+        {
+          "name": "广州佳研华贸易有限公司",
+          "inferred_province": "广东",
+          "found_time": "2013-03-07",
+          "age_bucket": "10年以上",
+          "reg_capital": "100 万人民币",
+          "reg_capital_wan": 100.0,
+          "capital_bucket": "100万–500万",
+          "main_products": "微型断路器、连接器",
+          "product_count": 2
+        },
+        {
+          "name": "广州亿君贸易有限公司",
+          "inferred_province": "广东",
+          "found_time": "2019-04-23",
+          "age_bucket": "5–10年",
+          "reg_capital": "500 万人民币",
+          "reg_capital_wan": 500.0,
+          "capital_bucket": "500万–1000万",
+          "main_products": "互联网商品、建材、皮革、防雷设备、温室资材、制品",
+          "product_count": 50
+        },
+        {
+          "name": "颍上卓越电子商务有限公司",
+          "inferred_province": "未标明地区",
+          "found_time": "2014-09-05",
+          "age_bucket": "10年以上",
+          "reg_capital": "1 万人民币",
+          "reg_capital_wan": 1.0,
+          "capital_bucket": "100万以下",
+          "main_products": "电动装订机、柴油发电机组、平面抛光机、液压总成、训练器材、无人自动售货机",
+          "product_count": 354
+        },
+        {
+          "name": "苏州欧姆尼克新能源科技有限公司",
+          "inferred_province": "江苏",
+          "found_time": "2010-12-22",
+          "age_bucket": "10年以上",
+          "reg_capital": "1,832.15 万人民币",
+          "reg_capital_wan": 1832.15,
+          "capital_bucket": "1000万–5000万",
+          "main_products": "光伏逆变器、太阳能逆变器、微型逆变器、逆变器、逆变器监控",
+          "product_count": 5
+        },
+        {
+          "name": "深圳市宝星电源有限公司",
+          "inferred_province": "广东",
+          "found_time": "2008-05-19",
+          "age_bucket": "10年以上",
+          "reg_capital": "100 万人民币",
+          "reg_capital_wan": 100.0,
+          "capital_bucket": "100万–500万",
+          "main_products": "eps应急电源、eps电源、ups、ups不间断电源、ups应急电源、ups电源",
+          "product_count": 30
+        },
+        {
+          "name": "广州泉城贸易有限公司",
+          "inferred_province": "广东",
+          "found_time": "2019-12-19",
+          "age_bucket": "5–10年",
+          "reg_capital": "100 万人民币",
+          "reg_capital_wan": 100.0,
+          "capital_bucket": "100万–500万",
+          "main_products": "互联网商品、干线放大器、充电桩、包装材料、其配件、飞机座椅",
+          "product_count": 45
+        },
+        {
+          "name": "深圳科士达科技股份有限公司",
+          "inferred_province": "广东",
+          "found_time": "1993-03-17",
+          "age_bucket": "10年以上",
+          "reg_capital": "58,222.51 万元",
+          "reg_capital_wan": 58222.51,
+          "capital_bucket": "5000万及以上",
+          "main_products": "UPS不间断电源、光伏逆变器、免维护铅酸蓄电池、太阳能逆变器、精密空调、精密配电",
+          "product_count": 9
+        },
+        {
+          "name": "深圳市爱庞德新能源科技有限公司",
+          "inferred_province": "广东",
+          "found_time": "2011-09-16",
+          "age_bucket": "10年以上",
+          "reg_capital": "1,000 万人民币",
+          "reg_capital_wan": 1000.0,
+          "capital_bucket": "1000万–5000万",
+          "main_products": "MPPT太阳能控制器、不间断UPS电源、光伏逆变器、大功率逆变器、太阳能发电系统、太阳能路灯控制器",
+          "product_count": 10
+        },
+        {
+          "name": "深圳市金鹏辉科技有限公司",
+          "inferred_province": "广东",
+          "found_time": "2011-05-04",
+          "age_bucket": "10年以上",
+          "reg_capital": "1,000 万人民币",
+          "reg_capital_wan": 1000.0,
+          "capital_bucket": "1000万–5000万",
+          "main_products": "丰宾电容、丰宾电解电容、固态电容、固态电解电容、康富松电解电容、牛角电容",
+          "product_count": 15
+        },
+        {
+          "name": "深圳市一元科技股份有限公司",
+          "inferred_province": "广东",
+          "found_time": "2012-05-24",
+          "age_bucket": "10年以上",
+          "reg_capital": "588 万人民币",
+          "reg_capital_wan": 588.0,
+          "capital_bucket": "500万–1000万",
+          "main_products": "不间断电源、光伏逆变器、变压器、应急电源、逆变电源",
+          "product_count": 5
+        },
+        {
+          "name": "广州歌德电气有限公司",
+          "inferred_province": "广东",
+          "found_time": "2017-04-12",
+          "age_bucket": "5–10年",
+          "reg_capital": "100 万人民币",
+          "reg_capital_wan": 100.0,
+          "capital_bucket": "100万–500万",
+          "main_products": "ATSE、VS1真空断路器、交流接触器、光伏逆变器、双电源、塑壳断路器",
+          "product_count": 25
+        },
+        {
+          "name": "深圳市乐买宜电子有限公司",
+          "inferred_province": "广东",
+          "found_time": "2009-09-16",
+          "age_bucket": "10年以上",
+          "reg_capital": "500 万人民币",
+          "reg_capital_wan": 500.0,
+          "capital_bucket": "500万–1000万",
+          "main_products": "LCR测量仪、LCR电桥、ROHS检测仪器、万用表、亮度计、光伏PV模拟源",
+          "product_count": 34
+        },
+        {
+          "name": "温州鹏港电气有限公司",
+          "inferred_province": "浙江",
+          "found_time": "2014-09-18",
+          "age_bucket": "10年以上",
+          "reg_capital": "100 万人民币",
+          "reg_capital_wan": 100.0,
+          "capital_bucket": "100万–500万",
+          "main_products": "修正波逆变器、充电器、充电逆变一体机、光伏逆变器、太阳能控制器、太阳能系统",
+          "product_count": 15
+        },
+        {
+          "name": "广州铭芃电子科技有限公司",
+          "inferred_province": "广东",
+          "found_time": "2015-02-02",
+          "age_bucket": "10年以上",
+          "reg_capital": "1,000 万人民币",
+          "reg_capital_wan": 1000.0,
+          "capital_bucket": "1000万–5000万",
+          "main_products": "冷压端子、电力电缆、电源线",
+          "product_count": 3
+        },
+        {
+          "name": "四川省金铭汇鑫国际贸易有限公司",
+          "inferred_province": "四川",
+          "found_time": "2017-07-14",
+          "age_bucket": "5–10年",
+          "reg_capital": "1,000 万人民币",
+          "reg_capital_wan": 1000.0,
+          "capital_bucket": "1000万–5000万",
+          "main_products": "Solar Panel、Solar Panels、Solar Photovoltaic System",
+          "product_count": 3
+        },
+        {
+          "name": "酒泉金宝博商贸有限公司",
+          "inferred_province": "未标明地区",
+          "found_time": "2019-02-26",
+          "age_bucket": "5–10年",
+          "reg_capital": "500 万人民币",
+          "reg_capital_wan": 500.0,
+          "capital_bucket": "500万–1000万",
+          "main_products": "五金交电、光伏逆变器、办公家具、办公用品、劳保用品、化工产品",
+          "product_count": 30
+        },
+        {
+          "name": "永嘉三青国际贸易有限公司",
+          "inferred_province": "未标明地区",
+          "found_time": "2017-06-16",
+          "age_bucket": "5–10年",
+          "reg_capital": "1,000 万人民币",
+          "reg_capital_wan": 1000.0,
+          "capital_bucket": "1000万–5000万",
+          "main_products": "智能电器、光伏支架、交直流柜、光伏电站设计、光伏逆变器、汇流箱",
+          "product_count": 6
+        },
+        {
+          "name": "海南自贸区汇鼎晟国际贸易有限公司",
+          "inferred_province": "海南",
+          "found_time": "2018-09-28",
+          "age_bucket": "5–10年",
+          "reg_capital": "3,000 万人民币",
+          "reg_capital_wan": 3000.0,
+          "capital_bucket": "1000万–5000万",
+          "main_products": "摩托车、智能家居、汽车零配件、电子元器件、光伏逆变器、摩托车零配件",
+          "product_count": 6
+        },
+        {
+          "name": "广州张兴纪贸易有限公司",
+          "inferred_province": "广东",
+          "found_time": "2018-10-23",
+          "age_bucket": "5–10年",
+          "reg_capital": "80 万人民币",
+          "reg_capital_wan": 80.0,
+          "capital_bucket": "100万以下",
+          "main_products": "互联网商品、人造首饰、包装材料、消防设备、光伏逆变器、装饰物品",
+          "product_count": 29
+        },
+        {
+          "name": "雄县卓扬商贸有限公司",
+          "inferred_province": "未标明地区",
+          "found_time": "2019-01-17",
+          "age_bucket": "5–10年",
+          "reg_capital": "30 万人民币",
+          "reg_capital_wan": 30.0,
+          "capital_bucket": "100万以下",
+          "main_products": "五金包装、化妆品袋、干果袋、服装袋、真空袋、自立拉链袋",
+          "product_count": 8
+        },
+        {
+          "name": "义乌市臻臻日善电子商务有限公司",
+          "inferred_province": "浙江",
+          "found_time": "2022-03-28",
+          "age_bucket": "3–5年",
+          "reg_capital": "500 万人民币",
+          "reg_capital_wan": 500.0,
+          "capital_bucket": "500万–1000万",
+          "main_products": "太阳能产品、手机、智能手表、耳机、蓝牙音箱",
+          "product_count": 5
+        },
+        {
+          "name": "广州金烈媖电子贸易有限公司越秀区分公司",
+          "inferred_province": "广东",
+          "found_time": "2017-02-03",
+          "age_bucket": "5–10年",
+          "reg_capital": "-",
+          "reg_capital_wan": null,
+          "capital_bucket": "未披露",
+          "main_products": "电工工具",
+          "product_count": 1
+        },
+        {
+          "name": "深圳市钰龙科技有限公司",
+          "inferred_province": "广东",
+          "found_time": "2010-11-08",
+          "age_bucket": "10年以上",
+          "reg_capital": "100 万人民币",
+          "reg_capital_wan": 100.0,
+          "capital_bucket": "100万–500万",
+          "main_products": "ups逆变器、三相UPS逆变电源、三相逆变器、交流逆变器、光伏逆变器、大型充电机",
+          "product_count": 16
+        },
+        {
+          "name": "北京同创互达科技有限公司",
+          "inferred_province": "北京",
+          "found_time": "2007-11-05",
+          "age_bucket": "10年以上",
+          "reg_capital": "100 万人民币",
+          "reg_capital_wan": 100.0,
+          "capital_bucket": "100万–500万",
+          "main_products": "IGBT、UPS电源、光伏系统、光伏逆变器、光伏逆变器电源、电子电力",
+          "product_count": 8
+        },
+        {
+          "name": "洛阳小方块进出口贸易有限公司",
+          "inferred_province": "河南",
+          "found_time": "2014-03-21",
+          "age_bucket": "10年以上",
+          "reg_capital": "100 万人民币",
+          "reg_capital_wan": 100.0,
+          "capital_bucket": "100万–500万",
+          "main_products": "Advertising machine、Humidifier、charging kiosk、charging locker、facial recognition access control system、phone charging kiosk",
+          "product_count": 12
+        },
+        {
+          "name": "广东昇阳太阳能科技有限公司",
+          "inferred_province": "广东",
+          "found_time": "2017-07-24",
+          "age_bucket": "5–10年",
+          "reg_capital": "1,000 万人民币",
+          "reg_capital_wan": 1000.0,
+          "capital_bucket": "1000万–5000万",
+          "main_products": "solar controller、solar inverter、solar panel、solar street ligh、solar system、一体化太阳能路灯",
+          "product_count": 23
+        },
+        {
+          "name": "广州福摩斯新能源科技有限公司",
+          "inferred_province": "广东",
+          "found_time": "2017-10-16",
+          "age_bucket": "5–10年",
+          "reg_capital": "200 万人民币",
+          "reg_capital_wan": 200.0,
+          "capital_bucket": "100万–500万",
+          "main_products": "Auto Diagnostic Tools、Car air compressor、Car battery charger、Jump starter、Portable power station、太阳能控制器",
+          "product_count": 10
+        },
+        {
+          "name": "北京利源德弘商贸有限公司",
+          "inferred_province": "北京",
+          "found_time": "2004-03-19",
+          "age_bucket": "10年以上",
+          "reg_capital": "100 万人民币",
+          "reg_capital_wan": 100.0,
+          "capital_bucket": "100万–500万",
+          "main_products": "EPS电源、UPS电源、交流净化稳压电源、变频电源、应急电源、开关电源",
+          "product_count": 9
+        },
+        {
+          "name": "宁波启鑫国际贸易有限公司",
+          "inferred_province": "浙江",
+          "found_time": "2018-11-07",
+          "age_bucket": "5–10年",
+          "reg_capital": "1,000 万人民币",
+          "reg_capital_wan": 1000.0,
+          "capital_bucket": "1000万–5000万",
+          "main_products": "Solar MC4 Connectors and Cables、Solar Panel、Solar Structures、Solar System",
+          "product_count": 4
+        },
+        {
+          "name": "友定贸易(上海)有限公司",
+          "inferred_province": "上海",
+          "found_time": "2020-08-10",
+          "age_bucket": "5–10年",
+          "reg_capital": "50 万人民币",
+          "reg_capital_wan": 50.0,
+          "capital_bucket": "100万以下",
+          "main_products": "压力传感器、变压器、喷嘴、温度传感器、热交换器、编码器",
+          "product_count": 6
+        },
+        {
+          "name": "济南金辉大地商贸有限公司",
+          "inferred_province": "山东",
+          "found_time": "2004-05-21",
+          "age_bucket": "10年以上",
+          "reg_capital": "50 万",
+          "reg_capital_wan": 50.0,
+          "capital_bucket": "100万以下",
+          "main_products": "Customized packaging、Glass products、Lotion pump、Plastic Package Products、Plastic products、Salt and Pepper Grinder",
+          "product_count": 8
+        },
+        {
+          "name": "安徽颐和新能源科技股份有限公司",
+          "inferred_province": "安徽",
+          "found_time": "2007-12-20",
+          "age_bucket": "10年以上",
+          "reg_capital": "7,689 万人民币",
+          "reg_capital_wan": 7689.0,
+          "capital_bucket": "5000万及以上",
+          "main_products": "光伏并网逆变器、光伏逆变器、变压器、各型号逆变器、天阳能路灯、太阳能广告灯箱",
+          "product_count": 18
+        },
+        {
+          "name": "广州美连电缆贸易有限公司",
+          "inferred_province": "广东",
+          "found_time": "2017-05-23",
+          "age_bucket": "5–10年",
+          "reg_capital": "100 万人民币",
+          "reg_capital_wan": 100.0,
+          "capital_bucket": "100万–500万",
+          "main_products": "-",
+          "product_count": 0
+        },
+        {
+          "name": "天津瑞通九州国际贸易有限公司",
+          "inferred_province": "天津",
+          "found_time": "2019-04-01",
+          "age_bucket": "5–10年",
+          "reg_capital": "1,000 万人民币",
+          "reg_capital_wan": 1000.0,
+          "capital_bucket": "1000万–5000万",
+          "main_products": "Auto Batteries、Lithium Ion Batteries、battery、car care products、car cover produtct、tires",
+          "product_count": 7
+        },
+        {
+          "name": "杭州九度春贸易有限公司",
+          "inferred_province": "浙江",
+          "found_time": "2019-12-02",
+          "age_bucket": "5–10年",
+          "reg_capital": "500 万人民币",
+          "reg_capital_wan": 500.0,
+          "capital_bucket": "500万–1000万",
+          "main_products": "混炼胶、聚四氟乙烯、回收铁氟龙、回收氟橡胶、边角料、回收特种塑料",
+          "product_count": 11
+        },
+        {
+          "name": "广州的文建材贸易有限公司",
+          "inferred_province": "广东",
+          "found_time": "2020-04-13",
+          "age_bucket": "5–10年",
+          "reg_capital": "500 万人民币",
+          "reg_capital_wan": 500.0,
+          "capital_bucket": "500万–1000万",
+          "main_products": "劳动防护用品、互联网商品、办公设备耗材、充电桩、防雷设备、金属制品",
+          "product_count": 66
+        },
+        {
+          "name": "青岛特雷斯特工贸有限公司",
+          "inferred_province": "山东",
+          "found_time": "2016-10-12",
+          "age_bucket": "10年以上",
+          "reg_capital": "2,000 万人民币",
+          "reg_capital_wan": 2000.0,
+          "capital_bucket": "1000万–5000万",
+          "main_products": "墙体保温材料、水泥制品、建筑材料、光伏逆变器、工艺品",
+          "product_count": 5
+        },
+        {
+          "name": "石家庄科林电气股份有限公司",
+          "inferred_province": "河北",
+          "found_time": "2000-02-12",
+          "age_bucket": "10年以上",
+          "reg_capital": "40,331.92 万人民币",
+          "reg_capital_wan": 40331.92,
+          "capital_bucket": "5000万及以上",
+          "main_products": "3000W太阳能发电系统、5KW太阳能光伏发电、三相电表、充电桩、光伏发电系统、光伏逆变器",
+          "product_count": 22
+        },
+        {
+          "name": "浙江新富凌电气股份有限公司",
+          "inferred_province": "浙江",
+          "found_time": "2004-01-17",
+          "age_bucket": "10年以上",
+          "reg_capital": "7,142.9 万人民币",
+          "reg_capital_wan": 7142.9,
+          "capital_bucket": "5000万及以上",
+          "main_products": "主轴伺服电机、伺服电机、伺服驱动器、光伏逆变器、变频器、电主轴",
+          "product_count": 6
+        },
+        {
+          "name": "惠州市国澳通科技有限公司",
+          "inferred_province": "广东",
+          "found_time": "2014-11-14",
+          "age_bucket": "10年以上",
+          "reg_capital": "764.44 万",
+          "reg_capital_wan": 764.44,
+          "capital_bucket": "500万–1000万",
+          "main_products": "光伏逆变器、大功率工控电源、家用储能系统、户外储能电源",
+          "product_count": 4
+        },
+        {
+          "name": "厦门市连邦科技有限公司",
+          "inferred_province": "福建",
+          "found_time": "2004-11-18",
+          "age_bucket": "10年以上",
+          "reg_capital": "1,018 万人民币",
+          "reg_capital_wan": 1018.0,
+          "capital_bucket": "1000万–5000万",
+          "main_products": "光伏发电系统、其他光伏零部件、单晶硅太阳能电池板、多晶硅太阳能电池板、太阳能光伏系统、太阳能发电机",
+          "product_count": 17
+        },
+        {
+          "name": "深圳市晶日光电新能源科技有限公司",
+          "inferred_province": "广东",
+          "found_time": "2013-08-12",
+          "age_bucket": "10年以上",
+          "reg_capital": "1,080 万人民币",
+          "reg_capital_wan": 1080.0,
+          "capital_bucket": "1000万–5000万",
+          "main_products": "Controller、Inverter、PV system、Solar Charger、Solar power system panel、不间断电源(UPS)",
+          "product_count": 28
+        },
+        {
+          "name": "深圳市金思成科技有限公司",
+          "inferred_province": "广东",
+          "found_time": "2010-12-06",
+          "age_bucket": "10年以上",
+          "reg_capital": "500 万人民币",
+          "reg_capital_wan": 500.0,
+          "capital_bucket": "500万–1000万",
+          "main_products": "光伏储能系统、光伏逆变器、太阳能逆变器、太阳能逆控一体机",
+          "product_count": 4
+        },
+        {
+          "name": "深圳市研智电气技术有限公司",
+          "inferred_province": "广东",
+          "found_time": "2017-05-11",
+          "age_bucket": "5–10年",
+          "reg_capital": "500 万人民币",
+          "reg_capital_wan": 500.0,
+          "capital_bucket": "500万–1000万",
+          "main_products": "光伏逆变器、力矩电机、变频器、变频调速器、异步电机、张力控制一体机",
+          "product_count": 9
+        },
+        {
+          "name": "广州市和能贸易有限公司",
+          "inferred_province": "广东",
+          "found_time": "2017-04-25",
+          "age_bucket": "5–10年",
+          "reg_capital": "300 万人民币",
+          "reg_capital_wan": 300.0,
+          "capital_bucket": "100万–500万",
+          "main_products": "Inverter、PLC、driver、encoder、motor、servo motor",
+          "product_count": 7
+        },
+        {
+          "name": "深圳市乐其鑫电子科技有限公司",
+          "inferred_province": "广东",
+          "found_time": "2014-03-03",
+          "age_bucket": "10年以上",
+          "reg_capital": "100 万人民币",
+          "reg_capital_wan": 100.0,
+          "capital_bucket": "100万–500万",
+          "main_products": "散热风扇、横流风机、离心风机、轴流风机",
+          "product_count": 4
+        },
+        {
+          "name": "陕西沃泉商贸有限公司",
+          "inferred_province": "陕西",
+          "found_time": "2016-01-26",
+          "age_bucket": "10年以上",
+          "reg_capital": "510 万人民币",
+          "reg_capital_wan": 510.0,
+          "capital_bucket": "500万–1000万",
+          "main_products": "H型钢、不锈钢板、不锈钢管、低中压锅炉管、冷板、合金管",
+          "product_count": 30
+        },
+        {
+          "name": "广州信通电子商务有限公司",
+          "inferred_province": "广东",
+          "found_time": "2017-04-26",
+          "age_bucket": "5–10年",
+          "reg_capital": "100 万人民币",
+          "reg_capital_wan": 100.0,
+          "capital_bucket": "100万–500万",
+          "main_products": "-",
+          "product_count": 0
+        },
+        {
+          "name": "夏美贸易(上海)有限公司",
+          "inferred_province": "上海",
+          "found_time": "2013-10-24",
+          "age_bucket": "10年以上",
+          "reg_capital": "50 万人民币",
+          "reg_capital_wan": 50.0,
+          "capital_bucket": "100万以下",
+          "main_products": "储能电池、储能逆变器、光伏逆变器、微逆系统、智慧能源治理系统、集中式储能",
+          "product_count": 7
+        },
+        {
+          "name": "黑龙江优斯商贸有限公司",
+          "inferred_province": "黑龙江",
+          "found_time": "2016-09-26",
+          "age_bucket": "10年以上",
+          "reg_capital": "200 万人民币",
+          "reg_capital_wan": 200.0,
+          "capital_bucket": "100万–500万",
+          "main_products": "Bedroom Furniture、Ebike、Electric Folding Bike、Electric Scooter、Electric bicycle",
+          "product_count": 5
+        },
+        {
+          "name": "广州市泰糠御进出口贸易有限公司",
+          "inferred_province": "广东",
+          "found_time": "2017-01-04",
+          "age_bucket": "5–10年",
+          "reg_capital": "50 万人民币",
+          "reg_capital_wan": 50.0,
+          "capital_bucket": "100万以下",
+          "main_products": "甜品制售、冷热饮品制售",
+          "product_count": 2
+        },
+        {
+          "name": "深圳天坤电子商务有限公司",
+          "inferred_province": "广东",
+          "found_time": "2018-01-29",
+          "age_bucket": "5–10年",
+          "reg_capital": "50 万人民币",
+          "reg_capital_wan": 50.0,
+          "capital_bucket": "100万以下",
+          "main_products": "太阳能控制器、控制器、逆变器",
+          "product_count": 3
+        },
+        {
+          "name": "广州市富佰嘉贸易有限公司",
+          "inferred_province": "广东",
+          "found_time": "2010-04-12",
+          "age_bucket": "10年以上",
+          "reg_capital": "100 万人民币",
+          "reg_capital_wan": 100.0,
+          "capital_bucket": "100万–500万",
+          "main_products": "太阳能控制器、车载逆变器",
+          "product_count": 2
+        },
+        {
+          "name": "山东省永昌电力设备有限公司",
+          "inferred_province": "山东",
+          "found_time": "2009-10-13",
+          "age_bucket": "10年以上",
+          "reg_capital": "8,800 万人民币",
+          "reg_capital_wan": 8800.0,
+          "capital_bucket": "5000万及以上",
+          "main_products": "KS9/KS11矿用变压器、S10油浸式变压器、S11/S15/S20/S22油浸式变压器、SCB10/SCB11/SCB13/SCB14/SCB18干式变压器、卷铁芯变压器、整流变压器",
+          "product_count": 15
+        },
+        {
+          "name": "无锡胜维电气有限公司",
+          "inferred_province": "江苏",
+          "found_time": "2016-01-15",
+          "age_bucket": "10年以上",
+          "reg_capital": "1,000 万元",
+          "reg_capital_wan": 1000.0,
+          "capital_bucket": "1000万–5000万",
+          "main_products": "RVV电源线、UL电子线、交联电线、伺服线缆、光伏线缆、卷筒电缆",
+          "product_count": 26
+        },
+        {
+          "name": "比亚迪汽车工业有限公司",
+          "inferred_province": "未标明地区",
+          "found_time": "2006-08-03",
+          "age_bucket": "10年以上",
+          "reg_capital": "375,765.45 万美元",
+          "reg_capital_wan": 2667934.71,
+          "capital_bucket": "5000万及以上",
+          "main_products": "乘用车、光伏逆变器、商用车、汽车零部件、家庭能源系统、自动电器电磁系统",
+          "product_count": 10
+        },
+        {
+          "name": "东莞市永能电子有限公司",
+          "inferred_province": "广东",
+          "found_time": "2006-10-18",
+          "age_bucket": "10年以上",
+          "reg_capital": "1,018 万",
+          "reg_capital_wan": 1018.0,
+          "capital_bucket": "1000万–5000万",
+          "main_products": "中间继电器、信号继电器、功率继电器、固态继电器、大功率电磁继电器、大功率继电器",
+          "product_count": 20
+        },
+        {
+          "name": "深圳韦克威科技有限公司",
+          "inferred_province": "广东",
+          "found_time": "2016-12-05",
+          "age_bucket": "10年以上",
+          "reg_capital": "500 万人民币",
+          "reg_capital_wan": 500.0,
+          "capital_bucket": "500万–1000万",
+          "main_products": "SSPC、二极管、传感器、固态功率控制器、接触器、断路器",
+          "product_count": 10
+        },
+        {
+          "name": "深圳市华远显示器件有限公司",
+          "inferred_province": "广东",
+          "found_time": "2009-08-10",
+          "age_bucket": "10年以上",
+          "reg_capital": "1,000 万人民币",
+          "reg_capital_wan": 1000.0,
+          "capital_bucket": "1000万–5000万",
+          "main_products": "COG/TAB液晶模块、图像点阵液晶模块、字符点阵液晶模块",
+          "product_count": 3
+        },
+        {
+          "name": "深圳市捷联通科技有限公司",
+          "inferred_province": "广东",
+          "found_time": "2014-02-26",
+          "age_bucket": "10年以上",
+          "reg_capital": "500 万元人民币",
+          "reg_capital_wan": 500.0,
+          "capital_bucket": "500万–1000万",
+          "main_products": "LED显示屏连接器、LED路灯防水连接器、一体成型注塑、三通转接头、信号连接器、储能连接器",
+          "product_count": 35
+        },
+        {
+          "name": "深圳市信华自动化设备有限公司",
+          "inferred_province": "广东",
+          "found_time": "2014-11-20",
+          "age_bucket": "10年以上",
+          "reg_capital": "500 万人民币",
+          "reg_capital_wan": 500.0,
+          "capital_bucket": "500万–1000万",
+          "main_products": "灌胶机配件、点胶机、自动化灌胶机、螺丝机",
+          "product_count": 4
+        },
+        {
+          "name": "广东聚晨晋力通信设备科技有限公司",
+          "inferred_province": "广东",
+          "found_time": "2016-02-16",
+          "age_bucket": "10年以上",
+          "reg_capital": "1,000 万人民币",
+          "reg_capital_wan": 1000.0,
+          "capital_bucket": "1000万–5000万",
+          "main_products": "APP定制开发、CRM管理软件定制开发、ERP管理软件定制开发、OA管理软件定制开发、企业官方网站定制开发、品牌形象网站定制开发",
+          "product_count": 13
+        },
+        {
+          "name": "东莞市益企自动化设备有限公司",
+          "inferred_province": "广东",
+          "found_time": "2014-07-16",
+          "age_bucket": "10年以上",
+          "reg_capital": "1,000 万",
+          "reg_capital_wan": 1000.0,
+          "capital_bucket": "1000万–5000万",
+          "main_products": "全自动扎带机、全自动盒套成型机、全自动顶针机、剥线机、半自动扎带机、同轴剥线机",
+          "product_count": 25
+        },
+        {
+          "name": "沧州飞翼集装箱有限公司",
+          "inferred_province": "河北",
+          "found_time": "2016-03-02",
+          "age_bucket": "10年以上",
+          "reg_capital": "600 万人民币",
+          "reg_capital_wan": 600.0,
+          "capital_bucket": "500万–1000万",
+          "main_products": "标准集装箱、特种集装箱、集装箱、集装箱配件、飞翼集装箱",
+          "product_count": 5
+        },
+        {
+          "name": "广州市宝太电子有限公司",
+          "inferred_province": "广东",
+          "found_time": "2014-12-16",
+          "age_bucket": "10年以上",
+          "reg_capital": "500 万人民币",
+          "reg_capital_wan": 500.0,
+          "capital_bucket": "500万–1000万",
+          "main_products": "AC-DC电源模块、DC-DC电源模块、LED电源、军用电源、医疗电源、开关电源",
+          "product_count": 8
+        },
+        {
+          "name": "佛山市肯泰科技有限公司",
+          "inferred_province": "广东",
+          "found_time": "2018-03-02",
+          "age_bucket": "5–10年",
+          "reg_capital": "100 万人民币",
+          "reg_capital_wan": 100.0,
+          "capital_bucket": "100万–500万",
+          "main_products": "光伏产品及核心组件、电源、电池、储能电源、太阳能灯、逆变器",
+          "product_count": 8
+        },
+        {
+          "name": "安科瑞电子商务(上海)有限公司",
+          "inferred_province": "上海",
+          "found_time": "2017-07-25",
+          "age_bucket": "5–10年",
+          "reg_capital": "1,000 万人民币",
+          "reg_capital_wan": 1000.0,
+          "capital_bucket": "1000万–5000万",
+          "main_products": "IT配电绝缘监测产品、中低压保护装置、互感器、光伏汇流箱、功率因数补偿控制器、变电所运维云平台",
+          "product_count": 45
+        },
+        {
+          "name": "深圳源芯半导体有限公司",
+          "inferred_province": "广东",
+          "found_time": "2013-08-28",
+          "age_bucket": "10年以上",
+          "reg_capital": "1,000 万人民币",
+          "reg_capital_wan": 1000.0,
+          "capital_bucket": "1000万–5000万",
+          "main_products": "全SiC功率模块、碳化硅MOSFET、碳化硅功率元器件、碳化硅肖特基势垒二极管",
+          "product_count": 4
+        },
+        {
+          "name": "正信(深圳)科技有限公司",
+          "inferred_province": "广东",
+          "found_time": "2013-06-04",
+          "age_bucket": "10年以上",
+          "reg_capital": "1,008 万人民币",
+          "reg_capital_wan": 1008.0,
+          "capital_bucket": "1000万–5000万",
+          "main_products": "UPS不间断电源、光伏逆变器、光储能一体机、蓄电池、锂电池",
+          "product_count": 5
+        },
+        {
+          "name": "深圳天中山实业有限公司",
+          "inferred_province": "广东",
+          "found_time": "2014-07-17",
+          "age_bucket": "10年以上",
+          "reg_capital": "200 万人民币",
+          "reg_capital_wan": 200.0,
+          "capital_bucket": "100万–500万",
+          "main_products": "LED散热胶、LED散热膏、LED粘接胶、三防漆、三防胶、光伏逆变器",
+          "product_count": 22
+        },
+        {
+          "name": "艾弗斯(天津)科技有限公司",
+          "inferred_province": "天津",
+          "found_time": "2010-07-13",
+          "age_bucket": "10年以上",
+          "reg_capital": "100 万人民币",
+          "reg_capital_wan": 100.0,
+          "capital_bucket": "100万–500万",
+          "main_products": "PLC、人机界面、伺服、光伏逆变器、光伏附件、分析仪器",
+          "product_count": 31
+        },
+        {
+          "name": "深圳市腾凯特种机电有限公司",
+          "inferred_province": "广东",
+          "found_time": "2012-02-10",
+          "age_bucket": "10年以上",
+          "reg_capital": "1,020 万人民币",
+          "reg_capital_wan": 1020.0,
+          "capital_bucket": "1000万–5000万",
+          "main_products": "EC风扇、交流风扇、呼吸机涡轮、微型散热风扇、特种机电设备、直流风扇",
+          "product_count": 9
+        },
+        {
+          "name": "东莞市清能光伏科技有限公司",
+          "inferred_province": "广东",
+          "found_time": "2015-08-11",
+          "age_bucket": "10年以上",
+          "reg_capital": "128.72 万",
+          "reg_capital_wan": 128.72,
+          "capital_bucket": "100万–500万",
+          "main_products": "光伏组件、光伏逆变器",
+          "product_count": 2
+        },
+        {
+          "name": "上海中世通进出口发展有限公司",
+          "inferred_province": "上海",
+          "found_time": "2009-12-04",
+          "age_bucket": "10年以上",
+          "reg_capital": "100 万人民币",
+          "reg_capital_wan": 100.0,
+          "capital_bucket": "100万–500万",
+          "main_products": "代理出口、代理进口、出口退税、进出口代理、进口清关服务",
+          "product_count": 5
+        },
+        {
+          "name": "深圳市黄金台电子有限公司",
+          "inferred_province": "广东",
+          "found_time": "2005-11-29",
+          "age_bucket": "10年以上",
+          "reg_capital": "500 万人民币",
+          "reg_capital_wan": 500.0,
+          "capital_bucket": "500万–1000万",
+          "main_products": "WIFI灯泡、便携式太阳能发电系统、光伏一体机、光伏发电并网系统、光伏发电系统、办公在线逆变电源",
+          "product_count": 34
+        },
+        {
+          "name": "深圳大跃电机实业有限公司",
+          "inferred_province": "广东",
+          "found_time": "2013-10-12",
+          "age_bucket": "10年以上",
+          "reg_capital": "500 万人民币",
+          "reg_capital_wan": 500.0,
+          "capital_bucket": "500万–1000万",
+          "main_products": "DC散热风扇、DC风扇、DC鼓风机、cpu散热风扇、cpu散热风扇散热器、led散热风扇",
+          "product_count": 28
+        },
+        {
+          "name": "深圳索日太阳能科技有限公司",
+          "inferred_province": "广东",
+          "found_time": "2011-10-19",
+          "age_bucket": "10年以上",
+          "reg_capital": "500 万人民币",
+          "reg_capital_wan": 500.0,
+          "capital_bucket": "500万–1000万",
+          "main_products": "3w太阳能电池板、CIGS柔性板、sunpower柔性板、一体化路灯、便携式太阳能板、便携式太阳能系统",
+          "product_count": 35
+        },
+        {
+          "name": "深圳市宏哲电源有限公司",
+          "inferred_province": "广东",
+          "found_time": "2012-09-07",
+          "age_bucket": "10年以上",
+          "reg_capital": "510 万人民币",
+          "reg_capital_wan": 510.0,
+          "capital_bucket": "500万–1000万",
+          "main_products": "ups电源、稳压器、精密空调、蓄电池、逆变器",
+          "product_count": 5
+        },
+        {
+          "name": "深圳爱阳动力有限公司",
+          "inferred_province": "广东",
+          "found_time": "2014-11-07",
+          "age_bucket": "10年以上",
+          "reg_capital": "520 万人民币",
+          "reg_capital_wan": 520.0,
+          "capital_bucket": "500万–1000万",
+          "main_products": "PCS 储能变流器、储能电池柜、储能逆变器、光储充一体柜、光储柴微网一体舱、家庭储能",
+          "product_count": 10
+        },
+        {
+          "name": "深圳市普希科电子科技有限公司",
+          "inferred_province": "广东",
+          "found_time": "2012-10-30",
+          "age_bucket": "10年以上",
+          "reg_capital": "500 万人民币",
+          "reg_capital_wan": 500.0,
+          "capital_bucket": "500万–1000万",
+          "main_products": "便携式储能电源、家用储能系统、户外移动电源、电电储能削峰填谷系统",
+          "product_count": 4
+        },
+        {
+          "name": "深圳市仁钢电子有限公司",
+          "inferred_province": "广东",
+          "found_time": "2007-10-19",
+          "age_bucket": "10年以上",
+          "reg_capital": "183 万人民币",
+          "reg_capital_wan": 183.0,
+          "capital_bucket": "100万–500万",
+          "main_products": "交流散热风扇、直流散热风机",
+          "product_count": 2
+        },
+        {
+          "name": "苏州科诺达机电有限公司",
+          "inferred_province": "江苏",
+          "found_time": "2009-07-30",
+          "age_bucket": "10年以上",
+          "reg_capital": "500 万人民币",
+          "reg_capital_wan": 500.0,
+          "capital_bucket": "500万–1000万",
+          "main_products": "3D胶路检测机、AB双组份胶自动灌胶机、AB灌胶阀、UV固化炉、三防涂覆线体、五轴点胶机",
+          "product_count": 55
+        },
+        {
+          "name": "广州暄琪电子科技有限公司",
+          "inferred_province": "广东",
+          "found_time": "2016-01-18",
+          "age_bucket": "10年以上",
+          "reg_capital": "100 万人民币",
+          "reg_capital_wan": 100.0,
+          "capital_bucket": "100万–500万",
+          "main_products": "保险丝、熔断器、继电器",
+          "product_count": 3
+        },
+        {
+          "name": "苏州布拉韦电气有限公司",
+          "inferred_province": "江苏",
+          "found_time": "2010-12-09",
+          "age_bucket": "10年以上",
+          "reg_capital": "1,000 万人民币",
+          "reg_capital_wan": 1000.0,
+          "capital_bucket": "1000万–5000万",
+          "main_products": "储能变流器、光伏逆变器、光储一体变流器、动态电压恢复器、无功补偿组件、有源电力滤波器",
+          "product_count": 10
+        },
+        {
+          "name": "广东宜迈思电气有限公司",
+          "inferred_province": "广东",
+          "found_time": "2019-12-05",
+          "age_bucket": "5–10年",
+          "reg_capital": "500 万",
+          "reg_capital_wan": 500.0,
+          "capital_bucket": "500万–1000万",
+          "main_products": "冷板式相变负载、回馈式负载、宽电压交直流负载、干式负载、液冷负载、电子式负载",
+          "product_count": 10
+        },
+        {
+          "name": "广州南才电子有限公司",
+          "inferred_province": "广东",
+          "found_time": "2007-12-17",
+          "age_bucket": "10年以上",
+          "reg_capital": "58.8 万人民币",
+          "reg_capital_wan": 58.8,
+          "capital_bucket": "100万以下",
+          "main_products": "交流滤波电容器、薄膜电容器、谐振电容器、高压直流滤波电容器、高压脉冲电容器",
+          "product_count": 5
+        },
+        {
+          "name": "广州三赫太阳能科技有限公司",
+          "inferred_province": "广东",
+          "found_time": "2010-04-16",
+          "age_bucket": "10年以上",
+          "reg_capital": "200 万人民币",
+          "reg_capital_wan": 200.0,
+          "capital_bucket": "100万–500万",
+          "main_products": "LED射灯、便携式太阳能独立供电系统、光伏储能系统、光伏智慧农业解决方案、光伏污水处理系统、光伏逆变器",
+          "product_count": 27
+        },
+        {
+          "name": "华菱电气技术(深圳)有限公司",
+          "inferred_province": "广东",
+          "found_time": "2012-12-18",
+          "age_bucket": "10年以上",
+          "reg_capital": "500 万人民币",
+          "reg_capital_wan": 500.0,
+          "capital_bucket": "500万–1000万",
+          "main_products": "散热风扇、离心风机、轴流风机、鼓风机",
+          "product_count": 4
+        },
+        {
+          "name": "酒泉道铭商贸有限公司",
+          "inferred_province": "未标明地区",
+          "found_time": "2019-02-26",
+          "age_bucket": "5–10年",
+          "reg_capital": "500 万人民币",
+          "reg_capital_wan": 500.0,
+          "capital_bucket": "500万–1000万",
+          "main_products": "五金交电、光伏逆变器、办公家具、办公用品、劳保用品、化工产品",
+          "product_count": 28
+        },
+        {
+          "name": "临沂同圆商贸有限公司",
+          "inferred_province": "山东",
+          "found_time": "2019-08-05",
+          "age_bucket": "5–10年",
+          "reg_capital": "100 万",
+          "reg_capital_wan": 100.0,
+          "capital_bucket": "100万–500万",
+          "main_products": "电子数码产品、电脑耗材、计算机软件、光伏逆变器、户外用品、消杀用品",
+          "product_count": 26
+        },
+        {
+          "name": "佛山市德又盈铝业有限公司",
+          "inferred_province": "广东",
+          "found_time": "2020-03-30",
+          "age_bucket": "5–10年",
+          "reg_capital": "500 万人民币",
+          "reg_capital_wan": 500.0,
+          "capital_bucket": "500万–1000万",
+          "main_products": "铝及铝合金材、铝合金",
+          "product_count": 2
+        },
+        {
+          "name": "佛山市升创力电子商务有限公司",
+          "inferred_province": "广东",
+          "found_time": "2020-04-01",
+          "age_bucket": "5–10年",
+          "reg_capital": "55 万人民币",
+          "reg_capital_wan": 55.0,
+          "capital_bucket": "100万以下",
+          "main_products": "Air Condition Parts、Induction Cooker Parts、Rice Cooker Parts、Washing Machine Parts、冰箱配件、家电配件",
+          "product_count": 7
+        },
+        {
+          "name": "宁波山漠户外用品有限公司",
+          "inferred_province": "浙江",
+          "found_time": "2020-01-17",
+          "age_bucket": "5–10年",
+          "reg_capital": "10 万人民币",
+          "reg_capital_wan": 10.0,
+          "capital_bucket": "100万以下",
+          "main_products": "均衡器、户外用品、逆变器",
+          "product_count": 3
+        },
+        {
+          "name": "广州市番禺区进颖贸易商行",
+          "inferred_province": "广东",
+          "found_time": "2020-09-02",
+          "age_bucket": "5–10年",
+          "reg_capital": "10 万人民币",
+          "reg_capital_wan": 10.0,
+          "capital_bucket": "100万以下",
+          "main_products": "保安监控、柜员机、物联网设备、人工智能硬件、光伏逆变器、未提供",
+          "product_count": 22
+        },
+        {
+          "name": "佛山市科美科星电子有限公司",
+          "inferred_province": "广东",
+          "found_time": "2008-12-23",
+          "age_bucket": "10年以上",
+          "reg_capital": "1,100 万人民币",
+          "reg_capital_wan": 1100.0,
+          "capital_bucket": "1000万–5000万",
+          "main_products": "Deep Cycle Battery、Gel Battery、Inverter、Lead Acid Battery、Sealed Maintenance free Battery、Solar Charge Controller",
+          "product_count": 14
+        },
+        {
+          "name": "深圳美凯电子股份有限公司",
+          "inferred_province": "广东",
+          "found_time": "2003-06-17",
+          "age_bucket": "10年以上",
+          "reg_capital": "7,260 万人民币",
+          "reg_capital_wan": 7260.0,
+          "capital_bucket": "5000万及以上",
+          "main_products": "高频变压器、贴片变压器、适配器、音频变压器、手机转轴、转轴",
+          "product_count": 20
+        },
+        {
+          "name": "醴陵市斯瑞特贸易有限公司",
+          "inferred_province": "未标明地区",
+          "found_time": "2014-04-21",
+          "age_bucket": "10年以上",
+          "reg_capital": "200 万人民币",
+          "reg_capital_wan": 200.0,
+          "capital_bucket": "100万–500万",
+          "main_products": "Decal ceramic jar、Motor Driver、Variable Frequency Driver、ceramic bowls、ceramic mug、cup with saucer",
+          "product_count": 7
+        },
+        {
+          "name": "温州上方光伏科技有限公司",
+          "inferred_province": "浙江",
+          "found_time": "2010-07-13",
+          "age_bucket": "10年以上",
+          "reg_capital": "518 万人民币",
+          "reg_capital_wan": 518.0,
+          "capital_bucket": "500万–1000万",
+          "main_products": "EPS、EPS电源、UPS不间断电源、UPS电源、三、光伏逆变器",
+          "product_count": 23
+        },
+        {
+          "name": "陕西北冶环保设备有限公司",
+          "inferred_province": "陕西",
+          "found_time": "2017-10-10",
+          "age_bucket": "5–10年",
+          "reg_capital": "100 万人民币",
+          "reg_capital_wan": 100.0,
+          "capital_bucket": "100万–500万",
+          "main_products": "喷淋塔、废气处理设备、油水分离设备、洁净室、活性炭吸附箱、脱硫脱硝塔",
+          "product_count": 8
+        },
+        {
+          "name": "佛山市顺炫风机电有限公司",
+          "inferred_province": "广东",
+          "found_time": "2020-03-11",
+          "age_bucket": "5–10年",
+          "reg_capital": "500 万人民币",
+          "reg_capital_wan": 500.0,
+          "capital_bucket": "500万–1000万",
+          "main_products": "AC/DC/EC fan for HVAC w/o speed controller、AC/EC Axial fan、AC风机、Backward curved and forward curved fans、DC风机、EC风机",
+          "product_count": 14
+        },
+        {
+          "name": "佛山市玖瓦科技有限公司",
+          "inferred_province": "广东",
+          "found_time": "2017-04-06",
+          "age_bucket": "5–10年",
+          "reg_capital": "210 万人民币",
+          "reg_capital_wan": 210.0,
+          "capital_bucket": "100万–500万",
+          "main_products": "太阳能发电系统、太阳能控制器、太阳能逆变电源、房车逆变器、船用逆变器",
+          "product_count": 5
+        },
+        {
+          "name": "佛山市中畅铝业有限公司",
+          "inferred_province": "广东",
+          "found_time": "2017-09-14",
+          "age_bucket": "5–10年",
+          "reg_capital": "500 万人民币",
+          "reg_capital_wan": 500.0,
+          "capital_bucket": "500万–1000万",
+          "main_products": "Aluminum Frame、Aluminum Profile、Aluminum Tube、CNC Aluminum、CNC Aluminum Shell、CNC 深加工型材",
+          "product_count": 16
+        },
+        {
+          "name": "顺源凯贸易(广州)有限公司",
+          "inferred_province": "广东",
+          "found_time": "2017-11-27",
+          "age_bucket": "5–10年",
+          "reg_capital": "50 万人民币",
+          "reg_capital_wan": 50.0,
+          "capital_bucket": "100万以下",
+          "main_products": "-",
+          "product_count": 0
+        },
+        {
+          "name": "酒泉泰成顺商贸有限公司",
+          "inferred_province": "未标明地区",
+          "found_time": "2018-08-31",
+          "age_bucket": "5–10年",
+          "reg_capital": "10 万人民币",
+          "reg_capital_wan": 10.0,
+          "capital_bucket": "100万以下",
+          "main_products": "光伏逆变器、办公家具、办公用品、劳保用品、卫生用品、塑料制品",
+          "product_count": 25
+        }
+      ],
+      "charts": [
+        {
+          "id": "chart_search_region",
+          "title": "样本渠道地域聚集分布（基于企业名称地域前缀）",
+          "subtitle": "样本 120 家中按名称前缀识别的 Top 省市分布",
+          "spec": {
+            "type": "bar",
+            "orient": "v",
+            "names": [
+              "广东",
+              "浙江",
+              "上海",
+              "山东",
+              "江苏",
+              "河北",
+              "天津",
+              "北京",
+              "陕西",
+              "四川"
+            ],
+            "values": [
+              70,
+              8,
+              7,
+              6,
+              4,
+              3,
+              3,
+              2,
+              2,
+              1
+            ]
+          }
+        },
+        {
+          "id": "chart_search_capital",
+          "title": "样本渠道注册资本规模档位分布",
+          "subtitle": "反映「光伏逆变器」渠道商资金实力结构（单位：家）",
+          "spec": {
+            "type": "bar",
+            "orient": "v",
+            "names": [
+              "5000万及以上",
+              "1000万–5000万",
+              "500万–1000万",
+              "100万–500万",
+              "100万以下",
+              "未披露"
+            ],
+            "values": [
+              7,
+              28,
+              31,
+              32,
+              21,
+              1
+            ]
+          }
+        },
+        {
+          "id": "chart_search_age",
+          "title": "样本渠道成立年限结构（经营稳定性）",
+          "subtitle": "成立 10 年以上老牌渠道占约 63.3%",
+          "spec": {
+            "type": "pie",
+            "donut": true,
+            "data": [
+              {
+                "name": "10年以上",
+                "value": 76
+              },
+              {
+                "name": "5–10年",
+                "value": 43
+              },
+              {
+                "name": "3–5年",
+                "value": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "chart_search_score",
+          "title": "Top 8 深度核查经销商综合评分排行（推算）",
+          "subtitle": "融合工商存续、资本年限、主营契合与当前风险清洁度（满分100）",
+          "spec": {
+            "type": "bar",
+            "orient": "h",
+            "names": [
+              "青岛艾芬特工贸",
+              "藤野贸易(广州)",
+              "众邦企业(天津)国际贸易",
+              "豪讯贸易发展",
+              "济南上品汇电子商务",
+              "佛山市数率电子商务",
+              "乐清市同迈贸易",
+              "保定市大冉商贸"
+            ],
+            "values": [
+              50,
+              76,
+              78,
+              78,
+              82,
+              84,
+              86,
+              98
+            ]
+          }
+        }
+      ],
+      "executive_highlights": [
+        {
+          "tone": "navy",
+          "tag": "候选池总盘",
+          "title": "「光伏逆变器」全国公开渠道池 2,325 家",
+          "body": "本次多页采样清洗有效渠道 120 家（总池 2,325 家）。按企业名称地域前缀识别，头部聚集省市为 广东(70家)、浙江(8家)、上海(7家)、山东(6家)；成立 10 年以上老牌渠道占样本约 63.3%（76 家），注册资本 500 万及以上占约 55.0%（66 家）。"
+        },
+        {
+          "tone": "ok",
+          "tag": "寻源短名单",
+          "title": "Top 8 深度核查：6 家优先接洽",
+          "body": "对排名前 8 家候选商同步核查工商存续、同行规模与涉诉记录，评出「优先接洽」6 家、「备选复核」1 家、「暂缓接洽」1 家。首推「保定市大冉商贸有限公司」（推算评分 98 分，河北，2,000 万人民币，未发现近期或当前风险记录）。"
+        },
+        {
+          "tone": "warn",
+          "tag": "近期及历史风险排雷",
+          "title": "当前或近12个月有司法记录 1 家 · 仅有历史记录 2 家",
+          "body": "按当前存续/近12个月 vs 12个月前历史切分：5 家在已查范围内未发现司法记录，2 家仅存12月前历史记录，1 家存在当前存续/近12月新增风险（如「青岛艾芬特工贸有限公司」），建议暂缓授信或要求前置担保。"
+        },
+        {
+          "tone": "accent",
+          "tag": "品类生态特征",
+          "title": "主营标签共现 1611 类关联产品",
+          "body": "样本渠道高频共现主营产品包括：光伏逆变器、太阳能逆变器、逆变器、太阳能控制器、太阳能发电系统、变压器。建议优先筛选同时覆盖逆变器、控制器及系统集成能力的复合型渠道商，并在实地拜访时核验品牌授权与出货体量。"
+        }
+      ],
+      "caliber_formal": {
+        "data_scope": "渠道寻源关键词「光伏逆变器」（全国范围），公开检索总池 2,325 家，本次分页采样并清洗有效渠道 120 家，对排名前 8 家候选渠道执行工商资质、规模同行基准与近期及历史司法记录核查。",
+        "reference_basis": "公开渠道与供应链企业名录、工商登记与经营异常标识、行业规模同行基准统计、公开法律诉讼与执行公告记录。",
+        "attention_points": [
+          "地域统计口径：120家样本池地域分布基于企业名称地域前缀归类（含未标明地区），Top 8 深度核查名单已核对工商注册地址省市。",
+          "主营契合与授权边界：关键词与主营产品标签命中反映公开披露字面覆盖，不直接证明持有特定品牌官方代理授权，商务签约前请核验授权书与出货业绩。",
+          "按时间和有效状态区分当前、近12个月及历史司法记录。",
+          "评分性质说明：经销商综合评分（0–100分）为基于公开工商、资本、年限、标签与当前风险清洁度的推算排序参考，签约前请结合现场验厂与账期及履约条件复核。"
+        ],
+        "attention_text": "1. 地域统计口径：120家样本池地域分布基于企业名称地域前缀归类（含未标明地区），Top 8 深度核查名单已核对工商注册地址省市。 2. 主营契合与授权边界：关键词与主营产品标签命中反映公开披露字面覆盖，不直接证明持有特定品牌官方代理授权，商务签约前请核验授权书与出货业绩。 3. 按时间和有效状态区分当前、近12个月及历史司法记录。 4. 评分性质说明：经销商综合评分（0–100分）为基于公开工商、资本、年限、标签与当前风险清洁度的推算排序参考，签约前请结合现场验厂与账期及履约条件复核。"
+      },
+      "data_hygiene": {
+        "raw_records": 120,
+        "dedup_removed": 0,
+        "clean_records": 120,
+        "anomaly_count": 0,
+        "anomalies": [],
+        "datasets": [
+          {
+            "dataset": "渠道寻源搜索明细",
+            "raw_count": 120,
+            "dedup_removed": 0,
+            "clean_count": 120,
+            "anomaly_count": 0,
+            "anomalies": []
+          }
+        ],
+        "summary_text": "核查渠道/客商原始明细 120 条，清洗后有效 120 条。"
+      }
+    }
+  },
+  "representative_records": [
+    {
+      "name": "保定市大冉商贸有限公司",
+      "province": "河北",
+      "city": "保定市",
+      "oper_status": "营业",
+      "found_time": "2013-12-10",
+      "age_years": 13.0,
+      "reg_capital": "2,000 万人民币",
+      "reg_capital_wan": 2000.0,
+      "legal_rep": "冉硕",
+      "classification": "销售型 / 生产型",
+      "industry": "文化、体育用品及器材批发",
+      "main_products": "太阳能电池组件、太阳能逆变器、并网太阳能系统、离网太阳能系统",
+      "peer_capital_scope": "-",
+      "peer_capital_rank": "-",
+      "peer_turnover_scope": "-",
+      "current_risk_flags": "当前/近12月无新增",
+      "historical_risk_flags": "无历史记录",
+      "current_high_count": 0,
+      "current_risk_count": 0,
+      "historical_risk_count": 0,
+      "risk_verdict": "未发现近期或当前风险记录",
+      "score": 98,
+      "tier": "优先接洽",
+      "reason_summary": "注册资本较厚(约2,000万)；经营超13年；主营高度契合(4项相关产品)"
+    },
+    {
+      "name": "乐清市同迈贸易有限公司",
+      "province": "浙江",
+      "city": "温州市",
+      "oper_status": "营业",
+      "found_time": "2014-01-02",
+      "age_years": 12.9,
+      "reg_capital": "100 万人民币",
+      "reg_capital_wan": 100.0,
+      "legal_rep": "王雄标",
+      "classification": "销售型 / 生产型",
+      "industry": "机械设备、五金产品及电子产品批发",
+      "main_products": "变压器、稳压器、调压器、逆变器、高压互感器、高压真空断路器",
+      "peer_capital_scope": "100-500",
+      "peer_capital_rank": "170096 / 433988",
+      "peer_turnover_scope": "50-100",
+      "current_risk_flags": "当前/近12月无新增",
+      "historical_risk_flags": "历史开庭公告(3)",
+      "current_high_count": 0,
+      "current_risk_count": 0,
+      "historical_risk_count": 1,
+      "risk_verdict": "当前清洁·仅存历史",
+      "score": 86,
+      "tier": "优先接洽",
+      "reason_summary": "经营超12年；仅查得12个月前的记录"
+    },
+    {
+      "name": "佛山市数率电子商务有限公司",
+      "province": "广东",
+      "city": "佛山市",
+      "oper_status": "营业",
+      "found_time": "2020-08-21",
+      "age_years": 6.3,
+      "reg_capital": "5 万人民币",
+      "reg_capital_wan": 5.0,
+      "legal_rep": "何嘉强",
+      "classification": "销售型 / 生产型",
+      "industry": "货摊、无店铺及其他零售业",
+      "main_products": "太阳能控制器、太阳能逆变器、电源适变器",
+      "peer_capital_scope": "50-100",
+      "peer_capital_rank": "108167 / 433988",
+      "peer_turnover_scope": "10-50",
+      "current_risk_flags": "当前/近12月无新增",
+      "historical_risk_flags": "无历史记录",
+      "current_high_count": 0,
+      "current_risk_count": 0,
+      "historical_risk_count": 0,
+      "risk_verdict": "未发现近期或当前风险记录",
+      "score": 84,
+      "tier": "优先接洽",
+      "reason_summary": "主营高度契合(2项相关产品)；在已查范围内未发现司法记录"
+    },
+    {
+      "name": "济南上品汇电子商务有限公司",
+      "province": "山东",
+      "city": "济南市",
+      "oper_status": "营业",
+      "found_time": "2017-10-18",
+      "age_years": 9.1,
+      "reg_capital": "10 万",
+      "reg_capital_wan": 10.0,
+      "legal_rep": "郑祥辉",
+      "classification": "销售型 / 生产型",
+      "industry": "机械设备、五金产品及电子产品批发",
+      "main_products": "Inverter、Lithium iron phosphate cell、Power Supply、charger、lithium battery、充电器",
+      "peer_capital_scope": "10-50",
+      "peer_capital_rank": "93842 / 433988",
+      "peer_turnover_scope": "10-50",
+      "current_risk_flags": "当前/近12月无新增",
+      "historical_risk_flags": "无历史记录",
+      "current_high_count": 0,
+      "current_risk_count": 0,
+      "historical_risk_count": 0,
+      "risk_verdict": "未发现近期或当前风险记录",
+      "score": 82,
+      "tier": "优先接洽",
+      "reason_summary": "在已查范围内未发现司法记录"
+    },
+    {
+      "name": "上海豪讯贸易发展有限公司",
+      "province": "上海",
+      "city": "上海市",
+      "oper_status": "营业",
+      "found_time": "1997-12-17",
+      "age_years": 29.0,
+      "reg_capital": "200 万人民币",
+      "reg_capital_wan": 200.0,
+      "legal_rep": "蔡文忠",
+      "classification": "销售型 / 生产型",
+      "industry": "机械设备、五金产品及电子产品批发",
+      "main_products": "Panduit产品、固定座、线槽、线缆扎带",
+      "peer_capital_scope": "1000-5000",
+      "peer_capital_rank": "399030 / 433988",
+      "peer_turnover_scope": "5000+",
+      "current_risk_flags": "当前/近12月无新增",
+      "historical_risk_flags": "无历史记录",
+      "current_high_count": 0,
+      "current_risk_count": 0,
+      "historical_risk_count": 0,
+      "risk_verdict": "未发现近期或当前风险记录",
+      "score": 78,
+      "tier": "优先接洽",
+      "reason_summary": "经营超29年；在已查范围内未发现司法记录"
+    },
+    {
+      "name": "众邦企业(天津)国际贸易有限公司",
+      "province": "天津",
+      "city": "天津市",
+      "oper_status": "营业",
+      "found_time": "2000-04-27",
+      "age_years": 26.6,
+      "reg_capital": "20 万美元",
+      "reg_capital_wan": 142.0,
+      "legal_rep": "沈宛",
+      "classification": "销售型 / 生产型",
+      "industry": "其他批发业",
+      "main_products": "光学薄膜测厚仪、进口欧洲显微镜、进口欧洲牛奶分析仪、进口欧洲食品检测仪、进口高端光谱仪",
+      "peer_capital_scope": "100-500",
+      "peer_capital_rank": "1191 / 2521",
+      "peer_turnover_scope": "500-1000",
+      "current_risk_flags": "当前/近12月无新增",
+      "historical_risk_flags": "无历史记录",
+      "current_high_count": 0,
+      "current_risk_count": 0,
+      "historical_risk_count": 0,
+      "risk_verdict": "未发现近期或当前风险记录",
+      "score": 78,
+      "tier": "优先接洽",
+      "reason_summary": "经营超26年；在已查范围内未发现司法记录"
+    },
+    {
+      "name": "藤野贸易(广州)有限公司",
+      "province": "广东",
+      "city": "广州市",
+      "oper_status": "营业",
+      "found_time": "2018-04-17",
+      "age_years": 8.6,
+      "reg_capital": "660 万人民币",
+      "reg_capital_wan": 660.0,
+      "legal_rep": "张石平",
+      "classification": "销售型",
+      "industry": "其他批发业",
+      "main_products": "FA自动化产品、工具产品、机械设备产品、材料产品、精密仪器产品",
+      "peer_capital_scope": "500-1000",
+      "peer_capital_rank": "48125 / 59930",
+      "peer_turnover_scope": "500-1000",
+      "current_risk_flags": "当前/近12月无新增",
+      "historical_risk_flags": "历史法院公告(1)、历史开庭公告(2)",
+      "current_high_count": 0,
+      "current_risk_count": 0,
+      "historical_risk_count": 2,
+      "risk_verdict": "当前清洁·仅存历史",
+      "score": 76,
+      "tier": "备选复核",
+      "reason_summary": "仅查得12个月前的记录"
+    },
+    {
+      "name": "青岛艾芬特工贸有限公司",
+      "province": "山东",
+      "city": "青岛市",
+      "oper_status": "营业",
+      "found_time": "2007-04-28",
+      "age_years": 19.6,
+      "reg_capital": "200 万",
+      "reg_capital_wan": 200.0,
+      "legal_rep": "吴书凤",
+      "classification": "销售型 / 生产型",
+      "industry": "货摊、无店铺及其他零售业",
+      "main_products": "农业轮胎、叉车轮胎、实心轮胎、履带、工业轮胎、工程轮胎",
+      "peer_capital_scope": "100-500",
+      "peer_capital_rank": "474457 / 710015",
+      "peer_turnover_scope": "500-1000",
+      "current_risk_flags": "限制高消费(1)、法院公告(1)、开庭公告(1)",
+      "historical_risk_flags": "历史被执行人(3)、历史裁判文书(4)、历史法院公告(1)、历史开庭公告(2)",
+      "current_high_count": 1,
+      "current_risk_count": 3,
+      "historical_risk_count": 4,
+      "risk_verdict": "高风险关注",
+      "score": 50,
+      "tier": "风险缓行",
+      "reason_summary": "经营超19年；查得当前高风险司法记录"
+    }
+  ],
+  "insights": [
+    {
+      "feature": "「光伏逆变器」全国公开渠道池 2,325 家",
+      "evidence": "候选池总盘",
+      "interpretation": "本次多页采样清洗有效渠道 120 家（总池 2,325 家）。按企业名称地域前缀识别，头部聚集省市为 广东(70家)、浙江(8家)、上海(7家)、山东(6家)；成立 10 年以上老牌渠道占样本约 63.3%（76 家），注册资本 500 万及以上占约 55.0%（66 家）。"
+    },
+    {
+      "feature": "Top 8 深度核查：6 家优先接洽",
+      "evidence": "寻源短名单",
+      "interpretation": "对排名前 8 家候选商同步核查工商存续、同行规模与涉诉记录，评出「优先接洽」6 家、「备选复核」1 家、「暂缓接洽」1 家。首推「保定市大冉商贸有限公司」（推算评分 98 分，河北，2,000 万人民币，未发现近期或当前风险记录）。"
+    },
+    {
+      "feature": "当前或近12个月有司法记录 1 家 · 仅有历史记录 2 家",
+      "evidence": "近期及历史风险排雷",
+      "interpretation": "按当前存续/近12个月 vs 12个月前历史切分：5 家在已查范围内未发现司法记录，2 家仅存12月前历史记录，1 家存在当前存续/近12月新增风险（如「青岛艾芬特工贸有限公司」），建议暂缓授信或要求前置担保。"
+    },
+    {
+      "feature": "主营标签共现 1611 类关联产品",
+      "evidence": "品类生态特征",
+      "interpretation": "样本渠道高频共现主营产品包括：光伏逆变器、太阳能逆变器、逆变器、太阳能控制器、太阳能发电系统、变压器。建议优先筛选同时覆盖逆变器、控制器及系统集成能力的复合型渠道商，并在实地拜访时核验品牌授权与出货体量。"
+    }
+  ],
+  "data_source": {
+    "mcp_server": "factory-channel-mcp-server",
+    "scenario_mode": "search",
+    "products": [
+      {
+        "name": "渠道搜索",
+        "product_id": "66b71b498dd25dbfbe8b0acd"
+      },
+      {
+        "name": "企业工商基本信息",
+        "product_id": "66dbccbec7a7e3460f5e613f"
+      },
+      {
+        "name": "渠道分析",
+        "product_id": "66f3d8bf64bd2be52d68a0fe"
+      },
+      {
+        "name": "司法诉讼风险画像",
+        "product_id": "66bb1aa834d3cd3e43928163"
+      }
+    ],
+    "generated_at": "2026-12-09T00:21:57+08:00",
+    "dry_run": false,
+    "data_hygiene": {
+      "raw_records": 120,
+      "dedup_removed": 0,
+      "clean_records": 120,
+      "anomaly_count": 0,
+      "anomalies": [],
+      "datasets": [
+        {
+          "dataset": "渠道寻源搜索明细",
+          "raw_count": 120,
+          "dedup_removed": 0,
+          "clean_count": 120,
+          "anomaly_count": 0,
+          "anomalies": []
+        }
+      ],
+      "summary_text": "核查渠道/客商原始明细 120 条，清洗后有效 120 条。"
+    },
+    "enabled_modules": {
+      "search_audit_enabled": true,
+      "deep_probe_enabled": true
+    },
+    "quality_report": {
+      "total_sections": 4,
+      "populated_sections": 4,
+      "empty_sections": 0,
+      "coverage_pct": 100,
+      "section_coverage_pct": 100,
+      "detail_coverage": [
+        {
+          "scope": "渠道搜索",
+          "fetched": 120,
+          "total": 2325,
+          "pct": 5.16,
+          "status": "partial"
+        }
+      ],
+      "field_completeness": {
+        "basis": "代表记录",
+        "filled": 189,
+        "slots": 192,
+        "pct": 98.44
+      },
+      "scope_note": "章节覆盖 4/4 · 明细采集 渠道搜索 120/2,325，按样本解读 · 代表记录字段完整率约 98.44%（189/192）"
+    },
+    "pagination": {
+      "渠道搜索": {
+        "sample_size": null,
+        "page_size": 20,
+        "max_pages": 6,
+        "call_budget": 6,
+        "estimated_calls": 6,
+        "collection_mode": "coverage",
+        "upstream_total": 2325,
+        "latest_total": 2325,
+        "total_pages": 117,
+        "pages_fetched": 6,
+        "pages_succeeded": 6,
+        "rows_fetched": 120,
+        "rows_accepted": 120,
+        "rows_scanned": 120,
+        "sample_count": 120,
+        "remaining_rows": 2205,
+        "unfetched_rows": 2205,
+        "remaining_pages": 111,
+        "source_exhausted": false,
+        "stop_reason": "max_pages",
+        "failed_page": null,
+        "repeated_from_page": null
+      }
+    },
+    "call_usage": {
+      "executed_requests": 30,
+      "reused_requests": 0,
+      "scope": "current_report_only"
+    }
+  },
+  "deliverables": [
+    {
+      "kind": "docx",
+      "title": "渠道寻源与经销商尽调专报（Word可编辑）",
+      "path": "渠道寻源与经销商尽调专报_光伏逆变器.docx"
+    },
+    {
+      "kind": "xlsx",
+      "title": "渠道寻源与经销商评分台账（Excel台账）",
+      "path": "渠道寻源与经销商评分台账_光伏逆变器.xlsx"
+    },
+    {
+      "kind": "data_json",
+      "title": "结构化分析数据包",
+      "path": "data.json"
+    }
+  ],
+  "data_insights": [
+    {
+      "topic": "渠道准入",
+      "evidence": "核查了 8 家候选企业，建议优先联系其中 6 家",
+      "conclusion": "核查名单与推荐范围有别，洽谈前应逐家核实代理授权地区、期限与现有品牌冲突",
+      "tag": "核查重点",
+      "tone": "info",
+      "sentence": "核查了 8 家候选企业，建议优先联系其中 6 家。核查名单与推荐范围有别，洽谈前应逐家核实代理授权地区、期限与现有品牌冲突。",
+      "index": "01",
+      "scope_note": "章节覆盖 4/4 · 明细采集 渠道搜索 120/2,325，按样本解读 · 代表记录字段完整率约 98.44%（189/192）"
+    },
+    {
+      "topic": "当前与历史风险记录",
+      "tag": "近期风险待核",
+      "tone": "warn",
+      "evidence": "近 12 个月核查起点为 2025-12-09。当前存续或近 12 个月新增的风险事项 1 类（高风险关注：限制高消费(1)、法院公告(1)、开庭公告(1)（建议：暂缓接洽） 3 条），历史风险记录 2 类（当前清洁，仅存12月前历史记录：历史开庭公告(3)、当前清洁，仅存12月前历史记录：历史法院公告(1)、历史开庭公告(2)）。",
+      "conclusion": "签约或授信前按案号复核相关记录及履行状态，再评估是否需要担保。",
+      "index": "02",
+      "sentence": "近 12 个月核查起点为 2025-12-09。当前存续或近 12 个月新增的风险事项 1 类（高风险关注：限制高消费(1)、法院公告(1)、开庭公告(1)（建议：暂缓接洽） 3 条），历史风险记录 2 类（当前清洁，仅存12月前历史记录：历史开庭公告(3)、当前清洁，仅存12月前历史记录：历史法院公告(1)、历史开庭公告(2)）。签约或授信前按案号复核相关记录及履行状态，再评估是否需要担保。"
+    }
+  ],
+  "decision_evidence": [
+    {
+      "topic": "渠道准入",
+      "evidence": "核查了 8 家候选企业，建议优先联系其中 6 家",
+      "conclusion": "核查名单与推荐范围有别，洽谈前应逐家核实代理授权地区、期限与现有品牌冲突",
+      "tag": "核查重点",
+      "tone": "info",
+      "sentence": "核查了 8 家候选企业，建议优先联系其中 6 家。核查名单与推荐范围有别，洽谈前应逐家核实代理授权地区、期限与现有品牌冲突。"
+    }
+  ]
+}

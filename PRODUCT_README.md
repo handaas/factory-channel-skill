@@ -88,6 +88,15 @@
 | 供应链合作粘性深度审计 | Word 专报 + Excel 台账 + JSON 数据 | 复购频次分层、直客与代理区分、重点客商当前风险复审 |
 | 行业渠道寻源与经销商筛选 | Word 专报 + Excel 台账 + JSON 数据 | 区域渠道结构、候选商尽调评分与风险拦截依据 |
 
+**快速查看示例交付物**（更多说明见 [示例总览](examples/README.md)）：
+
+| 示例场景 | 快速查看 |
+| --- | --- |
+| 深圳迈瑞生物医疗电子股份有限公司 供应链深度审计与客商风控报告 | [Word](examples/channel_audit_mindray/供应链深度审计与风控专报_深圳迈瑞生物医疗电子股份有限公司.docx) · [Excel](examples/channel_audit_mindray/供应链深度审计与客商风控台账_深圳迈瑞生物医疗电子股份有限公司.xlsx) · [JSON](examples/channel_audit_mindray/data.json) · [说明](examples/channel_audit_mindray/README.md) |
+| 比亚迪股份有限公司 企业规模同行基准报告 | [HTML](examples/channel_byd/供应链上下游关系交互图谱_比亚迪股份有限公司.html) · [Word](examples/channel_byd/供应链上下游与渠道分析专报_比亚迪股份有限公司.docx) · [JSON](examples/channel_byd/data.json) · [说明](examples/channel_byd/README.md) |
+| 迈瑞 vs 联影 竞品供应链与渠道对标报告 | [HTML](examples/channel_compare_mindray_uih/竞品供应链与渠道对标看板_迈瑞_vs_联影.html) · [Word](examples/channel_compare_mindray_uih/竞品供应链与渠道对标专报_迈瑞_vs_联影.docx) · [JSON](examples/channel_compare_mindray_uih/data.json) · [说明](examples/channel_compare_mindray_uih/README.md) |
+| 光伏逆变器 渠道寻源与经销商筛选报告 | [Word](examples/channel_search_pv_inverter/渠道寻源与经销商尽调专报_光伏逆变器.docx) · [Excel](examples/channel_search_pv_inverter/渠道寻源与经销商评分台账_光伏逆变器.xlsx) · [JSON](examples/channel_search_pv_inverter/data.json) · [说明](examples/channel_search_pv_inverter/README.md) |
+
 ## 💡 使用数据时，请留意
 
 - **仅覆盖公开可查记录。** 报告整合公开招投标、经营关系图谱与渠道名录，不包含未公开的私下商业合同；公开往来较少不代表企业没有线下私域渠道。

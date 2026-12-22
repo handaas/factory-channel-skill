@@ -1,16 +1,17 @@
-# factory-channel-skill：已验收示例
+# factory-channel-skill：业务场景示例交付物
 
-本目录只展示 **4 个完全通过的真实正向场景**（最低要求4例）。
+本目录与 [README.md](../README.md)、[PRODUCT_README.md](../PRODUCT_README.md) 中的业务场景一一对应，提供可直接打开查阅的最新完整交付物组合。
 
-每例均为真实、非空、非缓存调用；技术检查、独立业务检查和离线浏览器检查全部通过。不把空数据、报错处理或仅生成页面计作通过。历史验收记录保留在本地 test-records/；本目录的 HTML/Markdown 由原 JSON 重渲染，不代表重新查询或重新验收。
+| 场景标题 | 模式 | 示例对象 | 快速查看交付物 |
+| --- | --- | --- | --- |
+| [深圳迈瑞生物医疗电子股份有限公司 供应链深度审计与客商风控报告](channel_audit_mindray/README.md) | `supply_audit` | 深圳迈瑞生物医疗电子股份有限公司 | [Word](channel_audit_mindray/供应链深度审计与风控专报_深圳迈瑞生物医疗电子股份有限公司.docx) · [Excel](channel_audit_mindray/供应链深度审计与客商风控台账_深圳迈瑞生物医疗电子股份有限公司.xlsx) · [JSON](channel_audit_mindray/data.json) |
+| [比亚迪股份有限公司 企业规模同行基准报告](channel_byd/README.md) | `enterprise` | 比亚迪股份有限公司 | [HTML](channel_byd/供应链上下游关系交互图谱_比亚迪股份有限公司.html) · [Word](channel_byd/供应链上下游与渠道分析专报_比亚迪股份有限公司.docx) · [JSON](channel_byd/data.json) |
+| [迈瑞 vs 联影 竞品供应链与渠道对标报告](channel_compare_mindray_uih/README.md) | `compare` | 迈瑞 vs 联影 | [HTML](channel_compare_mindray_uih/竞品供应链与渠道对标看板_迈瑞_vs_联影.html) · [Word](channel_compare_mindray_uih/竞品供应链与渠道对标专报_迈瑞_vs_联影.docx) · [JSON](channel_compare_mindray_uih/data.json) |
+| [光伏逆变器 渠道寻源与经销商筛选报告](channel_search_pv_inverter/README.md) | `search` | 光伏逆变器 | [Word](channel_search_pv_inverter/渠道寻源与经销商尽调专报_光伏逆变器.docx) · [Excel](channel_search_pv_inverter/渠道寻源与经销商评分台账_光伏逆变器.xlsx) · [JSON](channel_search_pv_inverter/data.json) |
 
-| 场景 | 真实使用需求 | 报告 |
-|---|---|---|
-| [工业机器人渠道市场](05-industrial-robotics/README.md) | 请检索工业机器人相关渠道和供应商，不限定地区。 | [HTML](05-industrial-robotics/report.html) / [MD](05-industrial-robotics/report.md) / [JSON](05-industrial-robotics/report.json) |
-| [比亚迪企业规模同行基准](09-byd-peer-scale-benchmark/README.md) | 请展示比亚迪股份有限公司在上游口径下的注册资本和营收同行基准，只报告实际返回的分位、排名、区间或同行总数；不要分析渠道结构。 | [HTML](09-byd-peer-scale-benchmark/report.html) / [MD](09-byd-peer-scale-benchmark/report.md) / [JSON](09-byd-peer-scale-benchmark/report.json) |
-| [库卡机器人相关候选产品组合筛查](10-kuka-product-mix-screen/README.md) | 请检索与库卡机器人相关的渠道/供应商候选，比较当前页实际主营产品，区分整机、配件、维修或自动化组件线索；不要判断授权关系。 | [HTML](10-kuka-product-mix-screen/report.html) / [MD](10-kuka-product-mix-screen/report.md) / [JSON](10-kuka-product-mix-screen/report.json) |
-| [工业机器人配件候选登记字段完整度](11-robot-parts-registration-completeness/README.md) | 请检索工业机器人配件相关渠道/供应商候选，检查当前页企业名称、成立时间和注册资本是否足以进入工商复核队列；主营产品只用于确认基本相关性。 | [HTML](11-robot-parts-registration-completeness/report.html) / [MD](11-robot-parts-registration-completeness/report.md) / [JSON](11-robot-parts-registration-completeness/report.json) |
+## 说明与归档
 
-- [逐例验收结果](results.json) · [业务复核](review.json) · [证据摘要](evidence-index.json)
-- 完整测试记录仅存于本地 test-records/live-replaced-20261027/（仅本地审计用，不随本目录发布），不属于可展示示例。
-- 当前数据与结论限于原查询时点及公开样本；覆盖率不代表准确率或低风险。
+- 场景元数据清单：[scenarios.json](scenarios.json)
+- 以上示例均由实测数据按当前规范离线复编而成；各项指标口径、样本边界及局限详见各场景子目录 `README.md` 与报告文末「口径与边界」。
+- 早期历史验收批次（2026-10-27）原始记录保留在本地 `test-records/live-replaced-20261027/`（仅本地审计留档，不随远端仓库发布）。
+- 若场景包含 HTML 交互看板/报告，支持在浏览器中直接打开、离线交互筛选以及通过打印功能导出 PDF。
